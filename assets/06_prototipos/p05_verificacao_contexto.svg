@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">P05 — Inspeção por rolagem</title>
+<desc id="desc">Wireframe monocromático derivado de App.tsx e App.css do TCC. Dados demonstrativos; sem sessão humana.</desc>
+<rect width="1200" height="850" fill="white"/>
+<g font-family="Consolas, monospace" fill="#222">
+<text x="30" y="29" font-size="16">ENTREGA 6 · EQUIPE 18 · v2 · 09/11/2026</text>
+<text x="30" y="63" font-size="27" font-weight="bold">P05 — Inspeção por rolagem</text>
+<rect x="30" y="88" width="1140" height="47" rx="0" fill="#f1f1f1" stroke="#333" stroke-width="1.3"/>
+<text x="48" y="117" font-size="20" font-weight="bold">Ralph Wiggum Loop</text>
+<text x="300" y="116" font-size="15">Harness de IA · Resolução de Perguntas em Linguagem Natural</text>
+<rect x="30" y="135" width="741" height="568" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
+<rect x="30" y="135" width="741" height="37" rx="0" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
+<text x="48" y="159" font-size="17" font-weight="bold">OPEN THINKING</text>
+<text x="751" y="159" font-size="16" text-anchor="end">25 etapas</text>
+<rect x="771" y="135" width="399" height="568" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
+<rect x="771" y="135" width="399" height="37" rx="0" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
+<text x="789" y="159" font-size="17" font-weight="bold">RESULT</text>
+<path d="M63 213 L63 680" fill="none" stroke="#777"/>
+<rect x="91" y="195" width="655" height="141" rx="6" fill="white" stroke="#333" stroke-width="1.3"/>
+<circle cx="63" cy="219" r="5" fill="#555"/>
+<text x="108" y="220" font-size="16" font-weight="bold">RACIOCÍNIO</text>
+<text x="108" y="248" font-size="17">Tarefa 2 — tentativa 1: [2, 4, 6] são pares.</text>
+<text x="108" y="273" font-size="17">Também antecipou a resposta D.</text>
+<path d="M108 299 L732 299" fill="none" stroke="#777"/>
+<text x="108" y="323" font-size="15">9c4d8e5 · 421 tk</text>
+<text x="732" y="323" font-size="15" text-anchor="end">Σ 1.810 tk</text>
+<rect x="91" y="353" width="655" height="156" rx="6" fill="white" stroke="#333" stroke-width="1.3"/>
+<circle cx="63" cy="377" r="5" fill="#555"/>
+<text x="108" y="378" font-size="16" font-weight="bold">VERIFICAÇÃO ✗</text>
+<text x="108" y="406" font-size="17">Tarefa 2 — tentativa 1: REPROVADO.</text>
+<text x="108" y="431" font-size="17">Violou: não resolver a questão final;</text>
+<text x="108" y="456" font-size="17">não avaliar outras condições.</text>
+<path d="M108 472 L732 472" fill="none" stroke="#777"/>
+<text x="108" y="496" font-size="15">2f1a7b3 ↺ nova janela · 178 tk</text>
+<text x="732" y="496" font-size="15" text-anchor="end">Σ 1.988 tk</text>
+<rect x="91" y="526" width="655" height="151" rx="6" fill="white" stroke="#333" stroke-width="1.3"/>
+<circle cx="63" cy="550" r="5" fill="#555"/>
+<text x="108" y="551" font-size="16" font-weight="bold">EXECUÇÃO</text>
+<text x="108" y="579" font-size="17">Nova Tentativa — Tarefa 2</text>
+<text x="108" y="604" font-size="17">Feedback: tratar somente os números pares.</text>
+<path d="M108 640 L732 640" fill="none" stroke="#777"/>
+<text x="108" y="664" font-size="15">9c4d8e5 ↩ janela retomada · 486 tk</text>
+<text x="732" y="664" font-size="15" text-anchor="end">Σ 2.474 tk</text>
+<text x="971" y="404" font-size="29" font-weight="bold" text-anchor="middle">D) Nenhuma das</text>
+<text x="971" y="444" font-size="29" font-weight="bold" text-anchor="middle">anteriores</text>
+<text x="971" y="484" font-size="14" text-anchor="middle">RESPOSTA GERADA PELO HARNESS</text>
+<rect x="30" y="703" width="1140" height="72" rx="0" fill="#f1f1f1" stroke="#333" stroke-width="1.3"/>
+<rect x="48" y="717" width="969" height="44" rx="6" fill="white" stroke="#555" stroke-width="1.3"/>
+<text x="64" y="746" font-size="18">Faça uma pergunta...</text>
+<text x="982" y="746" font-size="23">↗</text>
+<rect x="1034" y="721" width="116" height="36" rx="6" fill="#f4f4f4" stroke="#aaa" stroke-width="1.3"/>
+<text x="1092.0" y="745" font-size="16" text-anchor="middle">Enviar</text>
+<path d="M30 790 L1170 790" fill="none" stroke="#777"/>
+<text x="30" y="813" font-size="15">Mesma interface de P04; fonte: cards e metadados. Não há botão Detalhes ou Gráfico/Chat.</text>
+<text x="30" y="838" font-size="15">Esboço assistido por IA a partir do front do TCC; dados demonstrativos; simulação pendente.</text>
+</g>
+</svg>
