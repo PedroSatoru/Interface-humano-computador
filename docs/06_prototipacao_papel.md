@@ -17,7 +17,7 @@ Externalizar rapidamente ideias de interação em baixa fidelidade para explorar
 **Cenários/tarefas cobertos:** C01/T01 e C04/T04 no percurso de envio, acompanhamento e conferência; C02/T02 e C03/T03 parcialmente na seleção visual e inspeção de tokens/contexto.  
 **Objetivos principais:** enviar uma pergunta, acompanhar as etapas recebidas, conferir critérios e consultar a resposta final e os metadados disponíveis.
 
-**[F] Base visual:** o front do TCC está em [apps/frontend](../../AI-Harness-Beyond-Software-Engineering/apps/frontend/). Foram lidos `src/App.tsx`, `src/App.css`, `src/index.css`, `package.json` e `vite.config.ts`. Os esboços v2 preservam a tela inicial, os rótulos dos controles, a timeline e a divisão entre **Open Thinking** (65%) e **Result** (35%) após o término. A verificação foi por inspeção do código; os SVGs são desenhos de baixa fidelidade, não capturas de execução do front.
+**[F] Base visual:** o front do TCC está em apps/frontend (fonte: `AI-Harness-Beyond-Software-Engineering/apps/frontend`). Foram lidos `src/App.tsx`, `src/App.css`, `src/index.css`, `package.json` e `vite.config.ts`. Os esboços v2 preservam a tela inicial, os rótulos dos controles, a timeline e a divisão entre **Open Thinking** (65%) e **Result** (35%) após o término. A verificação foi por inspeção do código; os SVGs são desenhos de baixa fidelidade, não capturas de execução do front.
 
 **[H]** H01 (preferência pela timeline) e H02 (compreensão dos indicadores) permanecem abertas. **[?]** A simulação com alguém que não elaborou as telas ainda precisa ocorrer.
 
@@ -46,7 +46,7 @@ Esses limites são registrados nesta entrega; o TCC foi mantido somente para lei
 
 | Fluxo | Tarefa/objetivo | Por que foi priorizado |
 |---|---|---|
-| PF01 | T01/T04 — inserir a pergunta, acompanhar as etapas, conferir condições e confrontar a resposta com fontes/anotações | Percurso comum à persona primária e ao estudo de exercícios; usa a tela inicial, Open Thinking e Result do front. |
+| PF01 | T01/T04 — inserir a pergunta, acompanhar as etapas, conferir condições e confrontar a resposta com fontes/anotações | Percurso de P01 e P04, ambas primárias na Entrega 3 revisada; usa a tela inicial, Open Thinking e Result do front. |
 | PF02 | T02/T03 — localizar verificação, nova tentativa e metadados de janela/tokens por rolagem | Permite explorar a compreensão dos dados já exibidos, sem inventar modos de visualização, painel de custos ou tela de detalhes. |
 
 A comparação efetiva entre Inferência simples e Ralph de T03 permanece limitada pela ligação dos seletores ao envio. A seleção visual pode ser simulada, mas não demonstra que o modelo/fluxo selecionado foi executado.
@@ -92,13 +92,13 @@ Um protótipo integrado, composto por **seis estados de baixa fidelidade e um ma
 
 *Figura 7 — P06. Cenário de exceção compatível com catch/finally de App.tsx; não é evidência de falha ocorrida em teste.*
 
-Figuras 2–7: elaboração assistida por IA para a Equipe 18 a partir do código do front. Conteúdos e valores de demonstração foram extraídos de `_RAW_MESSAGES`/`_TOKEN_META` em [chain_of_thought_usecase.py](../../AI-Harness-Beyond-Software-Engineering/apps/backend/src/application/usecases/chain_of_thought_usecase.py). O serviço atual transmite uma sequência fixa, ignorando `_user_input`: esses dados são **demonstrativos**, não resultados de inferência ou avaliação com usuários.
+Figuras 2–7: elaboração assistida por IA para a Equipe 18 a partir do código do front. Conteúdos e valores de demonstração foram extraídos de `_RAW_MESSAGES`/`_TOKEN_META` em chain_of_thought_usecase.py (fonte: `AI-Harness-Beyond-Software-Engineering/apps/backend/src/application/usecases/chain_of_thought_usecase.py`). O serviço atual transmite uma sequência fixa, ignorando `_user_input`: esses dados são **demonstrativos**, não resultados de inferência ou avaliação com usuários.
 
 O exemplo trata as opções (2, 4, 6), primalidade, paridade e valor maior que 2; a resposta demonstrativa é **D) Nenhuma das anteriores**. A rejeição da Tarefa 2 acontece por antecipar a resposta final e avaliar condições de outras tarefas, não por classificar incorretamente a paridade. Os cards ilustrados preservam essa distinção e os metadados originais.
 
 ## 4. Simulação / walkthrough
 
-Simular com uma pessoa que não participou da elaboração das telas. Um colega pode participar desta iteração formativa; isso não substitui os participantes finais da Entrega 14. O [roteiro](../instrumentos/06_roteiro_simulacao.md) está preparado para os dois fluxos e os limites da versão atual.
+Simular com uma pessoa que não participou da elaboração das telas. Um colega pode participar desta iteração formativa; isso não substitui os participantes finais da Entrega 14. `[?]` O roteiro anteriormente referenciado como `instrumentos/06_roteiro_simulacao.md` não está presente neste checkout, conforme conferência de 15/11/2026; sua disponibilização permanece pendente junto da simulação.
 
 | Observação | Tela/ação | Evidência | Consequência para o design |
 |---|---|---|---|
@@ -112,15 +112,15 @@ A inspeção do código e a revisão das folhas são verificações documentais,
 |---|---|---|---|
 | Não se aplica: sessão ainda não realizada | Não há achados de participante | Revisão pós-simulação pendente | Registrar observações reais e decisões de revisar/manter/investigar antes de avançar com alegação de validação. |
 
-**Revisão documental de 09/11/2026, anterior à sessão:** os oito estados genéricos da v1 foram substituídos por seis estados derivados do front. Foram retirados controles inexistentes, preservada a disposição dos painéis e corrigida a origem dos dados demonstrativos. Essa revisão responde à orientação do usuário, não a feedback do professor ou resultado de teste. As decisões estão em [justificativas.md](justificativas/06_prototipacao_papel/justificativas.md).
+**Revisão documental de 09/11/2026, anterior à sessão:** os oito estados genéricos da v1 foram substituídos por seis estados derivados do front. Foram retirados controles inexistentes, preservada a disposição dos painéis e corrigida a origem dos dados demonstrativos. Essa revisão responde à orientação do usuário, não a feedback do professor ou resultado de teste. `[?]` O registro anteriormente referenciado como `docs/justificativas/06_prototipacao_papel/justificativas.md` não está presente neste checkout, conforme conferência de 15/11/2026; sua disponibilização permanece pendente.
 
 ## Referências e rastreabilidade
 
-- [App.tsx](../../AI-Harness-Beyond-Software-Engineering/apps/frontend/src/App.tsx): `heroInput`, `footerInput`, `expandBtn`, `sendBtn`, `handleSend`, `doStream` e JSX dos painéis/hero. Fonte da estrutura, dos rótulos e das limitações descritas; consulta em 09/11/2026.
-- [App.css](../../AI-Harness-Beyond-Software-Engineering/apps/frontend/src/App.css): `.hero__inner`, `.panels--split .thinking-panel`, `.result-panel--visible`, `.panel__content`, `.chat-bar` e `.input-wrap--expanded`; [index.css](../../AI-Harness-Beyond-Software-Engineering/apps/frontend/src/index.css): base tipográfica. Cores/estética foram reduzidas a monocromia para manter baixa fidelidade.
-- [chain_of_thought_usecase.py](../../AI-Harness-Beyond-Software-Engineering/apps/backend/src/application/usecases/chain_of_thought_usecase.py): `_RAW_MESSAGES`, `_TOKEN_META` e `execute`; sequência e contagens demonstrativas. [router.py](../../AI-Harness-Beyond-Software-Engineering/apps/backend/src/infra/routes/v1/message/router.py): `/reasoning` transmite essa sequência.
+- App.tsx (fonte: `AI-Harness-Beyond-Software-Engineering/apps/frontend/src/App.tsx`): `heroInput`, `footerInput`, `expandBtn`, `sendBtn`, `handleSend`, `doStream` e JSX dos painéis/hero. Fonte da estrutura, dos rótulos e das limitações descritas; consulta em 09/11/2026.
+- App.css (fonte: `AI-Harness-Beyond-Software-Engineering/apps/frontend/src/App.css`): `.hero__inner`, `.panels--split .thinking-panel`, `.result-panel--visible`, `.panel__content`, `.chat-bar` e `.input-wrap--expanded`; index.css (fonte: `AI-Harness-Beyond-Software-Engineering/apps/frontend/src/index.css`): base tipográfica. Cores/estética foram reduzidas a monocromia para manter baixa fidelidade.
+- chain_of_thought_usecase.py (fonte: `AI-Harness-Beyond-Software-Engineering/apps/backend/src/application/usecases/chain_of_thought_usecase.py`): `_RAW_MESSAGES`, `_TOKEN_META` e `execute`; sequência e contagens demonstrativas. router.py (fonte: `AI-Harness-Beyond-Software-Engineering/apps/backend/src/infra/routes/v1/message/router.py`): `/reasoning` transmite essa sequência.
 - [Entregas 1](01_conhecendo_o_problema.md), [3](03_personas_contexto_jornada.md), [4](04_cenarios_problema.md) e [5](05_analise_tarefas.md): requisitos F01–F04, personas/cenários e tarefas T01–T04; [matriz de rastreabilidade](../RASTREABILIDADE.md), tabelas existentes de relações e padrões.
-- [Slides de prototipação](../../IHC-FEI/materiais/37158__CC8122-Prototipo.pdf), pp. 2, 4 e 8 (wireframe e computador humano), 9–13 (fluxos, estados e sessão), 14 e 20 (critérios de saída/checklist). Exemplos visuais conferidos na preparação de 08/11/2026. [Índice da disciplina](../../IHC-FEI/index.html), Tópico 6. Não houve consulta audiovisual nem correção específica do professor informada.
+- Slides de prototipação (fonte: `IHC-FEI/materiais/37158__CC8122-Prototipo.pdf`), pp. 2, 4 e 8 (wireframe e computador humano), 9–13 (fluxos, estados e sessão), 14 e 20 (critérios de saída/checklist). Exemplos visuais conferidos na preparação de 08/11/2026. Índice da disciplina (fonte: `IHC-FEI/index.html`), Tópico 6. Não houve consulta audiovisual nem correção específica do professor informada.
 
 ## Histórico de revisões
 
@@ -129,6 +129,7 @@ A inspeção do código e a revisão das folhas são verificações documentais,
 | 08/11/2026 | Preparação inicial da entrega, folhas e roteiro; simulação pendente. |
 | 09/11/2026 | Revisão solicitada pelo usuário: esboços derivados do front disponível no TCC; registro dos limites reais; README e rastreabilidade preenchidos nas estruturas existentes. |
 | 09/11/2026 | Correção de exibição: sete imagens renderizadas em PNG, com links do relatório/roteiro atualizados e SVGs preservados como fontes editáveis. |
+| 15/11/2026 | Links a arquivos fora do projeto convertidos em citações textuais, conforme nova regra do usuário; duas referências internas ausentes registradas como pendências. Fontes, conteúdo dos protótipos e pendência de simulação preservados. |
 
 ## Checklist
 

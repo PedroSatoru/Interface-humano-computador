@@ -715,7 +715,7 @@ flowchart LR
 | Alternar fluxo e alternar visualização são ações diferentes. | Identificar Direto/Ralph e Gráfico/Chat separadamente. | T03; F03, F04 | A pessoa obtém duas respostas sem confundir visualização com nova execução? |
 | Ler a resposta não basta para compreender um exercício. | Permitir consultar detalhes e conferir cada condição. | T04; R01, R04 | A pessoa explica a conclusão ou aponta a condição que ainda não entendeu? |
 
-As quatro tarefas devem orientar o protótipo e o teste de usabilidade. T01 é prioritária por corresponder à persona primária; T02 verifica configuração e consumo, T03 verifica comparação e inspeção, e T04 verifica compreensão das explicações. Essas são propostas de avaliação, sem resultados medidos nesta entrega.
+As quatro tarefas devem orientar o protótipo e o teste de usabilidade. Conforme a [Entrega 3 revisada](03_personas_contexto_jornada.md#síntese-das-personas), T01, T03 e T04 correspondem às personas primárias P01, P03 e P04: conferência científica, comparação/inspeção e compreensão de explicações. T02 mantém a avaliação de configuração e consumo da persona secundária P02. Essa sincronização de prioridade não modifica os modelos nem acrescenta resultados medidos.
 
 ## Rastreabilidade e referências
 
@@ -730,6 +730,7 @@ Da transcrição fornecida, foram usados os trechos 2:27–7:22 (elementos GOMS)
 | 29/09/2026 | Data original da entrega. |
 | 12/10/2026 | Revisão anterior de planos, métodos e relações temporais. |
 | 04/11/2026 | Organização por aluno segundo o molde; simplificação dos 12 modelos; diagramas editáveis no Markdown; justificativas individuais baseadas nas Entregas 1–4 e nos materiais fornecidos. |
+| 09/11/2026 | Sincronização pontual da prioridade de T01/T03/T04 com as três personas primárias da Entrega 3, após feedback específico daquela entrega; modelos preservados. [Justificativa](justificativas/03_personas_contexto_jornada/justificativas.md). |
 
 ## Checklist
 

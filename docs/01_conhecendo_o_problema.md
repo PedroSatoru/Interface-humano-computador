@@ -273,15 +273,13 @@ A interface demonstrativa web que exibe o fluxo do harness será o objeto princi
 
 ## 7.2 Qual perfil será priorizado no projeto de IHC?
 
-## 7.2 Qual perfil será priorizado no projeto de IHC?
+`[H]` Pesquisadores/pós-graduandos (P01), engenheiros/experimentadores de IA (P03) e estudantes de graduação (P04) são os públicos primários; consultores em avaliação técnica de variantes/fluxos (P02), o público secundário. Priorização hipotética revisada na [Entrega 3](03_personas_contexto_jornada.md#síntese-das-personas).
 
-Estudantes, Pesquisadores, Empresas e Entusiastas de IA.
-
-**Por que esse perfil foi escolhido?** `[H]` Pois são as pessoas e organizações que utilizam o sistema para resolver problemas complexos e necessitam de respostas de alta acurácia sem sofrer degradação por *context rot*, beneficiando-se da seleção de modelos e do acompanhamento do fluxo de execução.
+**Por que esses perfis foram escolhidos?** `[H]` Conferência científica, comparação experimental e aprendizagem são objetivos centrais e distintos do recorte. O consultor pode aproveitar configuração, resposta e consumo, mas governança corporativa, escolha ampla de fornecedores e cálculo financeiro não são atendidos automaticamente. Essa decisão substitui o público geral indiferenciado, conforme o feedback da Entrega 3; não valida os perfis.
 
 ## 7.3 Qual objetivo desse usuário será priorizado?
 
-Obter respostas com qualidade e acurácia superiores em perguntas complexas, acompanhando a evolução do raciocínio e a mitigação do decaimento de contexto através da interface.
+`[H]` Produzir análise científica defensável (P01), investigar divergências entre execuções (P03) e compreender uma resolução (P04), conferindo condições e fundamentos antes de aproveitar a resposta. P02 precisa justificar a continuidade de uma avaliação técnica. Checagens automáticas não comprovam correção; ganho técnico depende da avaliação do TCC.
 
 ## 7.4 Que interface será explorada na disciplina?
 
@@ -366,8 +364,8 @@ A tecnologia aparece **agora**, depois do entendimento do uso.
 |---|---|
 | Qual é a contribuição central do TCC? | O aprimoramento de outputs de LLMs via Ralph Wiggum Loop adaptado, mitigando o decaimento de contexto. |
 | O TCC já previa interface? | Sim, uma interface de visualização do fluxo. |
-| Quem é o usuário prioritário de IHC? | Estudantes, pesquisadores, empresas e entusiastas de IA. |
-| O que ele precisa alcançar? | Obter respostas de alta qualidade e acurácia em perguntas complexas de linguagem natural. |
+| Quem é o usuário prioritário de IHC? | `[H]` P01 (pesquisa), P03 (experimentação) e P04 (aprendizagem) são primárias; P02 (avaliação técnica) é secundária, conforme a Entrega 3 revisada. |
+| O que ele precisa alcançar? | `[H]` Defender uma análise, investigar divergências ou aprender uma resolução, confrontando a resposta com condições e fontes. |
 | Qual problema/atividade será estudado? | A mitigação do decaimento de contexto (*context rot*) e a melhoria das respostas dos LLMs através da orquestração stateless. |
 | Como isso acontece hoje? | Leitura de respostas textuais diretas em chatbots comuns (ChatGPT, Claude), que sofrem perda de qualidade em contextos longos. |
 | Qual é o contexto de uso? | Ambientes de estudo acadêmico, pesquisa, escritórios corporativos e testes de entusiasmo tecnológico. |

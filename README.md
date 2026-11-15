@@ -26,14 +26,14 @@
 | Resultado técnico esperado do TCC | Um harness de orquestração de IA (serviço backend local para integração interna de fluxos) e benchmarks de acurácia com modelos Llama 3.1 no MMLU e GPQA. |
 | O TCC já previa interface? | sim |
 | Capacidade técnica que pode gerar valor para pessoas | Permite visualizar detalhadamente e interativamente o processo interno de pensamento (thinking), decomposição em tarefas, validação de critérios de aceite e síntese de respostas dos LLMs, tornando os processos de raciocínio da IA transparentes e controláveis. |
-| Usuário principal adotado em IHC | Estudantes, pesquisadores, empresas e entusiastas de IA que buscam respostas de alta acurácia para perguntas de grande complexidade. |
-| Objetivo principal desse usuário | Obter respostas de linguagem natural refinadas e com qualidade superior, selecionando modelos de LLM e acompanhando a evolução do raciocínio da IA. |
+| Usuário principal adotado em IHC | `[H]` Públicos primários: pesquisadores/pós-graduandos (P01), engenheiros/experimentadores de IA (P03) e estudantes de graduação (P04). Secundário: consultores em avaliação técnica de variantes/fluxos (P02). [Priorização da Entrega 3](docs/03_personas_contexto_jornada.md#síntese-das-personas). |
+| Objetivo principal desse usuário | `[H]` Produzir análise científica defensável (P01), investigar divergências entre execuções (P03) e compreender uma resolução (P04), conferindo a resposta antes de aproveitá-la. P02 justifica avaliação técnica adicional. |
 | Interface/recorte explorado na disciplina | Um dashboard web interativo contendo seleção de modelo/fluxo, painel de entrada de perguntas, visualização do "Open Thinking" em tempo real com a linha do tempo das tarefas e painel de resultado final sintetizado. |
 | Relação com o escopo formal do TCC | parte prevista |
 
 ## Resumo do projeto pela perspectiva do usuário
 
-**Estudantes, pesquisadores, empresas e entusiastas de IA** precisam **obter respostas precisas e de alta acurácia** em **tarefas complexas de linguagem natural**. Atualmente enfrentam a **queda de acurácia e o surgimento de erros lógicos em raciocínios longos**, utilizando **chatbots clássicos de forma linear direta**. O tema do TCC investiga **a orquestração stateless do Ralph Wiggum Loop adaptado para linguagem natural, elevando a qualidade e a acurácia das respostas dos modelos**. Para fins da disciplina de IHC, será explorada uma interface que permita **selecionar o modelo de LLM, submeter a pergunta complexa em linguagem natural, acompanhar visualmente a geração da resposta e a linha do tempo das tarefas em tempo real para decidir se o resultado está correto, e visualizar a resposta sintetizada**.
+`[H]` **Pesquisadores, experimentadores de IA e estudantes** precisam **conferir fundamentos, investigar divergências e aprender resoluções** de **perguntas complexas de linguagem natural**. Consultores constituem público secundário para avaliação técnica; a priorização é hipotética, conforme a Entrega 3. O TCC investiga se a orquestração stateless do Ralph Wiggum Loop adaptado melhora as respostas em relação à inferência direta. Em IHC, propõe-se apoiar pergunta, configuração, acompanhamento de etapas e conferência da síntese com fontes externas. Indicadores de checagem não comprovam correção; configuração efetiva e comparação de fluxos têm limitações na versão demonstrativa consultada, registradas na Entrega 3.
 
 Se alguma afirmação ainda não estiver sustentada por evidência, registre-a como hipótese na [Entrega 1](docs/01_conhecendo_o_problema.md).
 
@@ -83,7 +83,7 @@ O protótipo de IHC pode, portanto, funcionar como uma demonstração do potenci
 |---:|---|---|---|
 | 1 | [Conhecendo o projeto, o usuário e o problema](docs/01_conhecendo_o_problema.md) | 1 solução consolidada por equipe | 🟦 |
 | 2 | [Público-alvo e análise de concorrência](docs/02_analise_concorrencia.md) | no mínimo 1 concorrente/interface representativa por integrante + síntese | 🟦 |
-| 3 | [Personas, empatia, contexto e jornada](docs/03_personas_contexto_jornada.md) | 1 persona por integrante; demais artefatos consolidados | 🟩 |
+| 3 | [Personas, empatia, contexto e jornada](docs/03_personas_contexto_jornada.md) | 1 persona por integrante; demais artefatos consolidados | 🟦 |
 | 4 | [Cenários de análise/problema](docs/04_cenarios_problema.md) | 1 solução completa por integrante | 🟩 |
 | 5 | [Análise de tarefas: HTA, GOMS e CTT](docs/05_analise_tarefas.md) | 4 HTAs + 4 GOMS + 4 CTTs; um de cada por integrante | 🟩 |
 | 6 | [Prototipação em papel](docs/06_prototipacao_papel.md) | 1 protótipo integrado por equipe | 🟨 |
@@ -97,4 +97,3 @@ O protótipo de IHC pode, portanto, funcionar como uma demonstração do potenci
 | 14 | [Avaliação por observação de usuários](docs/14_observacao_usuario.md) | avaliação consolidada; nº de participantes finais = nº de integrantes | ⬜ |
 
 > Se o docente definir quantidade diferente para a turma/semestre, a orientação da disciplina prevalece.
-

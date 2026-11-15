@@ -1,112 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" width="100%" height="100%">
-  <defs>
-    <linearGradient id="p02-grad-header" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e293b"/>
-      <stop offset="100%" stop-color="#0f172a"/>
-    </linearGradient>
-    <linearGradient id="p02-grad-badge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#a855f7"/>
-    </linearGradient>
-    <filter id="p02-shadow" x="-3%" y="-3%" width="106%" height="106%">
-      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
-    </filter>
-  </defs>
-
-  <!-- Background Canvas -->
-  <rect width="960" height="530" rx="14" fill="#f8fafc"/>
-  <rect width="960" height="530" rx="14" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
-
-  <!-- Top Bar -->
-  <path d="M0 14C0 6.268 6.268 0 14 0H946C953.732 0 960 6.268 960 14V88H0V14Z" fill="url(#p02-grad-header)"/>
-
-  <!-- Persona Avatar Circle -->
-  <circle cx="68" cy="48" r="32" fill="#8b5cf6" stroke="#ffffff" stroke-width="2.5"/>
-  <path d="M58 39H78V60H58V39Z" fill="none" stroke="#ffffff" stroke-width="2" rx="2"/>
-  <path d="M63 39V35C63 33 65 32 67 32H69C71 32 73 33 73 35V39" fill="none" stroke="#ffffff" stroke-width="1.8"/>
-  <line x1="58" y1="47" x2="78" y2="47" stroke="#ffffff" stroke-width="1.5"/>
-
-  <!-- Header Info -->
-  <text x="116" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Carlos Eduardo Prado, 38 anos</text>
-  <text x="116" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">Consultor Técnico de Inovação e P&amp;D em IA Corporativa</text>
-
-  <!-- Badges Top Right -->
-  <rect x="730" y="24" width="195" height="26" rx="13" fill="url(#p02-grad-badge)"/>
-  <text x="827" y="41" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">PERSONA SECUNDÁRIA (P02)</text>
-
-  <rect x="735" y="54" width="190" height="20" rx="10" fill="#334155"/>
-  <text x="830" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" fill="#cbd5e1" text-anchor="middle">Autor: Vitor Vianna (22.223.085-6)</text>
-
-  <!-- Left Column: Profile Card -->
-  <g filter="url(#p02-shadow)">
-    <rect x="25" y="104" width="280" height="400" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="690" viewBox="0 0 1080 690" role="img" aria-labelledby="title desc">
+  <title id="title">P02 — Carlos Eduardo Prado</title>
+  <desc id="desc">Proto-persona hipotética com avatar fictício. Tokens não são preço; indicadores não certificam conformidade.</desc>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect width="1080" height="690" rx="14" fill="#f8fafc" />
+    <path d="M14 0H1066Q1080 0 1080 14V130H0V14Q0 0 14 0" fill="#0f172a" />
+    <g transform="translate(26 17)">
+      <circle cx="48" cy="48" r="48" fill="#dbeafe" />
+      <path d="M8 94Q13 69 37 69H58Q83 70 89 94Z" fill="#475569" />
+      <path d="M39 60H57V74Q47 83 39 74Z" fill="#ba8060" />
+      <ellipse cx="48" cy="42" rx="23" ry="28" fill="#ba8060" />
+      <path d="M24 34Q23 9 46 11Q74 9 72 34L63 24L34 26Z" fill="#4b342a" />
+      <path d="M28 52Q31 74 48 72Q66 71 69 51L60 62L37 62Z" fill="#4b342a" />
+      <circle cx="39" cy="42" r="2" fill="#20242e" />
+      <circle cx="57" cy="42" r="2" fill="#20242e" />
+      <path d="M48 44L46 51H50" stroke="#965d42" fill="none" stroke-linecap="round" />
+      <path d="M41 57Q48 62 55 57" stroke="#794632" stroke-width="2" fill="none" stroke-linecap="round" />
+    </g>
+    <text x="138" y="43" font-size="27" font-weight="700" fill="white">Carlos Eduardo Prado</text>
+    <text x="138" y="70" font-size="15" font-weight="400" fill="#cbd5e1">Consultor técnico de IA — avaliação de variantes e fluxos · 38 anos</text>
+    <text x="138" y="101" font-size="14" font-weight="400" fill="#cbd5e1">Autoria: Vitor Monteiro Vianna — 22.223.085-6</text>
+    <rect x="832" y="24" width="224" height="32" rx="16" fill="#2563eb" />
+    <text x="850" y="46" font-size="15" font-weight="700" fill="white">P02 · SECUNDÁRIA</text>
+    <text x="852" y="85" font-size="14" font-weight="700" fill="#bfdbfe">PROTO-PERSONA [H]</text>
+    <rect x="24" y="150" width="305" height="476" rx="12" fill="white" stroke="#dbe3ed" />
+    <rect x="24" y="162" width="4" height="452" rx="2" fill="#2563eb" />
+    <text x="42" y="180" font-size="17" font-weight="700" fill="#0f172a">Perfil e rotina [H]</text>
+    <text x="43" y="207" font-size="15" font-weight="400" fill="#334155">Experiência em software, APIs e</text>
+    <text x="43" y="229" font-size="15" font-weight="400" fill="#334155">infraestrutura de IA.</text>
+    <text x="43" y="275" font-size="15" font-weight="400" fill="#334155">Notebook de 14 polegadas; apresenta e</text>
+    <text x="43" y="297" font-size="15" font-weight="400" fill="#334155">compartilha a tela em reuniões.</text>
+    <text x="43" y="343" font-size="15" font-weight="400" fill="#334155">Usa questões públicas ou fictícias;</text>
+    <text x="43" y="365" font-size="15" font-weight="400" fill="#334155">explica recomendações a colegas e</text>
+    <text x="43" y="387" font-size="15" font-weight="400" fill="#334155">clientes.</text>
+    <text x="43" y="586" font-size="14" font-weight="400" fill="#475569">Biografia completa no relatório.</text>
+    <rect x="347" y="150" width="347" height="260" rx="12" fill="white" stroke="#dbe3ed" />
+    <rect x="347" y="162" width="4" height="236" rx="2" fill="#10b981" />
+    <text x="365" y="180" font-size="17" font-weight="700" fill="#0f172a">Objetivos e necessidades [H]</text>
+    <text x="366" y="207" font-size="15" font-weight="400" fill="#334155">• Justificar continuidade de uma avaliação</text>
+    <text x="366" y="229" font-size="15" font-weight="400" fill="#334155">técnica.</text>
+    <text x="366" y="265" font-size="15" font-weight="400" fill="#334155">• Identificar configuração efetiva, resposta e</text>
+    <text x="366" y="287" font-size="15" font-weight="400" fill="#334155">consumo.</text>
+    <text x="366" y="323" font-size="15" font-weight="400" fill="#334155">• Comparar variantes Llama e fluxos do</text>
+    <text x="366" y="345" font-size="15" font-weight="400" fill="#334155">projeto.</text>
+    <rect x="709" y="150" width="347" height="260" rx="12" fill="white" stroke="#dbe3ed" />
+    <rect x="709" y="162" width="4" height="236" rx="2" fill="#ef4444" />
+    <text x="727" y="180" font-size="17" font-weight="700" fill="#0f172a">Dores e dificuldades [H]</text>
+    <text x="728" y="207" font-size="15" font-weight="400" fill="#334155">• Consumo sem unidade ou contexto.</text>
+    <text x="728" y="243" font-size="15" font-weight="400" fill="#334155">• Pressão para recomendar antes de conferir.</text>
+    <text x="728" y="279" font-size="15" font-weight="400" fill="#334155">• Dados de clientes expostos em</text>
+    <text x="728" y="301" font-size="15" font-weight="400" fill="#334155">demonstrações.</text>
+    <rect x="347" y="428" width="709" height="198" rx="12" fill="white" stroke="#dbe3ed" />
+    <rect x="347" y="440" width="4" height="174" rx="2" fill="#2563eb" />
+    <text x="365" y="458" font-size="17" font-weight="700" fill="#0f172a">Implicações de design propostas — a avaliar</text>
+    <text x="367" y="483" font-size="15" font-weight="400" fill="#334155">F02 / F03: identificar modelo e fluxo realmente executados.</text>
+    <text x="367" y="516" font-size="15" font-weight="400" fill="#334155">F04: apresentar síntese e métricas com significado e limites.</text>
+    <text x="367" y="549" font-size="15" font-weight="400" fill="#334155">F04 / H02: permitir conferir a justificativa além dos indicadores.</text>
+    <text x="24" y="653" font-size="15" font-weight="600" fill="#334155">Tokens não são preço; indicadores não certificam conformidade.</text>
+    <text x="24" y="676" font-size="14" font-weight="400" fill="#475569">[H] Perfil fictício a validar; sem entrevista, observação ou resultado medido. Revisão: 09/11/2026.</text>
   </g>
-  <text x="42" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Perfil e Hábitos</text>
-
-  <text x="42" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#334155">Conhecimento de Domínio:</text>
-  <text x="42" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">Especialista em governança de dados,</text>
-  <text x="42" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">compliance técnico e arquitetura de IA.</text>
-
-  <text x="42" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#334155">Experiência com IA:</text>
-  <text x="42" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">Avalia APIs de provedores comerciais;</text>
-  <text x="42" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">analisa custo em tokens vs acurácia.</text>
-
-  <text x="42" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#334155">Ambiente de Trabalho:</text>
-  <text x="42" y="286" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">Escritório corporativo e reuniões;</text>
-  <text x="42" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">Notebook ThinkPad 14" e chamadas de vídeo.</text>
-
-  <text x="42" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#334155">Comportamento Chave:</text>
-  <text x="42" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">Exige métricas para justificar ROI</text>
-  <text x="42" y="356" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">para comitês; prioriza transparência</text>
-  <text x="42" y="370" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">e controle de custos de inferência.</text>
-
-  <rect x="40" y="456" width="250" height="26" rx="5" fill="#f1f5f9"/>
-  <text x="165" y="473" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="600" fill="#475569" text-anchor="middle">Hipóteses E1: H01 e H02</text>
-
-  <!-- Right Top 1: Objetivos & Necessidades -->
-  <g filter="url(#p02-shadow)">
-    <rect x="325" y="104" width="300" height="190" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
-  </g>
-  <rect x="325" y="104" width="4" height="190" rx="2" fill="#10b981"/>
-  <text x="342" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">🎯 Objetivos e Necessidades</text>
-  <text x="342" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">• Selecionar modelos adequados (8B, 70B, 405B)</text>
-  <text x="352" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">ponderando acurácia lógica e custo financeiro.</text>
-  <text x="342" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">• Comprovar para clientes corporativos que</text>
-  <text x="352" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">a resposta foi validada contra critérios formais.</text>
-  <text x="342" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">• Ter relatórios auditáveis com consumo granular</text>
-  <text x="352" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">de tokens em cada etapa de processamento.</text>
-  <text x="342" y="260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">• Apresentar sínteses claras a diretores e clientes.</text>
-
-  <!-- Right Top 2: Dores e Frustrações -->
-  <g filter="url(#p02-shadow)">
-    <rect x="645" y="104" width="290" height="190" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
-  </g>
-  <rect x="645" y="104" width="4" height="190" rx="2" fill="#ef4444"/>
-  <text x="662" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">⚡ Dores e Frustrações</text>
-  <text x="662" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">• Falta de rastreabilidade do raciocínio em</text>
-  <text x="672" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">chatbots impede compliance corporativo.</text>
-  <text x="662" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">• Custo invisível de chamadas de API em</text>
-  <text x="672" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">loops opacos sem controle de tokens.</text>
-  <text x="662" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">• Dificuldade de demonstrar aos comitês</text>
-  <text x="672" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">o valor do Ralph Loop sobre inferência direta.</text>
-  <text x="662" y="260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#334155">• Insegurança jurídica em diagnósticos de IA.</text>
-
-  <!-- Right Bottom: Decisões de Design no Projeto de IHC -->
-  <g filter="url(#p02-shadow)">
-    <rect x="325" y="310" width="610" height="194" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
-  </g>
-  <rect x="325" y="310" width="4" height="194" rx="2" fill="#8b5cf6"/>
-  <text x="342" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">💡 Decisões de Design Influenciadas por P02</text>
-
-  <text x="342" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#6d28d9">1. Seletor Paramétrico de Modelos (F02):</text>
-  <text x="342" y="372" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#475569">Permite alternar facilmente entre modelos Llama 3.1 (8B, 70B, 405B) com indicação clara de capacidade.</text>
-
-  <text x="342" y="398" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#6d28d9">2. Telemetria e Auditoria de Tokens por Tarefa (F04):</text>
-  <text x="342" y="412" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#475569">Exibição de contagem de tokens (prompt e completion) em cada card de tarefa para governança e cálculo de ROI.</text>
-
-  <text x="342" y="438" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#6d28d9">3. Painel de Síntese Final Executiva:</text>
-  <text x="342" y="452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#475569">Apresentação limpa da resposta com opção de colapsar logs intermediários para leitura executiva por gestores.</text>
-
-  <text x="342" y="478" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#6d28d9">4. Layout Responsivo e Compacto:</text>
-  <text x="342" y="492" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#475569">Interface adaptável a telas menores de notebooks corporativos (14") sem quebra de hierarquia visual.</text>
 </svg>
