@@ -730,7 +730,7 @@ Da transcrição fornecida, foram usados os trechos 2:27–7:22 (elementos GOMS)
 | 29/09/2026 | Data original da entrega. |
 | 12/10/2026 | Revisão anterior de planos, métodos e relações temporais. |
 | 04/11/2026 | Organização por aluno segundo o molde; simplificação dos 12 modelos; diagramas editáveis no Markdown; justificativas individuais baseadas nas Entregas 1–4 e nos materiais fornecidos. |
-| 09/11/2026 | Sincronização pontual da prioridade de T01/T03/T04 com as três personas primárias da Entrega 3, após feedback específico daquela entrega; modelos preservados. [Justificativa](justificativas/03_personas_contexto_jornada/justificativas.md). |
+| 09/11/2026 | Sincronização pontual da prioridade de T01/T03/T04 com as três personas primárias da Entrega 3, após feedback específico daquela entrega; modelos preservados. |
 
 ## Checklist
 

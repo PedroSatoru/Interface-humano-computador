@@ -112,7 +112,7 @@ A inspeção do código e a revisão das folhas são verificações documentais,
 |---|---|---|---|
 | Não se aplica: sessão ainda não realizada | Não há achados de participante | Revisão pós-simulação pendente | Registrar observações reais e decisões de revisar/manter/investigar antes de avançar com alegação de validação. |
 
-**Revisão documental de 09/11/2026, anterior à sessão:** os oito estados genéricos da v1 foram substituídos por seis estados derivados do front. Foram retirados controles inexistentes, preservada a disposição dos painéis e corrigida a origem dos dados demonstrativos. Essa revisão responde à orientação do usuário, não a feedback do professor ou resultado de teste. `[?]` O registro anteriormente referenciado como `docs/justificativas/06_prototipacao_papel/justificativas.md` não está presente neste checkout, conforme conferência de 15/11/2026; sua disponibilização permanece pendente.
+**Revisão documental de 09/11/2026, anterior à sessão:** os oito estados genéricos da v1 foram substituídos por seis estados derivados do front. Foram retirados controles inexistentes, preservada a disposição dos painéis e corrigida a origem dos dados demonstrativos. Essa revisão responde à orientação do usuário, não a feedback do professor ou resultado de teste.
 
 ## Referências e rastreabilidade
 
