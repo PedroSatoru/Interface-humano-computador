@@ -1,61 +1,74 @@
 # Entrega 5 — Análise de tarefas: HTA, GOMS e CTT
 
-**Data original:** 29/09/2026
-
-**Revisão:** 04/11/2026
-
-**Status:** 🟩 concluída — revisão documental
-
-**Responsabilidade:** um HTA, um GOMS e um CTT por integrante, apresentados em sequência por aluno. São quatro tarefas e 12 modelos, com as autorias da entrega preservadas.
+**Data:** 29/09/2026  
+**Status:** 🟩 concluída
+**Responsabilidade:** cada integrante modela pelo menos 1 HTA, 1 GOMS e 1 CTT. As três técnicas podem abordar a mesma funcionalidade ou funcionalidades distintas, conforme a orientação da disciplina.
 
 ## Objetivo da atividade
 
-Modelar tarefas importantes em três perspectivas: decomposição de objetivos e planos (HTA), metas e formas de realizá-las (GOMS) e relações temporais entre tarefas (CTT). Cada modelo tem uma interpretação textual.
+Modelar tarefas importantes sob perspectivas complementares: decomposição hierárquica (HTA), estrutura de metas/métodos/operações (GOMS) e relações temporais entre tarefas (CTT). O diagrama deve ser acompanhado de interpretação textual.
 
-### Entradas e delimitação
+## Para projetos cujo TCC não previa interface
 
-A organização segue o `moldes.md` fornecido na pasta de trabalho. A base do conteúdo são as [Entregas 1](01_conhecendo_o_problema.md), [2](02_analise_concorrencia.md), [3](03_personas_contexto_jornada.md) e [4](04_cenarios_problema.md).
+Modele **tarefas humanas relacionadas ao uso da contribuição técnica**, e não a implementação interna do algoritmo. Exemplos de boas tarefas para análise:
 
-O TCC já previa interface, conforme a Entrega 1. Aqui são modeladas ações de quem envia perguntas, acompanha execuções e avalia respostas. As tarefas T01–T04 e seus vínculos foram aproveitados da Entrega 5 anterior. Entregas posteriores à 5 não fundamentam esta revisão.
+- investigar uma consulta de baixo desempenho;
+- configurar uma análise e selecionar parâmetros;
+- submeter um dataset e verificar sua validade;
+- acompanhar uma execução demorada;
+- comparar dois resultados/modelos;
+- interpretar uma recomendação e decidir se a aceita;
+- localizar uma execução anterior usando busca/filtros;
+- gerar e compartilhar um relatório;
+- administrar papéis/permissões quando isso for parte do trabalho real;
+- revisar um alerta e registrar uma decisão.
 
-Os modelos são propostas de interação, não registros de testes com usuários. As frequências são estimativas; H01 (preferência pela timeline) e H02 (compreensão dos indicadores de critérios) permanecem abertas. Um critério aprovado pelo sistema não substitui a conferência humana. Anotações, pareceres e comparações podem ser feitos nos materiais externos das personas, sem novas telas de cadastro, histórico ou relatório.
+Um CRUD pode gerar tarefas relevantes, mas “cadastrar usuário” só merece modelagem se tiver significado no domínio (papéis, validações, riscos, permissões, dependências).
 
 ## Seleção das tarefas
 
-| ID | Tarefa | Persona/cenário de origem | Frequência/criticidade estimada | Autor responsável |
+`[H]` Os 12 modelos são propostas de interação baseadas nas [Entregas 1](01_conhecendo_o_problema.md), [2](02_analise_concorrencia.md), [3](03_personas_contexto_jornada.md) e [4](04_cenarios_problema.md), revisadas. O tema do TCC fundamenta o recorte de perguntas, configuração, acompanhamento e conferência das respostas. H01 (preferência por timeline) e H02 (compreensão dos indicadores) permanecem abertas; checagens automáticas não comprovam correção científica, viabilidade ou aprendizagem.
+
+Cada tarefa distingue **preparar os materiais de origem** de **inserir a pergunta na interface**. A entrada ocorre uma única vez. Em T03, a pergunta e o modelo permanecem associados à comparação, e muda-se apenas o fluxo no segundo envio. As duas respostas devem continuar disponíveis e identificadas na mesma sessão para consulta, sem copiar resultados para outro aplicativo. Essa retenção durante a tarefa é uma decisão de design derivada de F03, sem pressupor histórico persistente.
+
+As fontes de conferência têm uso definido: artigos/livros e caderno de cálculo em T01; regras do caso em T02; referência de resposta da questão selecionada em T03 (gabarito, com justificativa quando disponível); lista, slides e caderno de aula em T04. São materiais das atividades descritas em C01–C04, consultados pela pessoa; não se exige enviá-los ao sistema. Os registros mantidos são produtos dessas atividades: dedução ou dúvida no caderno de cálculo (T01), estimativa na planilha e conclusão no parecer técnico em elaboração (T02), resolução própria ou dúvida no caderno de estudo (T04). Não se exige arquivar ou transcrever todas as saídas para conseguir usar a interface.
+
+`[?]` Estratégias de conferência, necessidade de registro posterior e compreensão dos dados ainda dependem de investigação com usuários. Os modelos não são relatos de uso ou comprovação de implementação; não houve teste com participantes nesta revisão.
+
+| ID | Tarefa | Persona/cenário de origem | Frequência/criticidade | Autor responsável |
 |---|---|---|---|---|
 | T01 | Conferir uma resposta científica | P01 — Dra. Mariana Siqueira / C01; R01, R04; F01, F02, F04 | Frequente na pesquisa / alta | Pedro Henrique Correia de Oliveira — 22.222.009-7 |
 | T02 | Avaliar consumo e critérios | P02 — Carlos Eduardo Prado / C02; R02, R04; F01, F02, F04 | A cada avaliação técnica / alta | Vitor Monteiro Vianna — 22.223.085-6 |
 | T03 | Comparar fluxos e inspecionar contexto | P03 — Lucas Zanin / C03; R02, R03; F01–F04 | A cada experimento / alta | Pedro Henrique Satoru Lima Takahashi — 22.123.019-6 |
 | T04 | Compreender um exercício | P04 — Beatriz Fagundes / C04; R01, R04; F01, F04 | A cada sessão de estudo / alta | Hugo Emílio Nomura — 22.123.051-9 |
 
-P01–P04 são personas da Entrega 3; C01–C04, cenários da Entrega 4; F01–F04, requisitos da Entrega 1; R01–R04, relações na [rastreabilidade](../RASTREABILIDADE.md). A numeração dos nós é local a cada modelo.
+`[H]` Frequências e criticidades são estimativas, sem medição. P01–P04 são proto-personas da Entrega 3; C01–C04, cenários da Entrega 4; F01–F04, requisitos da Entrega 1; R01–R04, relações na [rastreabilidade](../RASTREABILIDADE.md). A numeração dos nós é local a cada modelo.
 
-### Como ler os modelos
+**Como ler os modelos:**
 
 - **HTA:** as ligações mostram a hierarquia; `>` indica sequência e `/` indica alternativa. As relações entre subtarefas aparecem abaixo do texto de cada objetivo decomposto. A linha inferior nas caixas das folhas identifica operações. Condições e repetições são detalhadas nos planos.
-- **GOMS:** `GOAL` é uma meta; `METHOD` é uma maneira de alcançá-la; `SR` é a regra de seleção. Operadores externos são ações como clicar e digitar; internos são leitura, comparação e decisão. Quando há um caminho único, os operadores aparecem diretamente sob o objetivo, como no exemplo da aula. A análise é qualitativa, sem estimativas KLM.
+- **GOMS:** `GOAL` identifica uma meta, `METHOD` uma sequência alternativa e `SEL. RULE` a condição de seleção. Cada operador recebe um código hierárquico `OP.`, como `OP. 2.2.B.1`, e descreve uma ação ou comparação elementar no nível de interação adotado. Os códigos são locais a cada GOMS. As metas seguem a ordem apresentada; métodos irmãos são alternativas. A análise é qualitativa, sem estimativas KLM.
 - **CTT:** `U` = tarefa do usuário fora do harness; `I` = interação com o harness; `S` = processamento do sistema; `A` = composição abstrata de tarefas. As relações temporais estão no nó abstrato e na legenda; as arestas mostram a decomposição. Os tipos são identificados por letras em lugar dos ícones tradicionais.
 
 Os oito diagramas Mermaid ficam no próprio Markdown, que também é sua fonte editável.
 
-**Limite comum:** se houver falha técnica ou interrupção, identificar o estado e registrar a pendência, sem tratar saída parcial como conclusão da tarefa. Os modelos detalham o percurso principal e as decisões sobre o resultado, sem decompor mecanismos internos de recuperação do serviço.
+**Limite comum:** se houver falha técnica ou interrupção, reconhecer que a tarefa não terminou, sem tratar saída parcial como resposta conferida. Os modelos detalham o percurso principal e as decisões sobre o resultado, sem decompor mecanismos internos de recuperação do serviço.
+
+> Priorize tarefas necessárias para que o usuário alcance objetivos centrais. Não desperdice a modelagem em ações triviais isoladas, como “clicar em login”, se o objetivo relevante é maior. Da mesma forma, não modele o funcionamento interno do algoritmo como se fosse uma tarefa humana.
 
 ---
 
-## Aluno 1 — Pedro Henrique Correia de Oliveira
-
 <a id="hta01"></a>
 
-### HTA01 — T01: Conferir uma resposta científica
+## HTA — T01 Conferir uma resposta científica
 
 **Autor(a):** Pedro Henrique Correia de Oliveira — 22.222.009-7
 
-#### Descrição da tarefa
+### Descrição da tarefa
 
-Mariana precisa conferir se a resposta a uma questão científica respeita suas premissas. A tarefa começa com o enunciado e as referências disponíveis no laboratório e termina com uma decisão fundamentada de aproveitamento ou uma pendência identificada. A origem é P01/C01 e a jornada da Entrega 3.
+Mariana precisa conferir se a resposta a uma questão científica respeita suas premissas. A tarefa começa com o enunciado, os artigos/livros de referência e o caderno de cálculo disponíveis no laboratório; termina com a dedução conferida ou uma dúvida localizada nesse caderno, para decidir seu aproveitamento e discussão com o orientador. A origem é P01/C01 e a jornada da Entrega 3.
 
-#### Diagrama
+### Diagrama
 
 ```mermaid
 flowchart LR
@@ -70,9 +83,9 @@ flowchart LR
     h3["3. Conferir resposta<br/>3.1 &gt; 3.2"]
     h3_1["3.1. Ler etapas, critérios e<br/>síntese<hr/>"]
     h3_2["3.2. Confrontar com<br/>premissas e fontes<hr/>"]
-    h4["4. Registrar decisão<br/>4.1 / 4.2"]
-    h4_1["4.1. Copiar resposta<br/>conferida<hr/>"]
-    h4_2["4.2. Anotar inconsistência<br/>ou dúvida<hr/>"]
+    h4["4. Consolidar conferência<br/>no caderno<br/>4.1 / 4.2"]
+    h4_1["4.1. Reconstruir dedução<br/>conferida no caderno<hr/>"]
+    h4_2["4.2. Localizar dúvida no<br/>caderno de cálculo<hr/>"]
     h0 --- h1
     h1 --- h1_1
     h1 --- h1_2
@@ -90,7 +103,7 @@ flowchart LR
 
 *Figura 1 — HTA01. Fonte: elaboração da equipe, com base em P01/C01.*
 
-#### Decomposição e planos
+### Decomposição e planos
 
 | ID | Objetivo/operação | Plano/ordem | Problema ou decisão de design observada |
 |---|---|---|---|
@@ -104,86 +117,179 @@ flowchart LR
 | 2.3 | Consultar progresso | Repetir a consulta nas atualizações até o estado final. | Distinguir conclusão e falha. |
 | 3 | Conferir resposta | 3.1 > 3.2; repetir por premissa relevante. | O indicador automático não substitui a conferência. |
 | 3.1 | Ler etapas, critérios e síntese | Abrir os detalhes necessários. | Disponibilizar justificativas dos critérios. |
-| 3.2 | Confrontar com premissas e fontes | Comparar a dedução com as referências. | Apoiar a identificação de contradições. |
-| 4 | Registrar decisão | 4.1 / 4.2: aproveitar se a conferência permitir; caso contrário, registrar pendência. | A decisão pertence à pesquisadora. |
-| 4.1 | Copiar resposta conferida | Colar nas anotações externas e verificar o texto. | Preservar o conteúdo transferido. |
-| 4.2 | Anotar inconsistência ou dúvida | Registrar a premissa e o trecho a revisar. | Não apresentar uma dúvida como validação. |
+| 3.2 | Confrontar com premissas e fontes | Conferir equações, unidades e restrições nos artigos/livros separados para a análise. | Apoiar a identificação de contradições, sem tratar a justificativa gerada como fonte independente. |
+| 4 | Consolidar conferência no caderno | 4.1 / 4.2: reconstruir a dedução se a conferência permitir; caso contrário, localizar a dúvida. | A decisão pertence à pesquisadora. |
+| 4.1 | Reconstruir dedução conferida no caderno | Relacionar no caderno de cálculo as equações verificadas às premissas e às fontes, para discussão com o orientador. | Produzir a dedução anotada de C01, sem copiar integralmente a resposta. |
+| 4.2 | Localizar dúvida no caderno de cálculo | Anotar a equação, a restrição e o trecho do artigo que precisam de revisão. | Não apresentar uma dúvida como validação. |
 
 **Interpretação:** Preparar, executar e conferir são etapas diferentes. O aproveitamento depende da comparação com fontes, inclusive quando todos os critérios automáticos aparecem aprovados.
 
-**Verificação do HTA:** a meta 0 é um objetivo do usuário; os planos cobrem preparação, execução e conclusão, com condições e repetições quando necessárias; as folhas descrevem ações e verificações, sem decompor o código.
+**Verificação do HTA:**
+
+- O objetivo 0 representa uma meta do usuário?
+- As subtarefas são necessárias e suficientes?
+- Os **planos** indicam ordem, alternativa, repetição ou condição?
+- A decomposição parou em nível útil para projeto de interação?
+
+---
 
 <a id="goms01"></a>
 
-### GOMS01 — T01: Conferir uma resposta científica
+## GOMS — T01 Conferir uma resposta científica
 
 **Autor(a):** Pedro Henrique Correia de Oliveira — 22.222.009-7
 
-#### Goal
+### Goal
 
 `G0: Obter e conferir uma resposta científica para decidir seu aproveitamento.`
 
-#### Métodos, operadores e regras de seleção
+### Métodos, operadores e regras de seleção
 
 ```text
-GOAL G0: obter e conferir uma resposta científica
-  GOAL G1: inserir a pergunta e suas premissas
-    METHOD M1A: digitar a pergunta
-      SR1A: usar quando o texto completo ainda não estiver em meio digital.
-      OP externo: clicar no campo e digitar enunciado e premissas.
-      OP interno: comparar o texto com o original.
-      OP externo: corrigir eventuais omissões.
-    METHOD M1B: colar a pergunta preparada
-      SR1B: usar quando o texto completo já estiver em um documento digital.
-      OP externo: selecionar e copiar o texto de origem.
-      OP externo: clicar no campo de pergunta e colar.
-      OP interno: conferir se símbolos e premissas foram preservados.
-      OP externo: corrigir eventuais omissões.
-  GOAL G2: iniciar a execução
-    OP interno: conferir modelo e fluxo Ralph.
-    OP externo: ajustar a seleção, se necessário, e clicar em enviar.
-    OP interno: reconhecer a confirmação de recebimento.
-  GOAL G3: acompanhar a execução
-    OP interno: ler estado e etapa atual nas atualizações, até o término.
-  GOAL G4: conferir a resposta
-    OP externo: abrir os detalhes das etapas relevantes.
-    OP interno: ler critérios, justificativas e síntese.
-    OP interno: comparar cada premissa com as referências disponíveis.
-  GOAL G5: registrar a decisão
-    OP interno: decidir se a resposta pode ser aproveitada.
-    OP externo: se puder, copiar para as anotações.
-    OP interno: conferir o conteúdo colado.
-    OP externo: se não puder aproveitar, anotar o trecho e a dúvida.
+GOAL 0: conferir a resposta científica para decidir seu aproveitamento
+  GOAL 1: preparar a pergunta
+    GOAL 1.1: inserir a pergunta uma única vez
+      METHOD 1.1.A: digitar a entrada
+        (SEL. RULE: o texto de origem não está disponível em formato digital)
+        OP. 1.1.A.1: apontar para o campo de pergunta.
+        OP. 1.1.A.2: clicar no campo de pergunta.
+        OP. 1.1.A.3: digitar o texto de origem.
+      METHOD 1.1.B: colar a entrada preparada
+        (SEL. RULE: o texto de origem está disponível em documento digital)
+        OP. 1.1.B.1: ativar o documento de origem.
+        OP. 1.1.B.2: selecionar o trecho do enunciado.
+        OP. 1.1.B.3: acionar Ctrl+C.
+        OP. 1.1.B.4: ativar a janela do harness.
+        OP. 1.1.B.5: apontar para o campo de pergunta.
+        OP. 1.1.B.6: clicar no campo de pergunta.
+        OP. 1.1.B.7: acionar Ctrl+V.
+    GOAL 1.2: conferir um trecho do enunciado [por trecho]
+      OP. 1.2.1: ler o trecho do enunciado de origem.
+      OP. 1.2.2: ler o trecho do enunciado inserido.
+      OP. 1.2.3: comparar o trecho inserido com o trecho de origem.
+      METHOD 1.2.A: manter o trecho
+        (SEL. RULE: o trecho inserido corresponde ao original)
+        OP. 1.2.A.1: reconhecer a correspondência do trecho.
+      METHOD 1.2.B: corrigir o trecho
+        (SEL. RULE: há diferença entre o trecho inserido e o original)
+        OP. 1.2.B.1: selecionar o trecho divergente no campo de pergunta.
+        OP. 1.2.B.2: digitar o conteúdo correto nesse trecho.
+        OP. 1.2.B.3: ler o trecho corrigido.
+        OP. 1.2.B.4: comparar o trecho corrigido com o original.
+  GOAL 2: iniciar a execução
+    GOAL 2.1: confirmar o modelo pretendido
+      OP. 2.1.1: ler o rótulo do modelo selecionado.
+      OP. 2.1.2: comparar o modelo selecionado com o pretendido.
+      METHOD 2.1.A: manter a seleção
+        (SEL. RULE: o modelo selecionado é o pretendido)
+        OP. 2.1.A.1: reconhecer a seleção correspondente.
+      METHOD 2.1.B: alterar a seleção
+        (SEL. RULE: o modelo selecionado difere do pretendido)
+        OP. 2.1.B.1: apontar para a opção do modelo pretendido.
+        OP. 2.1.B.2: clicar nessa opção.
+        OP. 2.1.B.3: ler o novo rótulo selecionado.
+        OP. 2.1.B.4: comparar o novo rótulo com o modelo pretendido.
+    GOAL 2.2: confirmar o fluxo Ralph
+      OP. 2.2.1: ler o rótulo do fluxo selecionado.
+      OP. 2.2.2: comparar o fluxo selecionado com Ralph.
+      METHOD 2.2.A: manter o fluxo
+        (SEL. RULE: o fluxo selecionado é o pretendido)
+        OP. 2.2.A.1: reconhecer o fluxo correspondente.
+      METHOD 2.2.B: alterar o fluxo
+        (SEL. RULE: o fluxo selecionado difere do pretendido)
+        OP. 2.2.B.1: apontar para a opção Ralph.
+        OP. 2.2.B.2: clicar nessa opção.
+        OP. 2.2.B.3: ler o novo rótulo de fluxo.
+        OP. 2.2.B.4: comparar o novo rótulo com Ralph.
+    GOAL 2.3: enviar a entrada preparada
+      OP. 2.3.1: apontar para Enviar.
+      OP. 2.3.2: clicar em Enviar.
+      OP. 2.3.3: perceber a confirmação de início.
+  GOAL 3: reconhecer o término da execução
+    OP. 3.1: ler o estado da execução.
+    METHOD 3.A: acompanhar a execução em andamento
+      (SEL. RULE: o estado indica processamento em andamento)
+      OP. 3.A.1: ler o rótulo da etapa atual.
+      OP. 3.A.2: aguardar a indicação de término.
+      OP. 3.A.3: ler o estado final.
+    METHOD 3.B: reconhecer a execução concluída
+      (SEL. RULE: o estado já indica conclusão com resposta disponível)
+      OP. 3.B.1: ler a indicação de conclusão.
+  GOAL 4: conferir uma premissa científica [por premissa relevante]
+    GOAL 4.1: consultar o argumento da etapa
+      OP. 4.1.1: ler o rótulo da etapa.
+      OP. 4.1.2: ler o indicador do critério.
+      METHOD 4.1.A: ler o argumento visível
+        (SEL. RULE: a explicação da etapa está visível)
+        OP. 4.1.A.1: ler a justificativa da etapa.
+      METHOD 4.1.B: revelar o argumento recolhido
+        (SEL. RULE: a explicação da etapa está recolhida)
+        OP. 4.1.B.1: apontar para o controle de detalhes da etapa.
+        OP. 4.1.B.2: clicar nesse controle.
+        OP. 4.1.B.3: ler a justificativa da etapa.
+    GOAL 4.2: conferir a premissa empregada
+      OP. 4.2.1: ler a premissa no enunciado.
+      OP. 4.2.2: ler a premissa empregada no argumento.
+      OP. 4.2.3: comparar a premissa empregada com a original.
+    GOAL 4.3: conferir a equação com a fonte
+      OP. 4.3.1: ler a equação do argumento.
+      OP. 4.3.2: ler a equação correspondente no artigo ou livro.
+      OP. 4.3.3: comparar as duas equações.
+    GOAL 4.4: conferir a unidade da grandeza
+      OP. 4.4.1: ler a unidade empregada no argumento.
+      OP. 4.4.2: ler a unidade exigida pela referência.
+      OP. 4.4.3: comparar as duas unidades.
+    GOAL 4.5: conferir a conclusão da síntese
+      OP. 4.5.1: ler a conclusão da síntese.
+      OP. 4.5.2: comparar a conclusão com a premissa conferida.
+  GOAL 5: consolidar a conferência do trecho
+    OP. 5.1: reconhecer a presença ou ausência de dúvida remanescente.
+    METHOD 5.A: reconstruir a dedução conferida
+      (SEL. RULE: as premissas, equações e unidades do trecho foram justificadas sem dúvida remanescente)
+      GOAL 5.A.1: elaborar uma equação no caderno de cálculo [por equação conferida]
+        OP. 5.A.1.1: escrever a equação conferida no caderno.
+        OP. 5.A.1.2: escrever a premissa correspondente.
+        OP. 5.A.1.3: anotar a página da fonte utilizada.
+    METHOD 5.B: localizar a dúvida para revisão
+      (SEL. RULE: ao menos uma premissa, equação ou unidade do trecho permanece sem justificativa)
+      OP. 5.B.1: identificar a equação ou passagem em dúvida.
+      OP. 5.B.2: anotar essa passagem no caderno de cálculo.
+      OP. 5.B.3: anotar a restrição que precisa de revisão.
+      OP. 5.B.4: anotar a página da fonte a discutir com o orientador.
 ```
 
-**Interpretação:** G1–G5 são sequenciais. Digitar e colar são métodos para a mesma entrada; a auditoria continua obrigatória nos dois caminhos. A conferência do conteúdo colado em G5 só ocorre no caminho de aproveitamento.
+**Interpretação:** As metas 1–5 seguem a ordem da tarefa. Em 1.1 seleciona-se apenas um método de entrada; 1.2 confere um trecho por vez. As metas de 4 são instanciadas para cada premissa relevante; equação e unidade são comparações distintas. A seleção em 5 leva à dedução anotada ou à dúvida localizada no caderno de cálculo de C01. A aprovação automática do critério não é a regra para aproveitar a resposta.
+
+> Não chame qualquer passo de “método”. Em GOMS, métodos são sequências alternativas capazes de atingir uma meta; regras de seleção explicam quando escolher entre eles.
+
+---
 
 <a id="ctt01"></a>
 
-### CTT01 — T01: Conferir uma resposta científica
+## CTT — T01 Conferir uma resposta científica
 
 **Autor(a):** Pedro Henrique Correia de Oliveira — 22.222.009-7
 
-#### Descrição
+### Descrição
 
-O modelo distingue a preparação das referências, o envio, a execução acompanhada e o julgamento humano. A conferência final utiliza a resposta concluída.
+O modelo distingue reunir enunciado e artigos/livros, inserir a pergunta uma vez, acompanhar a execução e julgar a resposta com essas fontes. A elaboração no caderno de cálculo é trabalho da pesquisadora, fora da interação com o harness.
 
-#### Diagrama
+### Diagrama
 
 ```mermaid
 flowchart LR
     c0["0 [A] Conferir resposta<br/>científica<br/>1 &gt;&gt; 2 []&gt;&gt; 3 []&gt;&gt; 4 []&gt;&gt; 5"]
-    c1["1 [U] Reunir questão e<br/>referências"]
+    c1["1 [U] Reunir enunciado,<br/>artigos e livros"]
     c2["2 [I] Preparar entrada,<br/>conferir configuração e<br/>enviar"]
     c3["3 [A] Executar e acompanhar<br/>3.1 |[]| 3.2"]
     c3_1["3.1 [S] Processar e publicar<br/>estados e resposta"]
     c3_2["3.2 [I] Consultar progresso<br/>até o término"]
     c4["4 [I] Consultar etapas,<br/>critérios e síntese"]
-    c5["5 [A] Avaliar e registrar<br/>5.1 &gt;&gt; 5.2"]
-    c5_1["5.1 [U] Confrontar com<br/>fontes e decidir"]
-    c5_2["5.2 [A] Registrar decisão<br/>5.2.1 [] 5.2.2"]
-    c5_2_1["5.2.1 [I] Copiar resposta<br/>conferida para anotações"]
-    c5_2_2["5.2.2 [U] Anotar dúvida ou<br/>inconsistência"]
+    c5["5 [A] Concluir conferência<br/>5.1 &gt;&gt; 5.2"]
+    c5_1["5.1 [U] Conferir premissas<br/>nos artigos/livros e decidir"]
+    c5_2["5.2 [A] Elaborar no caderno<br/>5.2.1 [] 5.2.2"]
+    c5_2_1["5.2.1 [U] Reconstruir dedução<br/>conferida no caderno"]
+    c5_2_2["5.2.2 [U] Localizar dúvida no<br/>caderno de cálculo"]
     c0 --- c1
     c0 --- c2
     c0 --- c3
@@ -199,32 +305,32 @@ flowchart LR
 
 *Figura 2 — CTT01. Fonte: elaboração da equipe, com base em P01/C01.*
 
-#### Legenda e relações temporais usadas
+### Legenda e relações temporais usadas
 
 | Operador/relação | Significado no diagrama | Exemplo no modelo |
 |---|---|---|
 | `>>` | Sequência: a segunda tarefa começa após a primeira. | Reunir referências antes de preparar a entrada. |
 | `[]>>` | Sequência com passagem de informação. | A execução fornece a resposta para consulta e julgamento. |
 | `\|[]\|` | Concorrência com comunicação. | Publicação de estados e consulta do progresso. |
-| `[]` | Escolha de uma alternativa naquela ocorrência. | Copiar a resposta conferida ou anotar uma pendência. |
+| `[]` | Escolha de uma alternativa naquela ocorrência. | Reconstruir a dedução conferida ou localizar a dúvida no caderno. |
 
-**Interpretação:** 3.2 admite consultas repetidas até o estado final. O julgamento em 5.1 orienta a escolha de 5.2. A cópia inclui conferir o texto nas anotações de destino. Se a execução falhar, registrar a pendência sem seguir para aproveitamento.
+**Interpretação:** 3.2 admite consultas repetidas até o estado final. O julgamento em 5.1 orienta a escolha de 5.2. As duas folhas de 5.2 são tarefas U: produzem uma dedução ou uma dúvida no caderno, usando o julgamento anterior, sem exigir um arquivo de exportação. A escolha vale por trecho conferido; a análise pode ser repetida para outro trecho. Se a execução falhar, não seguir para aproveitamento.
+
+Identifique, quando aplicável, tarefas de usuário, sistema, interação e tarefas abstratas. Verifique se concorrência, escolha, habilitação, desabilitação e repetição estão representadas corretamente segundo a notação adotada em aula.
 
 ---
 
-## Aluno 2 — Vitor Monteiro Vianna
-
 <a id="hta02"></a>
 
-### HTA02 — T02: Avaliar consumo e critérios
+## HTA — T02 Avaliar consumo e critérios
 
 **Autor(a):** Vitor Monteiro Vianna — 22.223.085-6
 
-#### Descrição da tarefa
+### Descrição da tarefa
 
-Carlos precisa selecionar o modelo de uma execução e avaliar seu consumo e o atendimento às regras do caso. Começa com a pergunta e os critérios disponíveis e termina com uma avaliação registrada para seu parecer técnico. O contexto é a preparação de uma análise corporativa em notebook, conforme P02/C02.
+Carlos precisa selecionar o modelo de uma execução e avaliar seu consumo e o atendimento às regras do caso. Começa com o caso fictício e suas regras disponíveis e termina com uma conclusão sobre continuar ou suspender a avaliação, justificada no parecer técnico que Carlos já está redigindo. A planilha de estimativa de C02 recebe somente o cálculo de custo e suas lacunas. O contexto é a preparação de uma análise corporativa em notebook, conforme P02/C02.
 
-#### Diagrama
+### Diagrama
 
 ```mermaid
 flowchart LR
@@ -236,10 +342,10 @@ flowchart LR
     h2_1["2.1. Inserir texto e enviar<br/>no Ralph<hr/>"]
     h2_2["2.2. Consultar progresso e<br/>consumo<hr/>"]
     h3["3. Conferir resultados<br/>3.1 &gt; 3.2 &gt; 3.3"]
-    h3_1["3.1. Conferir tokens por<br/>etapa e total<hr/>"]
+    h3_1["3.1. Conferir tokens<br/>disponíveis e total<hr/>"]
     h3_2["3.2. Comparar critérios e<br/>justificativas<hr/>"]
     h3_3["3.3. Avaliar custo<br/>disponível<hr/>"]
-    h4["4. Registrar avaliação no<br/>parecer<hr/>"]
+    h4["4. Justificar continuidade<br/>no parecer técnico<hr/>"]
     h0 --- h1
     h1 --- h1_1
     h1 --- h1_2
@@ -255,80 +361,213 @@ flowchart LR
 
 *Figura 3 — HTA02. Fonte: elaboração da equipe, com base em P02/C02.*
 
-#### Decomposição e planos
+### Decomposição e planos
 
 | ID | Objetivo/operação | Plano/ordem | Problema ou decisão de design observada |
 |---|---|---|---|
 | 0 | Avaliar consumo e critérios | 1 > 2 > 3 > 4. | Escolher o modelo é apenas parte da tarefa. |
 | 1 | Preparar execução | 1.1 > 1.2. | Relacionar a escolha ao caso avaliado. |
-| 1.1 | Reunir pergunta e critérios | Consultar o material do caso e identificar suas regras. | Manter as regras disponíveis para conferência. |
+| 1.1 | Reunir pergunta e critérios | Identificar no dossiê fictício o enunciado e as regras; ainda não inserir texto na interface. | Separar preparação do material e entrada da pergunta. |
 | 1.2 | Selecionar e conferir modelo | Manter a seleção se for a desejada; senão, alterar e conferir. | Exibir claramente o modelo escolhido. |
 | 2 | Executar e acompanhar | 2.1 > 2.2. | Dar feedback de recebimento e execução. |
 | 2.1 | Inserir texto e enviar no Ralph | Revisar pergunta, critérios e fluxo antes de enviar. | A tarefa usa texto, sem depender de upload. |
 | 2.2 | Consultar progresso e consumo | Repetir nas atualizações até o estado final. | Distinguir consumo parcial e final. |
 | 3 | Conferir resultados | 3.1 > 3.2 > 3.3. | Consumo e atendimento às regras são verificações diferentes. |
-| 3.1 | Conferir tokens por etapa e total | Verificar a composição do total, incluindo tentativas adicionais exibidas. | Não somar um total às suas próprias parcelas. |
+| 3.1 | Conferir tokens disponíveis e total | Identificar unidades e se as contagens são parcelas ou acumulados; não somar acumulados entre si. | Informar o significado de cada métrica e reconhecer dados insuficientes. |
 | 3.2 | Comparar critérios e justificativas | Confrontar cada justificativa com a regra do caso. | Aprovação automática não equivale a parecer humano. |
-| 3.3 | Avaliar custo disponível | Com contagens e tarifas conhecidas, estimar na planilha; senão, registrar custo indeterminado. | Tokens não são um valor monetário. |
-| 4 | Registrar avaliação no parecer | Anotar modelo, consumo, critérios, pendências e conclusão. | Uma avaliação desfavorável também é resultado válido. |
+| 3.3 | Avaliar custo disponível | Usar contagens e tarifas conhecidas na planilha de estimativa de C02; se faltarem, indicar nela custo indeterminado e os dados ausentes. | Tokens não são um valor monetário; a tarefa não pressupõe cálculo financeiro automático. |
+| 4 | Justificar continuidade no parecer técnico | Sintetizar no parecer em elaboração se a configuração merece mais testes, relacionando a regra conferida e a estimativa ou lacuna da planilha. | Uma conclusão desfavorável ou inconclusiva também é válida; não arquivar toda a saída. |
 
-**Interpretação:** A configuração identifica o que foi avaliado. A telemetria apoia a análise de consumo, e as justificativas permitem conferir as regras. O registro reúne as duas análises sem afirmar viabilidade quando faltam dados.
+**Interpretação:** Preparar o dossiê em 1.1 não significa inseri-lo na interface: a entrada textual ocorre somente em 2.1. As regras são usadas novamente em 3.2 para julgar a resposta. A interface apoia a consulta de consumo e justificativas; a estimativa na planilha e a conclusão no parecer são produtos profissionais já presentes em C02, com destino definido. Dados ausentes sustentam uma conclusão inconclusiva, sem afirmar viabilidade.
 
-**Verificação do HTA:** a meta 0 é um objetivo do usuário; os planos cobrem preparação, execução e conclusão, com condições e repetições quando necessárias; as folhas descrevem ações e verificações, sem decompor o código.
+**Verificação do HTA:**
+
+- O objetivo 0 representa uma meta do usuário?
+- As subtarefas são necessárias e suficientes?
+- Os **planos** indicam ordem, alternativa, repetição ou condição?
+- A decomposição parou em nível útil para projeto de interação?
+
+---
 
 <a id="goms02"></a>
 
-### GOMS02 — T02: Avaliar consumo e critérios
+## GOMS — T02 Avaliar consumo e critérios
 
 **Autor(a):** Vitor Monteiro Vianna — 22.223.085-6
 
-#### Goal
+### Goal
 
 `G0: Avaliar uma execução com modelo, consumo e atendimento aos critérios identificados.`
 
-#### Métodos, operadores e regras de seleção
+### Métodos, operadores e regras de seleção
 
 ```text
-GOAL G0: avaliar consumo e critérios de uma execução
-  GOAL G1: deixar o modelo pretendido selecionado
-    METHOD M1A: manter a seleção atual
-      SR1A: usar quando o modelo exibido for o pretendido.
-      OP interno: ler o nome do modelo selecionado.
-      OP interno: comparar com o modelo previsto para a avaliação.
-    METHOD M1B: alterar a seleção
-      SR1B: usar quando o modelo exibido for diferente do pretendido.
-      OP externo: abrir o seletor e selecionar o modelo pretendido.
-      OP interno: conferir o nome exibido após a seleção.
-  GOAL G2: executar o caso
-    OP externo: inserir pergunta e critérios.
-    OP interno: conferir texto e fluxo selecionado.
-    OP externo: selecionar Ralph se necessário e clicar em enviar.
-    OP interno: reconhecer o início e ler progresso e consumo até o término.
-  GOAL G3: conferir consumo e critérios
-    OP externo: abrir os detalhes de consumo por etapa.
-    OP interno: ler contagens e conferir sua relação com o total.
-    OP externo: abrir as justificativas dos critérios.
-    OP interno: comparar cada justificativa com a regra do caso.
-    OP interno: verificar se há tarifas e contagens suficientes para estimar custo.
-    OP externo: se houver, registrar a estimativa na planilha; senão, anotar a falta.
-  GOAL G4: registrar avaliação
-    OP interno: decidir se a avaliação é favorável, desfavorável ou inconclusiva.
-    OP externo: anotar modelo, consumo, critérios e conclusão no parecer externo.
+GOAL 0: avaliar consumo e critérios para justificar a continuidade da avaliação
+  GOAL 1: preparar o caso fictício
+    GOAL 1.1: inserir uma única vez o texto do caso com suas regras
+      METHOD 1.1.A: digitar a entrada
+        (SEL. RULE: o texto de origem não está disponível em formato digital)
+        OP. 1.1.A.1: apontar para o campo de pergunta.
+        OP. 1.1.A.2: clicar no campo de pergunta.
+        OP. 1.1.A.3: digitar o texto de origem.
+      METHOD 1.1.B: colar a entrada preparada
+        (SEL. RULE: o texto de origem está disponível em documento digital)
+        OP. 1.1.B.1: ativar o documento de origem.
+        OP. 1.1.B.2: selecionar o trecho do enunciado.
+        OP. 1.1.B.3: acionar Ctrl+C.
+        OP. 1.1.B.4: ativar a janela do harness.
+        OP. 1.1.B.5: apontar para o campo de pergunta.
+        OP. 1.1.B.6: clicar no campo de pergunta.
+        OP. 1.1.B.7: acionar Ctrl+V.
+    GOAL 1.2: conferir um trecho do caso com suas regras [por trecho]
+      OP. 1.2.1: ler o trecho do caso com suas regras de origem.
+      OP. 1.2.2: ler o trecho do caso com suas regras inserido.
+      OP. 1.2.3: comparar o trecho inserido com o trecho de origem.
+      METHOD 1.2.A: manter o trecho
+        (SEL. RULE: o trecho inserido corresponde ao original)
+        OP. 1.2.A.1: reconhecer a correspondência do trecho.
+      METHOD 1.2.B: corrigir o trecho
+        (SEL. RULE: há diferença entre o trecho inserido e o original)
+        OP. 1.2.B.1: selecionar o trecho divergente no campo de pergunta.
+        OP. 1.2.B.2: digitar o conteúdo correto nesse trecho.
+        OP. 1.2.B.3: ler o trecho corrigido.
+        OP. 1.2.B.4: comparar o trecho corrigido com o original.
+    GOAL 1.3: confirmar o modelo pretendido
+      OP. 1.3.1: ler o rótulo do modelo selecionado.
+      OP. 1.3.2: comparar o modelo selecionado com o pretendido.
+      METHOD 1.3.A: manter a seleção
+        (SEL. RULE: o modelo selecionado é o pretendido)
+        OP. 1.3.A.1: reconhecer a seleção correspondente.
+      METHOD 1.3.B: alterar a seleção
+        (SEL. RULE: o modelo selecionado difere do pretendido)
+        OP. 1.3.B.1: apontar para a opção do modelo pretendido.
+        OP. 1.3.B.2: clicar nessa opção.
+        OP. 1.3.B.3: ler o novo rótulo selecionado.
+        OP. 1.3.B.4: comparar o novo rótulo com o modelo pretendido.
+  GOAL 2: iniciar a execução
+    GOAL 2.1: confirmar o fluxo Ralph
+      OP. 2.1.1: ler o rótulo do fluxo selecionado.
+      OP. 2.1.2: comparar o fluxo selecionado com Ralph.
+      METHOD 2.1.A: manter o fluxo
+        (SEL. RULE: o fluxo selecionado é o pretendido)
+        OP. 2.1.A.1: reconhecer o fluxo correspondente.
+      METHOD 2.1.B: alterar o fluxo
+        (SEL. RULE: o fluxo selecionado difere do pretendido)
+        OP. 2.1.B.1: apontar para a opção Ralph.
+        OP. 2.1.B.2: clicar nessa opção.
+        OP. 2.1.B.3: ler o novo rótulo de fluxo.
+        OP. 2.1.B.4: comparar o novo rótulo com Ralph.
+    GOAL 2.2: enviar a entrada preparada
+      OP. 2.2.1: apontar para Enviar.
+      OP. 2.2.2: clicar em Enviar.
+      OP. 2.2.3: perceber a confirmação de início.
+  GOAL 3: reconhecer o término da execução
+    OP. 3.1: ler o estado da execução.
+    METHOD 3.A: acompanhar a execução em andamento
+      (SEL. RULE: o estado indica processamento em andamento)
+      OP. 3.A.1: ler o rótulo da etapa atual.
+      OP. 3.A.2: aguardar a indicação de término.
+      OP. 3.A.3: ler o estado final.
+    METHOD 3.B: reconhecer a execução concluída
+      (SEL. RULE: o estado já indica conclusão com resposta disponível)
+      OP. 3.B.1: ler a indicação de conclusão.
+  GOAL 4: conferir consumo e regras
+    GOAL 4.1: interpretar o consumo informado
+      OP. 4.1.1: ler a unidade da contagem.
+      OP. 4.1.2: ler o rótulo que identifica parcela ou acumulado.
+      GOAL 4.1.3: estabelecer o consumo total disponível
+        METHOD 4.1.3.A: consultar o total identificado
+          (SEL. RULE: há um total identificado para a execução)
+          OP. 4.1.3.A.1: ler o total da execução.
+          OP. 4.1.3.A.2: ler a identificação da execução associada ao total.
+        METHOD 4.1.3.B: somar parcelas independentes
+          (SEL. RULE: não há total identificado, mas há parcelas completas sem sobreposição)
+          OP. 4.1.3.B.1: ativar a planilha de estimativa de C02.
+          GOAL 4.1.3.B.2: lançar uma parcela [por parcela independente]
+            OP. 4.1.3.B.2.1: apontar para a célula destinada à parcela.
+            OP. 4.1.3.B.2.2: clicar nessa célula.
+            OP. 4.1.3.B.2.3: digitar a contagem da parcela.
+          OP. 4.1.3.B.3: apontar para a célula do total.
+          OP. 4.1.3.B.4: clicar nessa célula.
+          OP. 4.1.3.B.5: digitar a fórmula de soma das parcelas.
+          OP. 4.1.3.B.6: ler o total calculado.
+        METHOD 4.1.3.C: identificar o total indeterminado
+          (SEL. RULE: não há total identificado nem parcelas completas sem sobreposição)
+          OP. 4.1.3.C.1: identificar a contagem ausente ou ambígua.
+          OP. 4.1.3.C.2: anotar essa lacuna na planilha de estimativa.
+    GOAL 4.2: conferir uma regra do caso [por regra]
+      OP. 4.2.1: ler a regra no dossiê fictício.
+      OP. 4.2.2: ler o critério correspondente na execução.
+      OP. 4.2.3: ler a justificativa apresentada.
+      OP. 4.2.4: comparar a recomendação com a regra do dossiê.
+      OP. 4.2.5: classificar o atendimento dessa regra como atendido, contrariado ou indeterminado.
+    GOAL 4.3: estabelecer a estimativa monetária possível
+      METHOD 4.3.A: estimar o custo com dados suficientes
+        (SEL. RULE: há contagens de entrada/saída por chamada e respectivas tarifas com unidade de cobrança
+            conhecida)
+        OP. 4.3.A.1: ativar a planilha de estimativa de C02.
+        GOAL 4.3.A.2: estimar o custo de uma chamada [por chamada da execução]
+          OP. 4.3.A.2.1: ler a contagem de tokens de entrada.
+          OP. 4.3.A.2.2: ler a contagem de tokens de saída.
+          OP. 4.3.A.2.3: ler a tarifa de entrada por unidade de cobrança.
+          OP. 4.3.A.2.4: ler a tarifa de saída por unidade de cobrança.
+          OP. 4.3.A.2.5: selecionar a célula de contagem de entrada.
+          OP. 4.3.A.2.6: digitar a contagem de entrada.
+          OP. 4.3.A.2.7: selecionar a célula de contagem de saída.
+          OP. 4.3.A.2.8: digitar a contagem de saída.
+          OP. 4.3.A.2.9: selecionar a célula de tarifa de entrada.
+          OP. 4.3.A.2.10: digitar a tarifa de entrada.
+          OP. 4.3.A.2.11: selecionar a célula de tarifa de saída.
+          OP. 4.3.A.2.12: digitar a tarifa de saída.
+          OP. 4.3.A.2.13: selecionar a célula de custo da chamada.
+          OP. 4.3.A.2.14: digitar a fórmula do custo da chamada, normalizada pela unidade das tarifas.
+          OP. 4.3.A.2.15: ler o custo da chamada calculado.
+        OP. 4.3.A.3: selecionar a célula do custo total.
+        OP. 4.3.A.4: digitar a fórmula de soma dos custos das chamadas.
+        OP. 4.3.A.5: ler a estimativa total.
+      METHOD 4.3.B: delimitar o custo indeterminado
+        (SEL. RULE: falta alguma contagem, tarifa ou unidade necessária à estimativa)
+        OP. 4.3.B.1: identificar o insumo ausente.
+        OP. 4.3.B.2: ativar a planilha de estimativa de C02.
+        OP. 4.3.B.3: anotar o insumo ausente na planilha.
+        OP. 4.3.B.4: anotar a classificação de custo indeterminado.
+  GOAL 5: justificar a continuidade no parecer técnico
+    OP. 5.1: ativar o documento do parecer em elaboração.
+    OP. 5.2: escrever o modelo avaliado no parecer.
+    OP. 5.3: escrever o fluxo avaliado no parecer.
+    OP. 5.4: escrever a regra determinante da avaliação.
+    OP. 5.5: escrever a estimativa ou lacuna de custo.
+    METHOD 5.A: recomendar avaliação adicional
+      (SEL. RULE: nenhuma regra foi contrariada e há informação suficiente para justificar mais testes)
+      OP. 5.A.1: escrever a recomendação de novos testes.
+      OP. 5.A.2: escrever o fundamento da recomendação.
+    METHOD 5.B: suspender a recomendação
+      (SEL. RULE: ao menos uma regra declarada foi contrariada)
+      OP. 5.B.1: escrever a recomendação de suspensão.
+      OP. 5.B.2: escrever a condição contrariada.
+    METHOD 5.C: manter o parecer inconclusivo
+      (SEL. RULE: nenhuma regra foi identificada como contrariada, mas faltam informações para uma recomendação)
+      OP. 5.C.1: escrever a conclusão inconclusiva.
+      OP. 5.C.2: escrever a informação que falta obter.
 ```
 
-**Interpretação:** G1–G4 são sequenciais. Carlos já tem o caso, suas regras e o modelo que pretende avaliar. Manter e trocar a seleção alcançam a mesma configuração; os dois caminhos exigem depois executar e conferir o caso. Não são acrescentados parâmetros avançados ou preços presumidos.
+**Interpretação:** O texto do caso entra uma vez em 1.1. Em 4.1.3, consultar um total, somar parcelas independentes e identificar a lacuna são alternativas para estabelecer o consumo disponível; acumulados não são somados entre si. O custo em 4.3 exige dados por chamada e tarifas com unidade conhecida, sem valores presumidos. A seleção em 5 distingue continuar, suspender e manter o parecer inconclusivo; a regra contrariada tem prioridade sobre as demais lacunas. Planilha e parecer são os produtos de C02.
+
+> Não chame qualquer passo de “método”. Em GOMS, métodos são sequências alternativas capazes de atingir uma meta; regras de seleção explicam quando escolher entre eles.
+
+---
 
 <a id="ctt02"></a>
 
-### CTT02 — T02: Avaliar consumo e critérios
+## CTT — T02 Avaliar consumo e critérios
 
 **Autor(a):** Vitor Monteiro Vianna — 22.223.085-6
 
-#### Descrição
+### Descrição
 
-O sistema executa e publica métricas enquanto Carlos acompanha os dados. Ao final, ele consulta consumo e critérios e registra sua avaliação fora do harness.
+O sistema processa o caso enquanto Carlos acompanha os estados e métricas. A consulta de consumo e a consulta de critérios precedem o julgamento humano. A planilha de estimativa e o parecer técnico de C02 têm finalidades distintas: calcular o que os dados permitem e justificar a continuidade da avaliação.
 
-#### Diagrama
+### Diagrama
 
 ```mermaid
 flowchart LR
@@ -341,7 +580,9 @@ flowchart LR
     c4["4 [A] Consultar dados finais<br/>4.1 |=| 4.2"]
     c4_1["4.1 [I] Consultar consumo<br/>por etapa e total"]
     c4_2["4.2 [I] Consultar critérios<br/>e justificativas"]
-    c5["5 [U] Confrontar dados e<br/>registrar avaliação"]
+    c5["5 [A] Justificar avaliação<br/>5.1 &gt;&gt; 5.2"]
+    c5_1["5.1 [U] Conferir regras e<br/>estimar custo na planilha"]
+    c5_2["5.2 [U] Justificar continuidade<br/>no parecer técnico"]
     c0 --- c1
     c0 --- c2
     c0 --- c3
@@ -351,11 +592,13 @@ flowchart LR
     c4 --- c4_1
     c4 --- c4_2
     c0 --- c5
+    c5 --- c5_1
+    c5 --- c5_2
 ```
 
 *Figura 4 — CTT02. Fonte: elaboração da equipe, com base em P02/C02.*
 
-#### Legenda e relações temporais usadas
+### Legenda e relações temporais usadas
 
 | Operador/relação | Significado no diagrama | Exemplo no modelo |
 |---|---|---|
@@ -364,41 +607,50 @@ flowchart LR
 | `\|[]\|` | Concorrência com comunicação. | Publicar consumo enquanto Carlos o consulta. |
 | `\|=\|` | Ambas são necessárias, em qualquer ordem, sem sobreposição. | Consultar consumo e consultar critérios. |
 
-**Interpretação:** O acompanhamento se repete até o estado final. As duas consultas de 4 podem ocorrer em qualquer ordem, mas ambas terminam antes de 5. A ordem fixa do HTA/GOMS é um percurso possível. Se faltarem métricas ou tarifas, a avaliação registra essa limitação.
+**Interpretação:** O acompanhamento se repete até o estado final. As duas consultas de 4 podem ocorrer em qualquer ordem, mas ambas terminam antes de 5. A ordem fixa do HTA/GOMS é um percurso possível. O nó 5 explicita o destino dos produtos: estimativa ou lacuna na planilha e justificativa da decisão no parecer de C02. Se faltarem métricas ou tarifas, a decisão reconhece essa limitação.
+
+Identifique, quando aplicável, tarefas de usuário, sistema, interação e tarefas abstratas. Verifique se concorrência, escolha, habilitação, desabilitação e repetição estão representadas corretamente segundo a notação adotada em aula.
 
 ---
 
-## Aluno 3 — Pedro Henrique Satoru Lima Takahashi
-
 <a id="hta03"></a>
 
-### HTA03 — T03: Comparar fluxos e inspecionar contexto
+## HTA — T03 Comparar fluxos e inspecionar contexto
 
 **Autor(a):** Pedro Henrique Satoru Lima Takahashi — 22.123.019-6
 
-#### Descrição da tarefa
+### Descrição da tarefa
 
-Lucas quer comparar a inferência direta com o Ralph Loop para a mesma questão e inspecionar o contexto da execução Ralph. Começa com uma pergunta, uma referência de resposta e um modelo definido. Termina com as duas respostas comparadas e as limitações registradas. O contexto é seu ambiente de experimentação, conforme P03/C03.
+Lucas quer comparar a inferência direta com o Ralph Loop para a mesma questão e examinar as informações de contexto de uma etapa. Começa com uma questão selecionada do experimento de C03 e sua referência de resposta (gabarito, acompanhado de justificativa quando disponível). Prepara uma única entrada e escolhe um modelo comum; os dois fluxos reutilizam essa entrada. Termina com uma comparação fundamentada e uma decisão sobre o que investigar em seguida, inclusive quando a causa permanece desconhecida. Ambas as respostas são consultadas na própria sessão, sem salvamento externo obrigatório. A referência é uma entrada prevista no cenário; não se afirma que um gabarito específico tenha sido coletado nesta atividade. Sem justificativa, a coincidência com o gabarito não valida os passos intermediários.
 
-#### Diagrama
+### Diagrama
 
 ```mermaid
 flowchart LR
-    h0["0. Comparar fluxos e<br/>contexto<br/>1 &gt; 2 &gt; 3 &gt; 4 &gt; 5"]
-    h1["1. Fixar pergunta,<br/>referência e modelo<hr/>"]
+    h0["0. Comparar fluxos e<br/>inspecionar contexto<br/>1 &gt; 2 &gt; 3 &gt; 4 &gt; 5"]
+    h1["1. Preparar comparação<br/>1.1 &gt; 1.2 &gt; 1.3"]
+    h1_1["1.1. Inserir e revisar<br/>pergunta uma vez<hr/>"]
+    h1_2["1.2. Selecionar modelo<br/>comum aos dois fluxos<hr/>"]
+    h1_3["1.3. Separar gabarito e<br/>justificativa do caso<hr/>"]
     h2["2. Obter resposta direta<br/>2.1 &gt; 2.2 &gt; 2.3"]
-    h2_1["2.1. Selecionar Inferência<br/>Simples<hr/>"]
-    h2_2["2.2. Enviar questão e<br/>acompanhar<hr/>"]
-    h2_3["2.3. Preservar resposta e<br/>configuração<hr/>"]
+    h2_1["2.1. Selecionar Direto<hr/>"]
+    h2_2["2.2. Enviar pergunta<br/>preparada e acompanhar<hr/>"]
+    h2_3["2.3. Consultar resposta<br/>direta na sessão<hr/>"]
     h3["3. Obter resposta Ralph<br/>3.1 &gt; 3.2 &gt; 3.3"]
-    h3_1["3.1. Selecionar Ralph com as<br/>mesmas condições<hr/>"]
-    h3_2["3.2. Enviar questão e<br/>acompanhar<hr/>"]
-    h3_3["3.3. Preservar resposta e<br/>configuração<hr/>"]
-    h4["4. Inspecionar contexto<br/>4.1 &gt; 4.2"]
-    h4_1["4.1. Localizar etapa no<br/>Gráfico ou Chat<hr/>"]
-    h4_2["4.2. Examinar contexto<br/>disponibilizado<hr/>"]
-    h5["5. Comparar e registrar<br/>resultados<hr/>"]
+    h3_1["3.1. Alterar apenas o<br/>fluxo para Ralph<hr/>"]
+    h3_2["3.2. Reenviar pergunta<br/>mantida e acompanhar<hr/>"]
+    h3_3["3.3. Consultar resposta Ralph<br/>junto da resposta direta<hr/>"]
+    h4["4. Comparar respostas<br/>4.1 &gt; 4.2"]
+    h4_1["4.1. Confrontar ambas com<br/>gabarito e justificativa<hr/>"]
+    h4_2["4.2. Identificar divergência<br/>ou equivalência<hr/>"]
+    h5["5. Inspecionar e decidir<br/>5.1 &gt; 5.2 &gt; 5.3"]
+    h5_1["5.1. Localizar etapa<br/>relevante<hr/>"]
+    h5_2["5.2. Examinar informações<br/>de contexto disponíveis<hr/>"]
+    h5_3["5.3. Delimitar conclusão e<br/>decidir próximo teste<hr/>"]
     h0 --- h1
+    h1 --- h1_1
+    h1 --- h1_2
+    h1 --- h1_3
     h0 --- h2
     h2 --- h2_1
     h2 --- h2_2
@@ -411,114 +663,305 @@ flowchart LR
     h4 --- h4_1
     h4 --- h4_2
     h0 --- h5
+    h5 --- h5_1
+    h5 --- h5_2
+    h5 --- h5_3
 ```
 
 *Figura 5 — HTA03. Fonte: elaboração da equipe, com base em P03/C03.*
 
-#### Decomposição e planos
+### Decomposição e planos
 
 | ID | Objetivo/operação | Plano/ordem | Problema ou decisão de design observada |
 |---|---|---|---|
-| 0 | Comparar fluxos e contexto | 1 > 2 > 3 > 4 > 5. | Comparar exige obter duas respostas. |
-| 1 | Fixar pergunta, referência e modelo | Registrar as condições comuns do experimento. | Evitar diferenças não percebidas entre os casos. |
-| 2 | Obter resposta direta | 2.1 > 2.2 > 2.3. | Preservar o resultado antes da próxima execução. |
-| 2.1 | Selecionar Inferência Simples | Conferir fluxo e modelo. | Diferenciar fluxo e modo de visualização. |
-| 2.2 | Enviar questão e acompanhar | Usar a pergunta fixada e consultar o estado até o término. | Identificar a resposta como direta. |
-| 2.3 | Preservar resposta e configuração | Copiar para registro externo e conferir. | Não depender de histórico persistente. |
-| 3 | Obter resposta Ralph | 3.1 > 3.2 > 3.3. | Manter as condições da comparação. |
-| 3.1 | Selecionar Ralph com as mesmas condições | Conferir pergunta e modelo antes do envio. | Alterar somente o fluxo comparado. |
-| 3.2 | Enviar questão e acompanhar | Consultar atualizações até o estado final. | Não misturar execuções. |
-| 3.3 | Preservar resposta e configuração | Copiar para outro registro, sem substituir a resposta direta. | Manter os dois resultados identificados. |
-| 4 | Inspecionar contexto | 4.1 > 4.2; repetir para as etapas relevantes. | Oferecer detalhes sob demanda. |
-| 4.1 | Localizar etapa no Gráfico ou Chat | Usar a estrutura de tarefas ou a sequência textual. | Os dois modos mostram a mesma execução. |
-| 4.2 | Examinar contexto disponibilizado | Conferir entradas e aprendizados transferidos; anotar dados ausentes. | Um indicador isolado não comprova isolamento de contexto. |
-| 5 | Comparar e registrar resultados | Confrontar ambas as respostas com a referência; anotar diferenças e limites. | Um caso não demonstra ganho geral de acurácia. |
+| 0 | Comparar fluxos e inspecionar contexto | 1 > 2 > 3 > 4 > 5. | São necessárias duas execuções e uma comparação; trocar o fluxo não é trocar a visualização. |
+| 1 | Preparar comparação | 1.1 > 1.2 > 1.3, uma vez para o par de execuções. | Distinguir entrada na interface e material externo de conferência. |
+| 1.1 | Inserir e revisar pergunta uma vez | Digitar ou colar o enunciado no campo e conferir suas condições. | Manter a pergunta disponível para os dois envios, sem redigitação. |
+| 1.2 | Selecionar modelo comum aos dois fluxos | Escolher e conferir o modelo antes do primeiro envio. | Manter o modelo na segunda execução e identificar a configuração de cada resposta. |
+| 1.3 | Separar gabarito e justificativa do caso | Localizar no material do experimento a resposta de referência e sua justificativa, se houver. | A fonte orienta a comparação em 4.1; não é um campo adicional da interface. |
+| 2 | Obter resposta direta | 2.1 > 2.2 > 2.3. | A primeira resposta deve continuar disponível durante a comparação. |
+| 2.1 | Selecionar Direto | Selecionar Inferência Simples, mantendo pergunta e modelo. | Mudar somente a condição comparada. |
+| 2.2 | Enviar pergunta preparada e acompanhar | Acionar envio e consultar o estado até o término. | Não inserir novamente a pergunta. |
+| 2.3 | Consultar resposta direta na sessão | Ler a saída identificada como Direto. | Retenção na sessão dispensa copiar a saída para um editor externo. |
+| 3 | Obter resposta Ralph | 3.1 > 3.2 > 3.3. | A segunda resposta não substitui a primeira durante a tarefa. |
+| 3.1 | Alterar apenas o fluxo para Ralph | Manter a entrada e o modelo preparados em 1. | Evitar mudança de condições por nova digitação ou seleção desnecessária. |
+| 3.2 | Reenviar pergunta mantida e acompanhar | Acionar novo envio da mesma entrada e consultar o estado até o término. | Reutilizar a pergunta é diferente de executar apenas uma vez. |
+| 3.3 | Consultar resposta Ralph junto da resposta direta | Acessar as duas saídas identificadas na mesma sessão. | Distinguir retenção temporária para comparar de histórico persistente. |
+| 4 | Comparar respostas | 4.1 > 4.2. | Diferença textual não equivale a erro lógico. |
+| 4.1 | Confrontar ambas com gabarito e justificativa | Verificar cada conclusão e argumento contra a mesma referência de 1.3. | Equivalência correta também é resultado da comparação. |
+| 4.2 | Identificar divergência ou equivalência | Identificar o trecho a investigar; se não houver divergência, escolher uma etapa relevante ou demorada do caso. | Não exigir um erro para poder inspecionar. |
+| 5 | Inspecionar e decidir | 5.1 > 5.2 > 5.3; repetir 5.1–5.2 para outra etapa se necessário. | A inspeção apoia uma hipótese, sem demonstrar causa por si só. |
+| 5.1 | Localizar etapa relevante | Percorrer as etapas pelo rótulo conhecido ou pelos critérios que tratam a condição investigada. | Duas estratégias de localização na mesma apresentação. |
+| 5.2 | Examinar informações de contexto disponíveis | Conferir entradas, aprendizados e metadados apresentados; identificar o que falta para explicar a diferença. | Dado parcial não demonstra isolamento de contexto ou causa de erro. |
+| 5.3 | Delimitar conclusão e decidir próximo teste | Decidir repetir o caso, investigar outra condição ou manter a causa inconclusiva. | Não exigir salvar dados fora da interface para comparar; um caso não mede acurácia geral. |
 
-**Interpretação:** As execuções são sequenciais neste recorte para simplificar a comparação. Se uma falhar, a comparação fica incompleta; se faltarem informações de contexto, essa parte da avaliação fica inconclusiva.
+**Interpretação:** A preparação termina com a pergunta já inserida, o modelo escolhido e o material de referência separado. Os envios de 2 e 3 reutilizam essa entrada; a interface deve conservar ambas as saídas pelo tempo da comparação. O gabarito/justificativa é usado em 4.1, e os dados da etapa são usados em 5.2. Sem duas respostas ou sem informação suficiente, Lucas delimita a comparação ou a explicação como incompleta, sem inventar um resultado.
 
-**Verificação do HTA:** a meta 0 é um objetivo do usuário; os planos cobrem preparação, execução e conclusão, com condições e repetições quando necessárias; as folhas descrevem ações e verificações, sem decompor o código.
+**Verificação do HTA:**
+
+- O objetivo 0 representa uma meta do usuário?
+- As subtarefas são necessárias e suficientes?
+- Os **planos** indicam ordem, alternativa, repetição ou condição?
+- A decomposição parou em nível útil para projeto de interação?
+
+---
 
 <a id="goms03"></a>
 
-### GOMS03 — T03: Comparar fluxos e inspecionar contexto
+## GOMS — T03 Comparar fluxos e inspecionar contexto
 
 **Autor(a):** Pedro Henrique Satoru Lima Takahashi — 22.123.019-6
 
-#### Goal
+### Goal
 
-`G0: Comparar duas respostas à mesma questão e registrar as evidências de contexto disponíveis.`
+`G0: Comparar as duas respostas à mesma questão e decidir que hipótese investigar com os dados de contexto disponíveis.`
 
-#### Métodos, operadores e regras de seleção
+### Métodos, operadores e regras de seleção
 
 ```text
-GOAL G0: comparar respostas e inspecionar contexto
-  GOAL G1: definir condições comuns
-    OP interno: ler a pergunta, a referência e o modelo pretendido.
-    OP externo: anotar essas condições no registro do experimento.
-  GOAL G2: obter a resposta direta
-    OP externo: selecionar Inferência Simples e inserir a pergunta.
-    OP interno: conferir pergunta e modelo.
-    OP externo: clicar em enviar.
-    OP interno: acompanhar o estado até a resposta final.
-    OP externo: copiar a resposta e registrar fluxo e modelo.
-  GOAL G3: obter a resposta Ralph
-    OP externo: selecionar Ralph e inserir a mesma pergunta.
-    OP interno: conferir que modelo e pergunta foram mantidos.
-    OP externo: clicar em enviar.
-    OP interno: acompanhar o estado até a resposta final.
-    OP externo: copiar em outro registro, identificando fluxo e modelo.
-  GOAL G4: inspecionar o contexto de uma etapa Ralph
-    METHOD M4A: acessar pela visão Gráfico
-      SR4A: usar se preferir localizar pela estrutura de tarefas;
-             sem preferência, usar se Gráfico já estiver ativo.
-      OP externo: selecionar Gráfico, se necessário.
-      OP interno: localizar a etapa na estrutura.
-      OP externo: abrir os detalhes da etapa.
-      OP interno: conferir entradas, contexto e aprendizados disponíveis.
-    METHOD M4B: acessar pela visão Chat
-      SR4B: usar se preferir localizar pela sequência textual;
-             sem preferência, usar se Chat já estiver ativo.
-      OP externo: selecionar Chat, se necessário.
-      OP interno: localizar o trecho identificado com a etapa.
-      OP externo: abrir seus detalhes, se estiverem recolhidos.
-      OP interno: conferir entradas, contexto e aprendizados disponíveis.
-  GOAL G5: comparar e registrar
-    OP interno: confrontar cada resposta com a mesma referência.
-    OP interno: identificar diferenças, equivalências e dados ausentes.
-    OP externo: anotar a comparação e os limites da inspeção de contexto.
+GOAL 0: comparar os dois fluxos e delimitar a investigação de contexto
+  GOAL 1: preparar a comparação uma única vez
+    GOAL 1.1: inserir a pergunta uma única vez
+      METHOD 1.1.A: digitar a entrada
+        (SEL. RULE: o texto de origem não está disponível em formato digital)
+        OP. 1.1.A.1: apontar para o campo de pergunta.
+        OP. 1.1.A.2: clicar no campo de pergunta.
+        OP. 1.1.A.3: digitar o texto de origem.
+      METHOD 1.1.B: colar a entrada preparada
+        (SEL. RULE: o texto de origem está disponível em documento digital)
+        OP. 1.1.B.1: ativar o documento de origem.
+        OP. 1.1.B.2: selecionar o trecho do enunciado.
+        OP. 1.1.B.3: acionar Ctrl+C.
+        OP. 1.1.B.4: ativar a janela do harness.
+        OP. 1.1.B.5: apontar para o campo de pergunta.
+        OP. 1.1.B.6: clicar no campo de pergunta.
+        OP. 1.1.B.7: acionar Ctrl+V.
+    GOAL 1.2: conferir um trecho do enunciado [por trecho]
+      OP. 1.2.1: ler o trecho do enunciado de origem.
+      OP. 1.2.2: ler o trecho do enunciado inserido.
+      OP. 1.2.3: comparar o trecho inserido com o trecho de origem.
+      METHOD 1.2.A: manter o trecho
+        (SEL. RULE: o trecho inserido corresponde ao original)
+        OP. 1.2.A.1: reconhecer a correspondência do trecho.
+      METHOD 1.2.B: corrigir o trecho
+        (SEL. RULE: há diferença entre o trecho inserido e o original)
+        OP. 1.2.B.1: selecionar o trecho divergente no campo de pergunta.
+        OP. 1.2.B.2: digitar o conteúdo correto nesse trecho.
+        OP. 1.2.B.3: ler o trecho corrigido.
+        OP. 1.2.B.4: comparar o trecho corrigido com o original.
+    GOAL 1.3: confirmar o modelo pretendido
+      OP. 1.3.1: ler o rótulo do modelo selecionado.
+      OP. 1.3.2: comparar o modelo selecionado com o pretendido.
+      METHOD 1.3.A: manter a seleção
+        (SEL. RULE: o modelo selecionado é o pretendido)
+        OP. 1.3.A.1: reconhecer a seleção correspondente.
+      METHOD 1.3.B: alterar a seleção
+        (SEL. RULE: o modelo selecionado difere do pretendido)
+        OP. 1.3.B.1: apontar para a opção do modelo pretendido.
+        OP. 1.3.B.2: clicar nessa opção.
+        OP. 1.3.B.3: ler o novo rótulo selecionado.
+        OP. 1.3.B.4: comparar o novo rótulo com o modelo pretendido.
+    GOAL 1.4: consultar a referência de resposta do experimento
+      OP. 1.4.1: ler a identificação da questão no material do experimento.
+      OP. 1.4.2: ler o gabarito dessa questão.
+      METHOD 1.4.A: usar o gabarito acompanhado de justificativa
+        (SEL. RULE: o material fornece justificativa para o gabarito)
+        OP. 1.4.A.1: ler a justificativa de referência.
+      METHOD 1.4.B: delimitar a conferência pelo gabarito
+        (SEL. RULE: o material fornece somente a alternativa ou conclusão esperada)
+        OP. 1.4.B.1: reconhecer a ausência de justificativa de referência.
+  GOAL 2: obter a resposta direta
+    GOAL 2.1: confirmar o fluxo Direto
+      OP. 2.1.1: ler o rótulo do fluxo selecionado.
+      OP. 2.1.2: comparar o fluxo selecionado com Direto.
+      METHOD 2.1.A: manter o fluxo
+        (SEL. RULE: o fluxo selecionado é o pretendido)
+        OP. 2.1.A.1: reconhecer o fluxo correspondente.
+      METHOD 2.1.B: alterar o fluxo
+        (SEL. RULE: o fluxo selecionado difere do pretendido)
+        OP. 2.1.B.1: apontar para a opção Direto.
+        OP. 2.1.B.2: clicar nessa opção.
+        OP. 2.1.B.3: ler o novo rótulo de fluxo.
+        OP. 2.1.B.4: comparar o novo rótulo com Direto.
+    GOAL 2.2: enviar a entrada preparada
+      OP. 2.2.1: apontar para Enviar.
+      OP. 2.2.2: clicar em Enviar.
+      OP. 2.2.3: perceber a confirmação de início.
+    GOAL 2.3: reconhecer o término da execução
+      OP. 2.3.1: ler o estado da execução.
+      METHOD 2.3.A: acompanhar a execução em andamento
+        (SEL. RULE: o estado indica processamento em andamento)
+        OP. 2.3.A.1: ler o rótulo da etapa atual.
+        OP. 2.3.A.2: aguardar a indicação de término.
+        OP. 2.3.A.3: ler o estado final.
+      METHOD 2.3.B: reconhecer a execução concluída
+        (SEL. RULE: o estado já indica conclusão com resposta disponível)
+        OP. 2.3.B.1: ler a indicação de conclusão.
+    GOAL 2.4: consultar a resposta direta na sessão
+      OP. 2.4.1: ler o rótulo Direto associado à resposta.
+      OP. 2.4.2: ler o modelo associado à resposta.
+      OP. 2.4.3: ler a conclusão da resposta direta.
+  GOAL 3: obter a resposta Ralph com a entrada mantida
+    GOAL 3.1: confirmar o fluxo Ralph
+      OP. 3.1.1: ler o rótulo do fluxo selecionado.
+      OP. 3.1.2: comparar o fluxo selecionado com Ralph.
+      METHOD 3.1.A: manter o fluxo
+        (SEL. RULE: o fluxo selecionado é o pretendido)
+        OP. 3.1.A.1: reconhecer o fluxo correspondente.
+      METHOD 3.1.B: alterar o fluxo
+        (SEL. RULE: o fluxo selecionado difere do pretendido)
+        OP. 3.1.B.1: apontar para a opção Ralph.
+        OP. 3.1.B.2: clicar nessa opção.
+        OP. 3.1.B.3: ler o novo rótulo de fluxo.
+        OP. 3.1.B.4: comparar o novo rótulo com Ralph.
+    GOAL 3.2: conferir as condições mantidas
+      OP. 3.2.1: ler a pergunta mantida no campo.
+      OP. 3.2.2: comparar a pergunta mantida com a preparada em 1.
+      OP. 3.2.3: ler o modelo selecionado.
+      OP. 3.2.4: comparar o modelo selecionado com o escolhido em 1.
+    GOAL 3.3: reenviar a entrada mantida
+      OP. 3.3.1: apontar para Enviar.
+      OP. 3.3.2: clicar em Enviar.
+      OP. 3.3.3: perceber a confirmação de início.
+    GOAL 3.4: reconhecer o término da execução
+      OP. 3.4.1: ler o estado da execução.
+      METHOD 3.4.A: acompanhar a execução em andamento
+        (SEL. RULE: o estado indica processamento em andamento)
+        OP. 3.4.A.1: ler o rótulo da etapa atual.
+        OP. 3.4.A.2: aguardar a indicação de término.
+        OP. 3.4.A.3: ler o estado final.
+      METHOD 3.4.B: reconhecer a execução concluída
+        (SEL. RULE: o estado já indica conclusão com resposta disponível)
+        OP. 3.4.B.1: ler a indicação de conclusão.
+    GOAL 3.5: consultar a resposta Ralph na sessão
+      OP. 3.5.1: ler o rótulo Ralph associado à resposta.
+      OP. 3.5.2: ler o modelo associado à resposta.
+      OP. 3.5.3: ler a conclusão da resposta Ralph.
+      OP. 3.5.4: reconhecer a disponibilidade da resposta Direto na sessão.
+  GOAL 4: comparar as duas respostas
+    GOAL 4.1: confrontar a resposta direta com a referência
+      OP. 4.1.1: ler a conclusão Direto.
+      OP. 4.1.2: ler a conclusão do gabarito.
+      OP. 4.1.3: comparar a conclusão Direto com a referência.
+      METHOD 4.1.A: conferir um argumento [por argumento relevante]
+        (SEL. RULE: há justificativa no material de referência)
+        OP. 4.1.A.1: ler um argumento da resposta Direto.
+        OP. 4.1.A.2: ler o passo correspondente na justificativa de referência.
+        OP. 4.1.A.3: comparar o argumento com o passo de referência.
+      METHOD 4.1.B: delimitar a comparação da conclusão
+        (SEL. RULE: o material fornece somente o gabarito)
+        OP. 4.1.B.1: reconhecer que a coincidência da alternativa não verifica os passos intermediários.
+    GOAL 4.2: confrontar a resposta Ralph com a referência
+      OP. 4.2.1: ler a conclusão Ralph.
+      OP. 4.2.2: ler a conclusão do gabarito.
+      OP. 4.2.3: comparar a conclusão Ralph com a referência.
+      METHOD 4.2.A: conferir um argumento [por argumento relevante]
+        (SEL. RULE: há justificativa no material de referência)
+        OP. 4.2.A.1: ler um argumento da resposta Ralph.
+        OP. 4.2.A.2: ler o passo correspondente na justificativa de referência.
+        OP. 4.2.A.3: comparar o argumento com o passo de referência.
+      METHOD 4.2.B: delimitar a comparação da conclusão
+        (SEL. RULE: o material fornece somente o gabarito)
+        OP. 4.2.B.1: reconhecer que a coincidência da alternativa não verifica os passos intermediários.
+    GOAL 4.3: escolher o foco da inspeção
+      OP. 4.3.1: comparar as conclusões dos dois fluxos.
+      METHOD 4.3.A: investigar uma divergência
+        (SEL. RULE: há divergência entre os fluxos ou em relação à referência)
+        OP. 4.3.A.1: identificar a condição implicada na divergência.
+      METHOD 4.3.B: inspecionar um caso de equivalência
+        (SEL. RULE: não há divergência identificada na comparação)
+        OP. 4.3.B.1: identificar uma etapa relevante à premissa central da questão.
+  GOAL 5: localizar a etapa relevante
+    METHOD 5.A: localizar pelo rótulo
+      (SEL. RULE: o rótulo da etapa relevante é conhecido)
+      GOAL 5.A.1: tornar a etapa identificável na sequência
+        METHOD 5.A.1.A: reconhecer a etapa já visível
+          (SEL. RULE: o rótulo procurado está visível)
+          OP. 5.A.1.A.1: examinar o rótulo procurado.
+        METHOD 5.A.1.B: percorrer a sequência até o rótulo
+          (SEL. RULE: o rótulo procurado está fora da área visível)
+          OP. 5.A.1.B.1: apontar para a área de etapas.
+          OP. 5.A.1.B.2: girar a roda do mouse na direção da etapa.
+          OP. 5.A.1.B.3: examinar o rótulo procurado.
+      OP. 5.A.2: ler o conteúdo associado ao rótulo.
+    METHOD 5.B: localizar pela condição verificada
+      (SEL. RULE: a condição investigada é conhecida, mas o rótulo da etapa ainda não)
+      GOAL 5.B.1: examinar um critério [por critério consultado]
+        OP. 5.B.1.1: ler o texto do critério.
+        OP. 5.B.1.2: comparar o critério com a condição investigada.
+      OP. 5.B.2: identificar a etapa associada ao critério correspondente.
+  GOAL 6: examinar o contexto e delimitar a conclusão
+    GOAL 6.1: consultar um campo de contexto [por campo: entrada, aprendizado, identificador e contagem]
+      METHOD 6.1.A: consultar o valor apresentado
+        (SEL. RULE: o campo em análise está disponível)
+        OP. 6.1.A.1: ler o valor ou conteúdo desse campo.
+      METHOD 6.1.B: reconhecer o campo indisponível
+        (SEL. RULE: o campo em análise não está disponível)
+        OP. 6.1.B.1: identificar a ausência desse campo.
+    GOAL 6.2: julgar o alcance das informações
+      METHOD 6.2.A: interpretar o dado observável
+        (SEL. RULE: a informação necessária à verificação da premissa está disponível)
+        OP. 6.2.A.1: comparar a entrada da etapa com a premissa original.
+        OP. 6.2.A.2: identificar a correspondência ou diferença observável.
+      METHOD 6.2.B: reconhecer uma lacuna
+        (SEL. RULE: falta informação necessária à verificação da premissa)
+        OP. 6.2.B.1: identificar o campo ou conteúdo ausente.
+    GOAL 6.3: decidir a próxima análise
+      METHOD 6.3.A: buscar informação complementar
+        (SEL. RULE: a interpretação depende de dado ausente)
+        OP. 6.3.A.1: identificar o dado que precisa ser obtido.
+        OP. 6.3.A.2: escolher a obtenção desse dado como próximo passo.
+      METHOD 6.3.B: planejar repetição do caso
+        (SEL. RULE: os dados estão disponíveis, mas permanece uma hipótese causal a investigar)
+        OP. 6.3.B.1: identificar a condição a controlar no próximo teste.
+        OP. 6.3.B.2: escolher a repetição do caso como próximo passo.
+      METHOD 6.3.C: encerrar a comparação do caso
+        (SEL. RULE: os dados estão disponíveis e não há hipótese adicional a investigar nesta análise)
+        OP. 6.3.C.1: reconhecer a equivalência ou divergência delimitada ao caso.
 ```
 
-**Interpretação:** G1–G5 são sequenciais, e G4 pode ser repetido por etapa. Gráfico e Chat são formas de acessar a mesma informação, quando disponível. Trocar a visualização não inicia inferência. G2 e G3 são obrigatórios: os fluxos não são alternativas quando a meta é compará-los.
+**Interpretação:** As metas 2 e 3 são ambas obrigatórias; não são métodos alternativos. A pergunta inserida em 1.1 e o modelo de 1.3 são mantidos no reenvio de 3.3; a primeira resposta permanece consultável na sessão. A referência de 1.4 é usada nas comparações de 4; sua justificativa só é considerada quando disponível. A seleção em 5 localiza a mesma etapa por caminhos distintos. As seleções de 6 separam dado observável, lacuna e próxima análise; não demonstram causa nem superioridade geral de um fluxo.
+
+> Não chame qualquer passo de “método”. Em GOMS, métodos são sequências alternativas capazes de atingir uma meta; regras de seleção explicam quando escolher entre eles.
+
+---
 
 <a id="ctt03"></a>
 
-### CTT03 — T03: Comparar fluxos e inspecionar contexto
+## CTT — T03 Comparar fluxos e inspecionar contexto
 
 **Autor(a):** Pedro Henrique Satoru Lima Takahashi — 22.123.019-6
 
-#### Descrição
+### Descrição
 
-A comparação depende de obter e preservar os dois resultados. As execuções ocorrem em sequência; a consulta dos detalhes tem escolha entre Gráfico e Chat.
+A pergunta é inserida na preparação e alimenta os dois envios. O sistema mantém as duas respostas identificadas na sessão; Lucas as confronta com o gabarito/justificativa antes de examinar uma etapa relevante. A escolha temporal representa duas estratégias de localizar essa etapa, sem substituir uma das execuções.
 
-#### Diagrama
+### Diagrama
 
 ```mermaid
 flowchart LR
-    c0["0 [A] Comparar fluxos e<br/>contexto<br/>1 &gt;&gt; 2 &gt;&gt; 3 &gt;&gt; 4 []&gt;&gt; 5"]
-    c1["1 [U] Fixar questão,<br/>referência e modelo"]
-    c2["2 [A] Obter resposta direta<br/>2.1 []&gt;&gt; 2.2 []&gt;&gt; 2.3"]
-    c2_1["2.1 [I] Selecionar Direto,<br/>conferir entrada e enviar"]
-    c2_2["2.2 [S] Processar e<br/>apresentar resposta direta"]
-    c2_3["2.3 [I] Consultar e copiar<br/>resposta identificada"]
+    c0["0 [A] Comparar fluxos e<br/>inspecionar contexto<br/>1 []&gt;&gt; 2 []&gt;&gt; 3 []&gt;&gt; 4 &gt;&gt; 5"]
+    c1["1 [A] Preparar comparação<br/>1.1 &gt;&gt; 1.2"]
+    c1_1["1.1 [I] Inserir pergunta uma vez<br/>e selecionar modelo"]
+    c1_2["1.2 [U] Separar gabarito e<br/>justificativa do caso"]
+    c2["2 [A] Obter resposta Direto<br/>2.1 []&gt;&gt; 2.2 []&gt;&gt; 2.3"]
+    c2_1["2.1 [I] Selecionar Direto e<br/>enviar pergunta preparada"]
+    c2_2["2.2 [S] Processar e manter<br/>resposta Direto na sessão"]
+    c2_3["2.3 [I] Consultar resposta<br/>Direto identificada"]
     c3["3 [A] Obter resposta Ralph<br/>3.1 []&gt;&gt; 3.2 []&gt;&gt; 3.3"]
-    c3_1["3.1 [I] Selecionar Ralph,<br/>conferir mesma entrada e<br/>enviar"]
-    c3_2["3.2 [S] Processar e<br/>apresentar resposta Ralph"]
-    c3_3["3.3 [I] Consultar e copiar<br/>resposta identificada"]
-    c4["4 [A] Consultar contexto da<br/>etapa<br/>4.1 [] 4.2"]
-    c4_1["4.1 [I] Consultar detalhe<br/>pelo Gráfico"]
-    c4_2["4.2 [I] Consultar detalhe<br/>pelo Chat"]
-    c5["5 [U] Comparar respostas<br/>preservadas e registrar<br/>limites"]
+    c3_1["3.1 [I] Selecionar Ralph e<br/>reenviar pergunta mantida"]
+    c3_2["3.2 [S] Processar Ralph e manter<br/>ambas as respostas na sessão"]
+    c3_3["3.3 [I] Consultar resposta<br/>Ralph identificada"]
+    c4["4 [U] Comparar ambas com<br/>gabarito e justificativa"]
+    c5["5 [A] Inspecionar e decidir<br/>5.1 &gt;&gt; 5.2 []&gt;&gt; 5.3"]
+    c5_1["5.1 [A] Localizar etapa<br/>5.1.1 [] 5.1.2"]
+    c5_1_1["5.1.1 [I] Localizar etapa<br/>pelo rótulo"]
+    c5_1_2["5.1.2 [I] Localizar etapa<br/>pela condição verificada"]
+    c5_2["5.2 [I] Consultar informações<br/>de contexto disponíveis"]
+    c5_3["5.3 [U] Delimitar conclusão e<br/>decidir próximo teste"]
     c0 --- c1
+    c1 --- c1_1
+    c1 --- c1_2
     c0 --- c2
     c2 --- c2_1
     c2 --- c2_2
@@ -528,38 +971,41 @@ flowchart LR
     c3 --- c3_2
     c3 --- c3_3
     c0 --- c4
-    c4 --- c4_1
-    c4 --- c4_2
     c0 --- c5
+    c5 --- c5_1
+    c5_1 --- c5_1_1
+    c5_1 --- c5_1_2
+    c5 --- c5_2
+    c5 --- c5_3
 ```
 
 *Figura 6 — CTT03. Fonte: elaboração da equipe, com base em P03/C03.*
 
-#### Legenda e relações temporais usadas
+### Legenda e relações temporais usadas
 
 | Operador/relação | Significado no diagrama | Exemplo no modelo |
 |---|---|---|
-| `>>` | Sequência entre tarefas necessárias. | Obter a resposta direta antes da resposta Ralph. |
-| `[]>>` | Sequência com passagem de informação. | A pergunta alimenta a execução; a resposta fica disponível para cópia. |
-| `[]` | Uma forma de acesso por consulta. | Consultar a etapa pelo Gráfico ou pelo Chat. |
+| `>>` | A próxima tarefa começa após o término da anterior. | Comparar antes de escolher a etapa a inspecionar. |
+| `[]>>` | Habilitação com passagem de informação. | A entrada preparada alimenta os envios, e as respostas alimentam a comparação. |
+| `[]` | Escolha de uma estratégia naquela localização. | Localizar pelo rótulo ou pela condição verificada. |
 
-**Interpretação:** A escolha de 4 não elimina nenhuma execução. A consulta pode ser repetida para outra etapa ou por outro modo, mantendo a mesma execução Ralph. O nó 5 usa os resultados preservados em 2 e 3 e os dados consultados em 4. Sem duas respostas, registra-se comparação incompleta. Este CTT destaca a dependência entre os resultados; o acompanhamento durante cada execução está detalhado no HTA e no GOMS.
+**Interpretação:** 2 e 3 são obrigatórias e sequenciais. A pergunta de 1.1 é reutilizada em 3.1, e a resposta Direto permanece disponível quando a resposta Ralph chega. O nó 4 usa essas duas saídas e o material separado em 1.2. Em 5.1 escolhe-se uma estratégia; a consulta pode ser repetida para outras etapas. Os nós U representam a conferência com material externo e o julgamento; os nós I, a consulta na interface; os nós S, o processamento e a retenção na sessão. Sem duas respostas, a comparação fica incompleta; sem contexto suficiente, a causa permanece inconclusiva.
+
+Identifique, quando aplicável, tarefas de usuário, sistema, interação e tarefas abstratas. Verifique se concorrência, escolha, habilitação, desabilitação e repetição estão representadas corretamente segundo a notação adotada em aula.
 
 ---
 
-## Aluno 4 — Hugo Emílio Nomura
-
 <a id="hta04"></a>
 
-### HTA04 — T04: Compreender um exercício
+## HTA — T04 Compreender um exercício
 
 **Autor(a):** Hugo Emílio Nomura — 22.123.051-9
 
-#### Descrição da tarefa
+### Descrição da tarefa
 
-Beatriz precisa entender a resolução de um exercício e conferir se todas as condições foram consideradas. Começa com o enunciado e o material de aula e termina com uma explicação própria ou uma dúvida específica registrada. O contexto é o estudo noturno em notebook, conforme P04/C04.
+Beatriz precisa entender a resolução de um exercício e conferir se todas as condições foram consideradas. Começa com o enunciado e o material de aula e termina com uma resolução própria ou uma dúvida específica no caderno de estudo que ela já utiliza. O contexto é o estudo noturno em notebook, conforme P04/C04.
 
-#### Diagrama
+### Diagrama
 
 ```mermaid
 flowchart LR
@@ -574,7 +1020,7 @@ flowchart LR
     h3_3["3.3. Comparar com material<br/>de aula<hr/>"]
     h4["4. Registrar conclusão do<br/>estudo<br/>4.1 &gt; 4.2"]
     h4_1["4.1. Conferir síntese com<br/>todas as condições<hr/>"]
-    h4_2["4.2. Escrever explicação<br/>própria ou dúvida<hr/>"]
+    h4_2["4.2. Resolver ou localizar<br/>dúvida no caderno<hr/>"]
     h0 --- h1
     h1 --- h1_1
     h1 --- h1_2
@@ -590,7 +1036,7 @@ flowchart LR
 
 *Figura 7 — HTA04. Fonte: elaboração da equipe, com base em P04/C04.*
 
-#### Decomposição e planos
+### Decomposição e planos
 
 | ID | Objetivo/operação | Plano/ordem | Problema ou decisão de design observada |
 |---|---|---|---|
@@ -605,64 +1051,156 @@ flowchart LR
 | 3.3 | Comparar com material de aula | Conferir a regra e o cálculo nas anotações. | Permitir identificar contradições. |
 | 4 | Registrar conclusão do estudo | 4.1 > 4.2. | Finalizar com o que foi compreendido e o que falta. |
 | 4.1 | Conferir síntese com todas as condições | Comparar conclusão e verificações anteriores. | Evitar aceitar uma alternativa que ignore uma condição. |
-| 4.2 | Escrever explicação própria ou dúvida | Se compreendeu, explicar; senão, anotar a condição que precisa estudar. | Dúvida localizada não equivale a aprendizado concluído. |
+| 4.2 | Resolver ou localizar dúvida no caderno | Tentar reconstruir a resolução no caderno de estudo, sem copiar a síntese; se não conseguir, anotar a condição e a passagem a levar ao professor/monitor. | O caderno é material de estudo de C04, não um arquivo para salvar a saída; dúvida localizada não comprova aprendizagem. |
 
 **Interpretação:** O detalhe é acionado pela necessidade de compreensão, e não apenas por falha automática. Em C04, Beatriz confere separadamente primalidade, paridade e a condição de ser maior que 2 antes de aceitar a interseção.
 
-**Verificação do HTA:** a meta 0 é um objetivo do usuário; os planos cobrem preparação, execução e conclusão, com condições e repetições quando necessárias; as folhas descrevem ações e verificações, sem decompor o código.
+**Verificação do HTA:**
+
+- O objetivo 0 representa uma meta do usuário?
+- As subtarefas são necessárias e suficientes?
+- Os **planos** indicam ordem, alternativa, repetição ou condição?
+- A decomposição parou em nível útil para projeto de interação?
+
+---
 
 <a id="goms04"></a>
 
-### GOMS04 — T04: Compreender um exercício
+## GOMS — T04 Compreender um exercício
 
 **Autor(a):** Hugo Emílio Nomura — 22.123.051-9
 
-#### Goal
+### Goal
 
 `G0: Conferir a resolução de um exercício e explicar a conclusão ou identificar a dúvida restante.`
 
-#### Métodos, operadores e regras de seleção
+### Métodos, operadores e regras de seleção
 
 ```text
-GOAL G0: compreender a resolução de um exercício
-  GOAL G1: preparar o exercício
-    OP externo: clicar no campo e inserir enunciado e pedido de explicação.
-    OP interno: conferir números e condições com o original.
-    OP externo: corrigir o texto, se necessário.
-  GOAL G2: obter a resolução
-    OP interno: conferir o fluxo Ralph.
-    OP externo: selecionar Ralph se necessário e clicar em enviar.
-    OP interno: reconhecer o início e acompanhar o estado até o término.
-  GOAL G3: conferir a explicação de uma condição
-    OP interno: ler a condição e sua justificativa resumida.
-    METHOD M3A: usar a explicação resumida
-      SR3A: usar quando o resumo explicar a regra sem deixar dúvida.
-      OP interno: identificar a regra apresentada no resumo.
-      OP interno: comparar a aplicação com as anotações de aula.
-    METHOD M3B: consultar a explicação detalhada
-      SR3B: usar quando houver dúvida, contradição ou resumo insuficiente.
-      OP externo: clicar para expandir a etapa.
-      OP interno: ler a explicação detalhada da condição.
-      OP interno: comparar a regra aplicada com as anotações de aula.
-  GOAL G4: consolidar o estudo
-    OP interno: ler a síntese e confrontá-la com as condições verificadas.
-    OP interno: decidir se consegue explicar a conclusão.
-    OP externo: escrever no caderno a explicação própria ou a dúvida específica.
+GOAL 0: conferir a resolução para tentar reconstruí-la e localizar dúvidas
+  GOAL 1: preparar o exercício
+    GOAL 1.1: inserir uma vez o enunciado com o pedido de explicação
+      METHOD 1.1.A: digitar a entrada
+        (SEL. RULE: o texto de origem não está disponível em formato digital)
+        OP. 1.1.A.1: apontar para o campo de pergunta.
+        OP. 1.1.A.2: clicar no campo de pergunta.
+        OP. 1.1.A.3: digitar o texto de origem.
+      METHOD 1.1.B: colar a entrada preparada
+        (SEL. RULE: o texto de origem está disponível em documento digital)
+        OP. 1.1.B.1: ativar o documento de origem.
+        OP. 1.1.B.2: selecionar o trecho do enunciado.
+        OP. 1.1.B.3: acionar Ctrl+C.
+        OP. 1.1.B.4: ativar a janela do harness.
+        OP. 1.1.B.5: apontar para o campo de pergunta.
+        OP. 1.1.B.6: clicar no campo de pergunta.
+        OP. 1.1.B.7: acionar Ctrl+V.
+    GOAL 1.2: conferir um trecho de uma condição [por trecho]
+      OP. 1.2.1: ler o trecho de uma condição de origem.
+      OP. 1.2.2: ler o trecho de uma condição inserido.
+      OP. 1.2.3: comparar o trecho inserido com o trecho de origem.
+      METHOD 1.2.A: manter o trecho
+        (SEL. RULE: o trecho inserido corresponde ao original)
+        OP. 1.2.A.1: reconhecer a correspondência do trecho.
+      METHOD 1.2.B: corrigir o trecho
+        (SEL. RULE: há diferença entre o trecho inserido e o original)
+        OP. 1.2.B.1: selecionar o trecho divergente no campo de pergunta.
+        OP. 1.2.B.2: digitar o conteúdo correto nesse trecho.
+        OP. 1.2.B.3: ler o trecho corrigido.
+        OP. 1.2.B.4: comparar o trecho corrigido com o original.
+  GOAL 2: obter a resolução
+    GOAL 2.1: confirmar o fluxo Ralph
+      OP. 2.1.1: ler o rótulo do fluxo selecionado.
+      OP. 2.1.2: comparar o fluxo selecionado com Ralph.
+      METHOD 2.1.A: manter o fluxo
+        (SEL. RULE: o fluxo selecionado é o pretendido)
+        OP. 2.1.A.1: reconhecer o fluxo correspondente.
+      METHOD 2.1.B: alterar o fluxo
+        (SEL. RULE: o fluxo selecionado difere do pretendido)
+        OP. 2.1.B.1: apontar para a opção Ralph.
+        OP. 2.1.B.2: clicar nessa opção.
+        OP. 2.1.B.3: ler o novo rótulo de fluxo.
+        OP. 2.1.B.4: comparar o novo rótulo com Ralph.
+    GOAL 2.2: enviar a entrada preparada
+      OP. 2.2.1: apontar para Enviar.
+      OP. 2.2.2: clicar em Enviar.
+      OP. 2.2.3: perceber a confirmação de início.
+    GOAL 2.3: reconhecer o término da execução
+      OP. 2.3.1: ler o estado da execução.
+      METHOD 2.3.A: acompanhar a execução em andamento
+        (SEL. RULE: o estado indica processamento em andamento)
+        OP. 2.3.A.1: ler o rótulo da etapa atual.
+        OP. 2.3.A.2: aguardar a indicação de término.
+        OP. 2.3.A.3: ler o estado final.
+      METHOD 2.3.B: reconhecer a execução concluída
+        (SEL. RULE: o estado já indica conclusão com resposta disponível)
+        OP. 2.3.B.1: ler a indicação de conclusão.
+  GOAL 3: conferir uma condição [por condição do enunciado]
+    GOAL 3.1: ler a explicação resumida
+      OP. 3.1.1: ler a condição tratada na etapa.
+      OP. 3.1.2: ler o indicador da checagem.
+      OP. 3.1.3: ler a justificativa resumida.
+    GOAL 3.2: obter o nível de explicação necessário
+      METHOD 3.2.A: utilizar a explicação resumida
+        (SEL. RULE: o resumo permite identificar a regra aplicada sem dúvida ou contradição)
+        OP. 3.2.A.1: identificar a regra no resumo.
+      METHOD 3.2.B: consultar a explicação detalhada
+        (SEL. RULE: há dúvida, contradição ou informação insuficiente no resumo)
+        OP. 3.2.B.1: apontar para o controle de detalhe da etapa.
+        OP. 3.2.B.2: clicar nesse controle.
+        OP. 3.2.B.3: ler a explicação detalhada.
+        OP. 3.2.B.4: identificar a regra no detalhe.
+    GOAL 3.3: conferir a regra com o material de aula
+      OP. 3.3.1: ler a definição correspondente nos slides ou no caderno.
+      OP. 3.3.2: comparar a regra da explicação com a definição da aula.
+    GOAL 3.4: verificar um elemento [por elemento analisado]
+      OP. 3.4.1: ler o valor do elemento.
+      OP. 3.4.2: recuperar a restrição do enunciado.
+      OP. 3.4.3: comparar o elemento com essa restrição.
+      METHOD 3.4.A: incluir o elemento
+        (SEL. RULE: o elemento satisfaz a restrição em análise)
+        OP. 3.4.A.1: reconhecer o pertencimento ao subconjunto dessa condição.
+      METHOD 3.4.B: excluir o elemento
+        (SEL. RULE: o elemento não satisfaz a restrição em análise)
+        OP. 3.4.B.1: reconhecer a exclusão do subconjunto dessa condição.
+  GOAL 4: consolidar o estudo
+    GOAL 4.1: conferir a conclusão da síntese
+      OP. 4.1.1: ler a conclusão apresentada.
+      OP. 4.1.2: comparar a conclusão com as condições verificadas.
+    GOAL 4.2: reconstruir um passo sem copiar a síntese [por passo da resolução]
+      OP. 4.2.1: dirigir o olhar ao caderno de estudo.
+      OP. 4.2.2: escrever um passo da resolução no caderno.
+      OP. 4.2.3: ler o passo escrito.
+      OP. 4.2.4: comparar o passo com a regra correspondente.
+    GOAL 4.3: estabelecer o encerramento do estudo
+      METHOD 4.3.A: concluir a resolução própria
+        (SEL. RULE: os passos foram reconstruídos e todas as condições foram justificadas)
+        OP. 4.3.A.1: escrever a conclusão própria no caderno.
+        OP. 4.3.A.2: associar a conclusão à alternativa do exercício.
+      METHOD 4.3.B: localizar a dúvida para atendimento
+        (SEL. RULE: ao menos um passo ou condição não pôde ser justificado na reconstrução)
+        OP. 4.3.B.1: identificar a condição não compreendida.
+        OP. 4.3.B.2: escrever essa condição no caderno.
+        OP. 4.3.B.3: escrever a passagem que precisa de explicação.
+        OP. 4.3.B.4: escrever no caderno a pergunta sobre a condição identificada.
 ```
 
-**Interpretação:** G1–G4 são sequenciais, e G3 se repete por condição. Os métodos conferem a mesma condição com níveis de detalhe diferentes. Se M3A revelar dúvida, usa-se M3B; persistindo a dúvida, ela é registrada em G4. O modelo pressupõe familiaridade com os controles, não domínio do exercício, e não estima tempo de aprendizagem.
+**Interpretação:** A entrada ocorre uma única vez em 1.1; 1.2 confere cada trecho da condição. A meta 3 é instanciada por condição e 3.4 por elemento. As alternativas de 3.2 dependem da necessidade de explicação, não apenas do indicador automático. A reconstrução de 4.2 é feita por passo no caderno de estudo; a seleção de 4.3 distingue a conclusão própria da dúvida específica de C04. O modelo descreve a estratégia de conferência, sem medir aprendizagem.
+
+> Não chame qualquer passo de “método”. Em GOMS, métodos são sequências alternativas capazes de atingir uma meta; regras de seleção explicam quando escolher entre eles.
+
+---
 
 <a id="ctt04"></a>
 
-### CTT04 — T04: Compreender um exercício
+## CTT — T04 Compreender um exercício
 
 **Autor(a):** Hugo Emílio Nomura — 22.123.051-9
 
-#### Descrição
+### Descrição
 
 O modelo começa na leitura do exercício e termina no registro pessoal do estudo. A execução do sistema é distinta da conferência e da explicação produzida pela estudante.
 
-#### Diagrama
+### Diagrama
 
 ```mermaid
 flowchart LR
@@ -677,7 +1215,7 @@ flowchart LR
     c4_2["4.2 [U] Conferir regra com<br/>material de aula"]
     c5["5 [A] Consolidar estudo<br/>5.1 []&gt;&gt; 5.2"]
     c5_1["5.1 [I] Consultar síntese<br/>final"]
-    c5_2["5.2 [U] Conferir conclusão e<br/>escrever explicação ou<br/>dúvida"]
+    c5_2["5.2 [U] Reconstruir resolução<br/>ou localizar dúvida no<br/>caderno de estudo"]
     c0 --- c1
     c0 --- c2
     c0 --- c3
@@ -693,7 +1231,7 @@ flowchart LR
 
 *Figura 8 — CTT04. Fonte: elaboração da equipe, com base em P04/C04.*
 
-#### Legenda e relações temporais usadas
+### Legenda e relações temporais usadas
 
 | Operador/relação | Significado no diagrama | Exemplo no modelo |
 |---|---|---|
@@ -701,48 +1239,35 @@ flowchart LR
 | `[]>>` | A tarefa seguinte recebe informação da anterior. | Usar a explicação consultada na conferência com o material de aula. |
 | `\|[]\|` | Execução e acompanhamento comunicam-se no mesmo intervalo. | Publicar estados enquanto Beatriz consulta o progresso. |
 
-**Interpretação:** 3.2 se repete até o estado final. O conjunto 4 é repetido por condição; depois, 5 relaciona a síntese às verificações. Expandir a explicação em 4.1 é condicional. O registro de uma dúvida não significa que a meta de compreensão foi atingida.
+**Interpretação:** 3.2 se repete até o estado final. O conjunto 4 é repetido por condição; depois, 5 relaciona a síntese às verificações. Expandir a explicação em 4.1 é condicional. A resolução própria ou a dúvida são escritas no caderno de estudo de C04, sem copiar a saída integral. O registro de uma dúvida não significa que a meta de compreensão foi atingida.
+
+Identifique, quando aplicável, tarefas de usuário, sistema, interação e tarefas abstratas. Verifique se concorrência, escolha, habilitação, desabilitação e repetição estão representadas corretamente segundo a notação adotada em aula.
 
 ---
 
 ## Síntese da equipe
+
+Quais problemas de interação, oportunidades e requisitos apareceram a partir das modelagens? Quais tarefas irão para o protótipo e para o teste de usabilidade?
 
 | Problema identificado | Decisão de interação proposta | Origem | O que observar no protótipo e no teste |
 |---|---|---|---|
 | Uma resposta convincente pode omitir premissas. | Expor critérios e justificativas junto às etapas. | T01, T02, T04; H02 | A pessoa identifica uma condição não atendida e explica o motivo? |
 | Espera sem estado claro gera incerteza. | Mostrar recebimento, progresso e estado final. | T01–T04; F04 | A pessoa distingue execução ativa, conclusão e falha? |
 | Tokens agregados não explicam o consumo de uma execução. | Mostrar consumo por etapa e total, separando valores parciais. | T02; R02 | A pessoa localiza o consumo e reconhece dados insuficientes para estimar custo? |
-| Alternar fluxo e alternar visualização são ações diferentes. | Identificar Direto/Ralph e Gráfico/Chat separadamente. | T03; F03, F04 | A pessoa obtém duas respostas sem confundir visualização com nova execução? |
+| Redigitar a pergunta e perder a primeira resposta prejudicam a comparação. | Reutilizar a entrada, manter o modelo e conservar as duas respostas identificadas na sessão. | T03; F01–F04; C03 | A pessoa executa ambos os fluxos sem redigitar e confronta as duas respostas com o mesmo gabarito/justificativa? |
 | Ler a resposta não basta para compreender um exercício. | Permitir consultar detalhes e conferir cada condição. | T04; R01, R04 | A pessoa explica a conclusão ou aponta a condição que ainda não entendeu? |
 
-As quatro tarefas devem orientar o protótipo e o teste de usabilidade. Conforme a [Entrega 3 revisada](03_personas_contexto_jornada.md#síntese-das-personas), T01, T03 e T04 correspondem às personas primárias P01, P03 e P04: conferência científica, comparação/inspeção e compreensão de explicações. T02 mantém a avaliação de configuração e consumo da persona secundária P02. Essa sincronização de prioridade não modifica os modelos nem acrescenta resultados medidos.
-
-## Rastreabilidade e referências
-
-Os vínculos individuais estão na [matriz de rastreabilidade](../RASTREABILIDADE.md). As descrições, interpretações e decisões de cada modelo estão neste relatório. A base conceitual utilizada é a de Barbosa e Silva (2010), registrada na [bibliografia](../BIBLIOGRAFIA.md#fundamentos-de-ihc-e-design-de-interação).
-
-Da transcrição fornecida, foram usados os trechos 2:27–7:22 (elementos GOMS), 8:31–8:46 (organização textual), 13:21–13:42 e 21:22–22:55 (decomposição, regras e operadores), 31:06–36:53 (categorias CTT) e 37:47–42:33 (relações temporais). Os materiais de apoio `hta.md`, `goms_e_ctt.md`, `moldes.md` e `transcricao_goms.txt` não estão incluídos neste repositório.
-
-## Histórico de revisões
-
-| Data | Revisão |
-|---|---|
-| 29/09/2026 | Data original da entrega. |
-| 12/10/2026 | Revisão anterior de planos, métodos e relações temporais. |
-| 04/11/2026 | Organização por aluno segundo o molde; simplificação dos 12 modelos; diagramas editáveis no Markdown; justificativas individuais baseadas nas Entregas 1–4 e nos materiais fornecidos. |
-| 09/11/2026 | Sincronização pontual da prioridade de T01/T03/T04 com as três personas primárias da Entrega 3, após feedback específico daquela entrega; modelos preservados. |
+As quatro tarefas devem orientar o protótipo e o teste de usabilidade. Conforme a [Entrega 3 revisada](03_personas_contexto_jornada.md#síntese-das-personas), T01, T03 e T04 correspondem às personas primárias P01, P03 e P04: conferência científica, comparação/inspeção e compreensão de explicações. T02 mantém a avaliação de configuração e consumo da persona secundária P02. A prioridade preserva os objetivos humanos das Entregas 3 e 4; não acrescenta resultados medidos. O teste deverá distinguir localização de informações, conferência humana e reconhecimento de lacunas, sem usar indicadores automáticos como critério de sucesso.
 
 ## Checklist
 
-- [x] Cada integrante possui um HTA, um GOMS e um CTT em sequência.
-- [x] Cada artefato identifica autor, matrícula e tarefa.
-- [x] Os oito diagramas são legíveis e têm fonte editável no próprio Markdown.
-- [x] HTA contém planos, além da hierarquia.
-- [x] GOMS distingue objetivos, operadores, métodos e regras de seleção.
-- [x] CTT identifica tipos de tarefa e relações temporais utilizadas.
-- [x] Há interpretação textual para cada modelo.
-- [x] As tarefas estão ligadas às personas e aos cenários na rastreabilidade.
-- [x] Os modelos descrevem o uso humano da contribuição, sem decompor o código.
-- [x] Registros e consultas foram escolhidos por sua relação com o objetivo do usuário.
-- [x] Há descrição e interpretação individual para cada um dos 12 modelos.
-- [x] Hipóteses e propostas estão separadas de evidências de testes com usuários.
+- [x] Cada integrante produziu ao menos 1 HTA, 1 GOMS e 1 CTT.
+- [x] Cada artefato identifica autor e tarefa.
+- [x] Diagramas são legíveis e possuem fonte editável quando possível.
+- [x] HTA contém planos, não apenas árvore de tópicos.
+- [x] GOMS distingue Goals, Operators, Methods e Selection Rules.
+- [x] CTT usa operadores temporais e tipos de tarefa coerentes.
+- [x] Há texto explicando cada diagrama.
+- [x] Tarefas estão ligadas a cenários/personas na rastreabilidade.
+- [x] Em TCC técnico, as tarefas descrevem o que a pessoa faz com a contribuição/resultados, não passos internos do código.
+- [x] CRUDs, relatórios, filtros e atividades administrativas foram escolhidos por relevância ao objetivo do usuário.
