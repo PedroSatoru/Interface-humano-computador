@@ -1,5 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360">
-<rect width="100%" height="100%" fill="#f6f8fa" stroke="#8c959f" stroke-width="4"/>
-<text x="480" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#24292f">PLACEHOLDER DE ARTEFATO</text>
-<text x="480" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#57606a">Substitua este arquivo pela evidência real da equipe.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1710" viewBox="0 0 1100 1710" role="img" aria-label="Método de avaliação por observação — Equipe 18"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#263238"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Segoe UI,Arial,sans-serif" fill="#172b3a">
+<text x="35" y="40" font-size="25" font-weight="700" text-anchor="start"><tspan x="35" dy="0">Avaliação por observação — método de referência</tspan></text>
+<text x="35" y="73" font-size="17" font-weight="400" text-anchor="start"><tspan x="35" dy="0">25/11/2026: 4 registros de participantes. Consentimentos em prints privados.</tspan></text>
+<rect x="100" y="120" width="900" height="100" rx="16" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="116" y="149" font-size="18" font-weight="700" text-anchor="start"><tspan x="116" dy="0">Planejar e congelar versão</tspan></text>
+<path d="M100,163 H1000" stroke="#263238"/>
+<text x="116" y="191" font-size="17" font-weight="400" text-anchor="start"><tspan x="116" dy="0">MU01–MU04, UT01–UT04; dados de referência fixos</tspan></text>
+<polyline points="550,220 550,265" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="550,265 555.0,254.0 545.0,254.0" fill="#263238"/>
+<rect x="100" y="265" width="900" height="100" rx="16" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="116" y="294" font-size="18" font-weight="700" text-anchor="start"><tspan x="116" dy="0">Preparar ambiente e materiais</tspan></text>
+<path d="M100,308 H1000" stroke="#263238"/>
+<text x="116" y="336" font-size="17" font-weight="400" text-anchor="start"><tspan x="116" dy="0">Roteiro, estados, referência, cronômetro e privacidade</tspan></text>
+<polyline points="550,365 550,410" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="550,410 555.0,399.0 545.0,399.0" fill="#263238"/>
+<rect x="100" y="410" width="900" height="100" rx="16" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="116" y="439" font-size="18" font-weight="700" text-anchor="start"><tspan x="116" dy="0">Pilotar e corrigir antes da amostra</tspan></text>
+<path d="M100,453 H1000" stroke="#263238"/>
+<text x="116" y="481" font-size="17" font-weight="400" text-anchor="start"><tspan x="116" dy="0">Piloto interno separado dos casos; retornar à preparação se necessário</tspan></text>
+<polyline points="550,510 550,555" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="550,555 555.0,544.0 545.0,544.0" fill="#263238"/>
+<rect x="100" y="555" width="900" height="100" rx="16" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="116" y="584" font-size="18" font-weight="700" text-anchor="start"><tspan x="116" dy="0">Recrutar perfis pertinentes</tspan></text>
+<path d="M100,598 H1000" stroke="#263238"/>
+<text x="116" y="626" font-size="17" font-weight="400" text-anchor="start"><tspan x="116" dy="0">Casos PA/CC/AT/DT; aproximações de perfil declaradas</tspan></text>
+<polyline points="550,655 550,700" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="550,700 555.0,689.0 545.0,689.0" fill="#263238"/>
+<rect x="100" y="700" width="900" height="100" rx="16" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="116" y="729" font-size="18" font-weight="700" text-anchor="start"><tspan x="116" dy="0">Consentir e proteger dados</tspan></text>
+<path d="M100,743 H1000" stroke="#263238"/>
+<text x="116" y="771" font-size="17" font-weight="400" text-anchor="start"><tspan x="116" dy="0">Em campo: sem aceite, encerrar. Vídeos sem autorização de publicação.</tspan></text>
+<polyline points="550,800 550,845" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="550,845 555.0,834.0 545.0,834.0" fill="#263238"/>
+<rect x="100" y="845" width="900" height="100" rx="16" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="116" y="874" font-size="18" font-weight="700" text-anchor="start"><tspan x="116" dy="0">Executar tarefas e observar</tspan></text>
+<path d="M100,888 H1000" stroke="#263238"/>
+<text x="116" y="916" font-size="17" font-weight="400" text-anchor="start"><tspan x="116" dy="0">Sem ensinar caminho; registrar sucesso, erros, ajudas e tempo</tspan></text>
+<polyline points="550,945 550,990" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="550,990 555.0,979.0 545.0,979.0" fill="#263238"/>
+<rect x="100" y="990" width="900" height="100" rx="16" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="116" y="1019" font-size="18" font-weight="700" text-anchor="start"><tspan x="116" dy="0">Pós-tarefa e pós-teste</tspan></text>
+<path d="M100,1033 H1000" stroke="#263238"/>
+<text x="116" y="1061" font-size="17" font-weight="400" text-anchor="start"><tspan x="116" dy="0">Satisfação 1–7; falas e rubricas de compreensão</tspan></text>
+<polyline points="550,1090 550,1135" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="550,1135 555.0,1124.0 545.0,1124.0" fill="#263238"/>
+<rect x="100" y="1135" width="900" height="100" rx="16" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="116" y="1164" font-size="18" font-weight="700" text-anchor="start"><tspan x="116" dy="0">Consolidar e interpretar</tspan></text>
+<path d="M100,1178 H1000" stroke="#263238"/>
+<text x="116" y="1206" font-size="17" font-weight="400" text-anchor="start"><tspan x="116" dy="0">Por usuário/tarefa, n e limites; comparar metas e heurística</tspan></text>
+<polyline points="550,1235 550,1280" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="550,1280 555.0,1269.0 545.0,1269.0" fill="#263238"/>
+<rect x="100" y="1280" width="900" height="100" rx="16" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="116" y="1309" font-size="18" font-weight="700" text-anchor="start"><tspan x="116" dy="0">Recomendar e revisar</tspan></text>
+<path d="M100,1323 H1000" stroke="#263238"/>
+<text x="116" y="1351" font-size="17" font-weight="400" text-anchor="start"><tspan x="116" dy="0">Relacionar achado a signo/MoLIC/frame; planejar nova rodada</tspan></text>
+<polyline points="550,1380 550,1425" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="550,1425 555.0,1414.0 545.0,1414.0" fill="#263238"/>
+<rect x="100" y="1425" width="900" height="100" rx="16" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="116" y="1454" font-size="18" font-weight="700" text-anchor="start"><tspan x="116" dy="0">Anonimizar e descartar registros</tspan></text>
+<path d="M100,1468 H1000" stroke="#263238"/>
+<text x="116" y="1496" font-size="17" font-weight="400" text-anchor="start"><tspan x="116" dy="0">Manter síntese; apagar bruto até 90 dias após avaliação final</tspan></text>
+<text x="35" y="1635" font-size="17" font-weight="400" text-anchor="start"><tspan x="35" dy="0">Consentimentos: prints em pasta privada. Data dos aceites e do piloto: 25/11/2026.</tspan></text></g></svg>

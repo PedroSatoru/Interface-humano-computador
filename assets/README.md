@@ -10,7 +10,7 @@ Use as pastas abaixo para manter o repositório navegável:
 - `10_molic/` — diagramas MoLIC e fontes editáveis.
 - `11_figma/` — nove capturas de página completa exportadas do Figma (F01–F09): entrada, configuração, processamento, resposta, detalhe, falha, comparação, cancelamento e Direto. O arquivo com componentes editáveis está vinculado na [Entrega 11](../docs/11_figma.md).
 - `13_heuristica/` — três capturas do Figma anotadas (v01/v03/v04) e fluxograma do processo; PNGs e fontes SVG editáveis. O relatório inclui os quatro registros individuais A01–A04, com evidências e boas práticas, e a consolidação.
-- `14_testes/` — fluxograma, imagens autorizadas e materiais não sensíveis.
+- `14_testes/` — fluxograma do método em PNG e fonte SVG; a Entrega 14 reúne quatro registros de participantes, sem imagens ou vídeos autorizados para publicação.
 
 **Não publique dados pessoais ou gravações sem autorização.** Links de vídeo podem ser registrados no documento da entrega em vez de armazenar arquivos pesados no Git.
 
