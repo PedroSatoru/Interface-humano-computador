@@ -1,0 +1,358 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="2050" viewBox="0 0 1500 2050" role="img" aria-labelledby="title desc"><title id="title">MoLIC M04 — Reconstruir a resolução</title><desc id="desc">Modelo MoLIC de CI04/T04: abertura, preparação, processamento e acompanhamento, conferência, inspeção, falha, cancelamento, novas tentativas e encerramento. P03-R1 é proposta.</desc><rect width="100%" height="100%" fill="white"/><g font-family="Segoe UI,Arial,sans-serif" fill="#172b3a">
+<text x="35" y="42" font-size="30" font-weight="700"><tspan x="35" dy="0">M04 — Reconstruir a resolução</tspan></text>
+<text x="35" y="78" font-size="23" font-weight="400"><tspan x="35" dy="0">Hugo Emílio Nomura — 22.123.051-9</tspan></text>
+<text x="35" y="112" font-size="22" font-weight="400"><tspan x="35" dy="0">CI04 / T04 — O04, O05–O07. [H] Modelo de interação; propostas ainda não implementadas.</tspan></text>
+<circle cx="300" cy="165" r="12" fill="#111"/>
+<polyline points="300,179 300,230" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="300,230 295,218 305,218" fill="#263238"/>
+<text x="325" y="208" font-size="21" font-weight="400"><tspan x="325" dy="0">u: iniciar objetivo</tspan></text>
+<rect x="70" y="230" width="460" height="200" rx="16" fill="white" stroke="#263238" stroke-width="2.2"/>
+<path d="M70,273 H530" stroke="#263238" stroke-width="1.5"/>
+<text x="86" y="259" font-size="24" font-weight="700"><tspan x="86" dy="0">Informar pergunta e configuração</tspan></text>
+<text x="86" y="301" font-size="22" font-weight="400"><tspan x="86" dy="0">d+u: pergunta e condições (S01)</tspan><tspan x="86" dy="29">d+u: fluxo/configuração (S02/S03)</tspan><tspan x="86" dy="29">PA: vazio não envia; só seleciona</tspan><tspan x="86" dy="29">PA: corrigir configuração inválida</tspan></text>
+<polyline points="300,430 300,513" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="300,513 295,501 305,501" fill="#263238"/>
+<text x="85" y="475" font-size="21" font-weight="400"><tspan x="85" dy="0">u: executar Ralph</tspan></text>
+<rect x="288" y="513" width="24" height="24" fill="#111"/>
+<text x="370" y="482" font-size="21" font-weight="400"><tspan x="370" dy="0">d: em andamento (S04)</tspan></text>
+<polyline points="312,516 730,516" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polyline points="312,534 730,534" fill="none" stroke="#263238" stroke-width="2.2"/>
+<rect x="730" y="450" width="470" height="202" rx="16" fill="white" stroke="#263238" stroke-width="2.2"/>
+<path d="M730,493 H1200" stroke="#263238" stroke-width="1.5"/>
+<text x="746" y="479" font-size="24" font-weight="700"><tspan x="746" dy="0">Acompanhar execução</tspan></text>
+<text x="746" y="521" font-size="22" font-weight="400"><tspan x="746" dy="0">d: fluxo ativo e estado (S02/S04)</tspan><tspan x="746" dy="29">d: registros disponíveis no Ralph</tspan><tspan x="746" dy="29">u: alternar Gráfico/Chat; consultar</tspan><tspan x="746" dy="29">u: pode cancelar o Ralph</tspan><tspan x="746" dy="29">PA: impedir reenvio enquanto ocupado</tspan></text>
+<polyline points="1200,525 1370,525 1370,678" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="1370,678 1365,666 1375,666" fill="#263238"/>
+<text x="1210" y="465" font-size="21" font-weight="400"><tspan x="1210" dy="0">u: cancelar</tspan></text>
+<rect x="1358" y="678" width="24" height="24" fill="#111"/>
+<polyline points="1370,702 1370,830 1200,830" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="1200,830 1212,825 1212,835" fill="#263238"/>
+<text x="1225" y="755" font-size="21" font-weight="400"><tspan x="1225" dy="0">d: execução</tspan><tspan x="1225" dy="29">cancelada</tspan></text>
+<rect x="730" y="755" width="470" height="210" rx="16" fill="white" stroke="#263238" stroke-width="2.2"/>
+<path d="M730,798 H1200" stroke="#263238" stroke-width="1.5"/>
+<text x="746" y="784" font-size="24" font-weight="700"><tspan x="746" dy="0">Retomar após cancelamento</tspan></text>
+<text x="746" y="826" font-size="22" font-weight="400"><tspan x="746" dy="0">d: execução cancelada (S04)</tspan><tspan x="746" dy="29">u: Executar de novo (S12) ou sair</tspan><tspan x="746" dy="29">d: mesma pergunta/configuração</tspan><tspan x="746" dy="29">d: cancelada não é erro nem sucesso</tspan></text>
+<path d="M730,850 L722,850" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M716,850 L708,850" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M702,850 L694,850" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M688,850 L680,850" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M674,850 L666,850" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M660,850 L652,850" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M646,850 L638,850" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M632,850 L624,850" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,850 L620,842" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,836 L620,828" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,822 L620,814" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,808 L620,800" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,794 L620,786" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,780 L620,772" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,766 L620,758" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,752 L620,744" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,738 L620,730" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,724 L620,716" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,710 L620,702" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,696 L620,688" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,685 L612,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M606,685 L598,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M592,685 L584,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M578,685 L570,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M564,685 L556,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M550,685 L542,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M536,685 L528,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M522,685 L514,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M508,685 L500,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M494,685 L486,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M480,685 L472,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M466,685 L458,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M452,685 L444,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M438,685 L430,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M424,685 L416,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M410,685 L402,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M396,685 L388,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M382,685 L374,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M368,685 L360,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M354,685 L350,685" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,685 L350,677" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,671 L350,663" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,657 L350,649" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,643 L350,635" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,629 L350,621" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,615 L350,607" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,601 L350,593" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,587 L350,579" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,573 L350,565" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,559 L350,551" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,545 L350,537" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,531 L350,530" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M350,530 L342,530" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M336,530 L328,530" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M322,530 L314,530" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="312,530 324,525 324,535" fill="#263238"/>
+<text x="385" y="667" font-size="21" font-weight="400"><tspan x="385" dy="0">u: Executar de novo (S12)</tspan></text>
+<polyline points="300,537 300,1050" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="300,1050 295,1038 305,1038" fill="#263238"/>
+<text x="65" y="952" font-size="21" font-weight="400"><tspan x="65" dy="0">d: resposta disponível</tspan><tspan x="65" dy="29">(S05; não certifica</tspan><tspan x="65" dy="29">correção)</tspan></text>
+<rect x="70" y="1050" width="460" height="230" rx="16" fill="white" stroke="#263238" stroke-width="2.2"/>
+<path d="M70,1093 H530" stroke="#263238" stroke-width="1.5"/>
+<text x="86" y="1079" font-size="24" font-weight="700"><tspan x="86" dy="0">Reconstruir a resolução</tspan></text>
+<text x="86" y="1121" font-size="22" font-weight="400"><tspan x="86" dy="0">d: resposta e registro (S05–S08)</tspan><tspan x="86" dy="29">u: conferir a condição “maior que 2”</tspan><tspan x="86" dy="29">u: reconstruir interseção no caderno</tspan><tspan x="86" dy="29">u: localizar dúvida para o monitor</tspan></text>
+<path d="M312,525 L320,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M326,525 L334,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M340,525 L348,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M354,525 L362,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M368,525 L376,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M382,525 L390,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M396,525 L404,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M410,525 L418,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M424,525 L432,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M438,525 L446,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M452,525 L460,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M466,525 L474,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M480,525 L488,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M494,525 L502,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M508,525 L516,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M522,525 L530,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M536,525 L544,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M550,525 L558,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M564,525 L572,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M578,525 L586,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M592,525 L600,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M606,525 L614,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M620,525 L628,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M634,525 L642,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M648,525 L650,525" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,525 L650,533" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,539 L650,547" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,553 L650,561" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,567 L650,575" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,581 L650,589" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,595 L650,603" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,609 L650,617" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,623 L650,631" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,637 L650,645" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,651 L650,659" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,665 L650,673" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,679 L650,687" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,693 L650,701" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,707 L650,715" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,721 L650,729" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,735 L650,743" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,749 L650,757" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,763 L650,771" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,777 L650,785" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,791 L650,799" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,805 L650,813" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,819 L650,827" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,833 L650,841" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,847 L650,855" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,861 L650,869" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,875 L650,883" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,889 L650,897" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,903 L650,911" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,917 L650,925" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,931 L650,939" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,945 L650,953" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,959 L650,967" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,973 L650,981" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,987 L650,995" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1001 L650,1009" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1015 L650,1023" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1029 L650,1037" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1043 L650,1051" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1057 L650,1065" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1071 L650,1079" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1085 L650,1093" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1099 L650,1107" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1113 L650,1121" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1127 L650,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M650,1130 L658,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M664,1130 L672,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M678,1130 L686,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M692,1130 L700,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M706,1130 L714,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M720,1130 L728,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="730,1130 718,1135 718,1125" fill="#263238"/>
+<text x="675" y="988" font-size="21" font-weight="400"><tspan x="675" dy="0">d: falha (S11) ou</tspan><tspan x="675" dy="29">sem resposta final (S05)</tspan></text>
+<rect x="730" y="1050" width="470" height="230" rx="16" fill="white" stroke="#263238" stroke-width="2.2"/>
+<path d="M730,1093 H1200" stroke="#263238" stroke-width="1.5"/>
+<text x="746" y="1079" font-size="24" font-weight="700"><tspan x="746" dy="0">Recuperar falha</tspan></text>
+<text x="746" y="1121" font-size="22" font-weight="400"><tspan x="746" dy="0">d: falha; parcial não é final (S05/S11)</tspan><tspan x="746" dy="29">u: Tentar de novo (S12) ou encerrar</tspan><tspan x="746" dy="29">d: mesma pergunta/configuração</tspan><tspan x="746" dy="29">P03-R1: recuperar no modo atual</tspan></text>
+<path d="M1200,1130 L1208,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1214,1130 L1222,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1228,1130 L1236,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1242,1130 L1250,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1256,1130 L1264,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1270,1130 L1278,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1284,1130 L1292,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1298,1130 L1306,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1312,1130 L1320,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1326,1130 L1334,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1340,1130 L1348,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1354,1130 L1362,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1368,1130 L1376,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1382,1130 L1390,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1396,1130 L1404,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1410,1130 L1418,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1424,1130 L1432,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1438,1130 L1440,1130" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,1130 L1440,1122" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,1116 L1440,1108" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,1102 L1440,1094" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,1088 L1440,1080" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,1074 L1440,1066" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,1060 L1440,1052" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,1046 L1440,1038" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,1032 L1440,1024" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,1018 L1440,1010" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,1004 L1440,996" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,990 L1440,982" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,976 L1440,968" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,962 L1440,954" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,948 L1440,940" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,934 L1440,926" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,920 L1440,912" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,906 L1440,898" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,892 L1440,884" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,878 L1440,870" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,864 L1440,856" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,850 L1440,842" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,836 L1440,828" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,822 L1440,814" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,808 L1440,800" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,794 L1440,786" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,780 L1440,772" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,766 L1440,758" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,752 L1440,744" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,738 L1440,730" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,724 L1440,716" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,710 L1440,702" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,696 L1440,688" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,682 L1440,674" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,668 L1440,660" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,654 L1440,646" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,640 L1440,632" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,626 L1440,618" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,612 L1440,604" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,598 L1440,590" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,584 L1440,576" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,570 L1440,562" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,556 L1440,548" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,542 L1440,534" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,528 L1440,520" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,514 L1440,506" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,500 L1440,492" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,486 L1440,478" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,472 L1440,464" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,458 L1440,450" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,444 L1440,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1440,440 L1432,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1426,440 L1418,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1412,440 L1404,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1398,440 L1390,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1384,440 L1376,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1370,440 L1362,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1356,440 L1348,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1342,440 L1334,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1328,440 L1320,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1314,440 L1306,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1300,440 L1292,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1286,440 L1278,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1272,440 L1264,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1258,440 L1250,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1244,440 L1236,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1230,440 L1222,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1216,440 L1208,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1202,440 L1194,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1188,440 L1180,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1174,440 L1166,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1160,440 L1152,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1146,440 L1138,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1132,440 L1124,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1118,440 L1110,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1104,440 L1096,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1090,440 L1082,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1076,440 L1068,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1062,440 L1054,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1048,440 L1040,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1034,440 L1026,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1020,440 L1012,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M1006,440 L998,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M992,440 L984,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M978,440 L970,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M964,440 L956,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M950,440 L942,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M936,440 L928,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M922,440 L914,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M908,440 L900,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M894,440 L886,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M880,440 L872,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M866,440 L858,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M852,440 L844,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M838,440 L830,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M824,440 L816,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M810,440 L802,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M796,440 L788,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M782,440 L774,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M768,440 L760,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M754,440 L746,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M740,440 L732,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M726,440 L718,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M712,440 L704,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M698,440 L690,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M684,440 L676,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M670,440 L662,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M656,440 L648,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M642,440 L634,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M628,440 L620,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M614,440 L606,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M600,440 L592,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M586,440 L578,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M572,440 L564,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M558,440 L550,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M544,440 L536,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M530,440 L522,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M516,440 L508,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M502,440 L494,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M488,440 L480,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M474,440 L466,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M460,440 L452,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M446,440 L438,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M432,440 L424,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M418,440 L410,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M404,440 L396,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M390,440 L382,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M376,440 L368,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M362,440 L354,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M348,440 L340,440" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M340,440 L340,448" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M340,454 L340,462" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M340,468 L340,476" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M340,482 L340,490" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M340,496 L340,504" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M340,510 L340,518" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M340,519 L332,519" fill="none" stroke="#263238" stroke-width="2.2"/>
+<path d="M326,519 L318,519" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="312,519 324,514 324,524" fill="#263238"/>
+<text x="870" y="411" font-size="21" font-weight="400"><tspan x="870" dy="0">u: Tentar de novo (S12)</tspan></text>
+<rect x="730" y="1350" width="470" height="260" rx="16" fill="white" stroke="#263238" stroke-width="2.2"/>
+<path d="M730,1393 H1200" stroke="#263238" stroke-width="1.5"/>
+<text x="746" y="1379" font-size="24" font-weight="700"><tspan x="746" dy="0">Examinar etapa e seu alcance</tspan></text>
+<text x="746" y="1421" font-size="22" font-weight="400"><tspan x="746" dy="0">d: conteúdo/etapa, quando há (S06)</tspan><tspan x="746" dy="29">d: critério da verificação (S07)</tspan><tspan x="746" dy="29">d: contexto é da etapa (S08)</tspan><tspan x="746" dy="29">d: ausente ≠ aprovado; não inferir dado</tspan><tspan x="746" dy="29">u: fechar / ver mesmo passo no Chat</tspan><tspan x="746" dy="29">u: confrontar com referência externa</tspan><tspan x="746" dy="29">d: consultar não reexecuta a pergunta</tspan></text>
+<polyline points="530,1155 590,1155 590,1420 730,1420" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="730,1420 718,1425 718,1415" fill="#263238"/>
+<text x="375" y="1325" font-size="21" font-weight="400"><tspan x="375" dy="0">u: examinar etapa</tspan></text>
+<polyline points="730,1515 620,1515 620,1255 530,1255" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="530,1255 542,1250 542,1260" fill="#263238"/>
+<text x="635" y="1640" font-size="21" font-weight="400"><tspan x="635" dy="0">u: voltar à conferência</tspan></text>
+<circle cx="300" cy="1750" r="15" fill="white" stroke="#111" stroke-width="2"/><circle cx="300" cy="1750" r="10" fill="#111"/>
+<polyline points="300,1280 300,1733" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="300,1733 295,1721 305,1721" fill="#263238"/>
+<text x="60" y="1655" font-size="21" font-weight="400"><tspan x="60" dy="0">u: encerrar conferência,</tspan><tspan x="60" dy="29">concluída ou com</tspan><tspan x="60" dy="29">dúvida</tspan></text>
+<polyline points="1200,920 1400,920 1400,1750 317,1750" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="317,1750 329,1745 329,1755" fill="#263238"/>
+<text x="1210" y="1700" font-size="21" font-weight="400"><tspan x="1210" dy="0">u: encerrar</tspan></text>
+<polyline points="1200,1230 1330,1230 1330,1720 340,1720 340,1742 312,1742" fill="none" stroke="#263238" stroke-width="2.2"/>
+<polygon points="312,1742 324,1737 324,1747" fill="#263238"/>
+<text x="1110" y="1660" font-size="21" font-weight="400"><tspan x="1110" dy="0">u: encerrar</tspan></text>
+<text x="50" y="1840" font-size="22" font-weight="400"><tspan x="50" dy="0">Legenda: círculo cheio = abertura; duplo = encerramento; cena = tópico e diálogos; quadrado preto = processo.</tspan><tspan x="50" dy="31">Seta contínua = fala de transição; tracejada = recuperação; canal duplo = acompanhamento do processo ativo.</tspan><tspan x="50" dy="31">u = usuário; d = preposto; d+u = diálogo; PA = prevenção ativa; precond = condição para o caminho.</tspan><tspan x="50" dy="31">Signos: Entrega 9. Referência externa e decisão humana não são serviços automáticos do sistema.</tspan><tspan x="50" dy="31">[H] P03-R1 é proposta. A entrevista formativa com U01 está registrada na Entrega 6.</tspan></text>
+</g></svg>
