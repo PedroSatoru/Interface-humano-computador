@@ -1,48 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-labelledby="title desc">
-<title id="title">Mapa do protótipo v2 baseado no front do TCC</title>
-<desc id="desc">Seis estados com entrada expandida, processamento, resultado, rolagem e erro. Simulação humana pendente.</desc>
-<rect width="1200" height="730" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" role="img" aria-labelledby="title desc">
+<title id="title">Mapa — Navegação do protótipo integrado</title><desc id="desc">Protótipo em baixa fidelidade da Equipe 18. Base no front b1b95cc; conteúdos e dados são materiais do protótipo, sem execução de modelos. Estrutura derivada dos componentes consultados.</desc>
+<rect width="1200" height="1040" fill="white"/>
 <g font-family="Arial, sans-serif" fill="#222">
-<text x="30" y="42" font-size="29" font-weight="bold">Entrega 6 — protótipo integrado baseado no front do TCC</text>
-<text x="30" y="78" font-size="18">Equipe 18 · v2 · 09/11/2026 · baixa fidelidade · sessão com participante pendente</text>
-<rect x="30" y="145" width="300" height="84" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
-<text x="46" y="176" font-size="22" font-weight="bold">P01</text>
-<text x="46" y="208" font-size="20">Tela inicial</text>
-<rect x="450" y="145" width="300" height="84" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
-<text x="466" y="176" font-size="22" font-weight="bold">P03</text>
-<text x="466" y="208" font-size="20">Processando</text>
-<rect x="870" y="145" width="300" height="84" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
-<text x="886" y="176" font-size="22" font-weight="bold">P04</text>
-<text x="886" y="208" font-size="20">Resultado e timeline</text>
-<rect x="30" y="376" width="300" height="84" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
-<text x="46" y="407" font-size="22" font-weight="bold">P02</text>
-<text x="46" y="439" font-size="20">Entrada expandida</text>
-<rect x="450" y="376" width="300" height="84" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
-<text x="466" y="407" font-size="22" font-weight="bold">P06</text>
-<text x="466" y="439" font-size="20">Erro na timeline</text>
-<rect x="870" y="376" width="300" height="84" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
-<text x="886" y="407" font-size="22" font-weight="bold">P05</text>
-<text x="886" y="439" font-size="20">Inspeção por rolagem</text>
-<path d="M330 187 L450 187" fill="none" stroke="#777"/>
-<polygon points="450,187 440,182 440,192" fill="#333"/>
-<text x="355" y="170" font-size="17">Enviar</text>
-<path d="M750 187 L870 187" fill="none" stroke="#777"/>
-<polygon points="870,187 860,182 860,192" fill="#333"/>
-<text x="775" y="170" font-size="17">Término</text>
-<path d="M180 229 L180 376" fill="none" stroke="#777"/>
-<polygon points="180,376 175,366 185,366" fill="#333"/>
-<text x="195" y="305" font-size="17">↗ / ↙</text>
-<path d="M600 229 L600 376" fill="none" stroke="#777"/>
-<polygon points="600,376 595,366 605,366" fill="#333"/>
-<text x="615" y="305" font-size="17">Exceção</text>
-<path d="M1020 229 L1020 376" fill="none" stroke="#777"/>
-<polygon points="1020,376 1015,366 1025,366" fill="#333"/>
-<text x="1035" y="305" font-size="17">Rolagem ↕</text>
-<text x="30" y="535" font-size="20">P01 ↔ P02: expandir/recolher entrada. Envio válido de P02 também leva a P03.</text>
-<text x="30" y="571" font-size="20">P04 ↔ P05: rolar o mesmo painel; Result mantém a resposta da execução.</text>
-<text x="30" y="607" font-size="20">P04/P06: digitar no rodapé e enviar → P03; substitui a execução e limpa o campo.</text>
-<text x="30" y="643" font-size="20">Vazio: Enviar desabilitado. Não há retorno interno aos seletores da tela inicial.</text>
-<path d="M30 681 L1170 681" fill="none" stroke="#777"/>
-<text x="30" y="710" font-size="17">Fontes: apps/frontend/src/App.tsx e App.css. Desenho assistido por IA; dados demonstrativos.</text>
-</g>
-</svg>
+<text x="30" y="28" font-size="15">ENTREGA 6 · EQUIPE 18 · v5 · 25/11/2026 · FRONT b1b95cc</text>
+<text x="30" y="65" font-size="27" font-weight="bold">Mapa — Navegação do protótipo integrado</text>
+<rect x="30" y="92" width="1140" height="825" fill="white" stroke="#333" stroke-width="1.3"/>
+<rect x="30" y="92" width="1140" height="52" fill="#f3f3f3" stroke="#333" stroke-width="1.3"/>
+<text x="49" y="125" font-size="22" font-weight="bold">TCC Harness</text>
+<text x="673" y="123" font-size="18">Histórico    BenchMark    Análise    Modelos    ◐</text>
+<rect x="60" y="189" width="300" height="78" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="74" y="218" font-size="22" font-weight="bold">P01</text>
+<text x="74" y="248" font-size="18">Home / pergunta / cartões</text>
+<rect x="450" y="189" width="300" height="78" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="464" y="218" font-size="22" font-weight="bold">P03</text>
+<text x="464" y="248" font-size="18">Ralph em execução</text>
+<rect x="840" y="189" width="300" height="78" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="854" y="218" font-size="22" font-weight="bold">P04</text>
+<text x="854" y="248" font-size="18">Chat e resposta final</text>
+<rect x="60" y="383" width="300" height="78" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="74" y="412" font-size="22" font-weight="bold">P02</text>
+<text x="74" y="442" font-size="18">Configuração por rolagem</text>
+<rect x="450" y="383" width="300" height="78" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="464" y="412" font-size="22" font-weight="bold">P05</text>
+<text x="464" y="442" font-size="18">Gráfico e detalhe</text>
+<rect x="840" y="383" width="300" height="78" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="854" y="412" font-size="22" font-weight="bold">P06</text>
+<text x="854" y="442" font-size="18">Falha / tentar de novo</text>
+<path d="M360 228 L450 228" fill="none" stroke="#777"/><polygon points="450,228 440,223 440,233" fill="#333"/>
+<text x="367" y="211" font-size="15">envio</text>
+<path d="M750 228 L840 228" fill="none" stroke="#777"/><polygon points="840,228 830,223 830,233" fill="#333"/>
+<text x="756" y="211" font-size="15">+ Chat</text>
+<path d="M210 267 L210 383" fill="none" stroke="#777"/><polygon points="210,383 205,373 215,373" fill="#333"/>
+<text x="223" y="330" font-size="17">rolar ↕</text>
+<path d="M600 267 L600 383" fill="none" stroke="#777"/><polygon points="600,383 595,373 605,373" fill="#333"/>
+<text x="612" y="327" font-size="17">passo</text>
+<path d="M750 246 L800 246 L800 422 L840 422" fill="none" stroke="#777"/><polygon points="840,422 830,417 830,427" fill="#333"/>
+<text x="753" y="338" font-size="13">falha*</text>
+<text x="753" y="358" font-size="13">+ Chat</text>
+<text x="60" y="504" font-size="18">P01 ↔ P02: mesma home. Vazio: cartão só seleciona; com pergunta: cartão envia.</text>
+<text x="60" y="535" font-size="18">P03/P04 ↔ P05: Gráfico/Chat e detalhe. Fechar/Escape/fundo retornam ao gráfico.</text>
+<text x="60" y="566" font-size="18">* Falha durante execução → P06. Tentar de novo → P03 com a última pergunta.</text>
+<text x="60" y="597" font-size="17">Cancelar em P03: Execução cancelada. → Executar de novo → P03. TCC Harness → P01.</text>
+<rect x="60" y="626" width="1080" height="227" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="78" y="659" font-size="21" font-weight="bold">PF02 / T03 — primeira rodada: comparar usando somente a base</text>
+<text x="78" y="700" font-size="18">Home → Inferência Simples → voltar à home → preparar Ralph com as mesmas condições.</text>
+<text x="78" y="734" font-size="18">Pergunta local da home não é restaurada automaticamente; fluxos têm estados separados.</text>
+<text x="78" y="768" font-size="18">Há histórico, mas não coordenação automática de um par com entrada única.</text>
+<text x="78" y="802" font-size="18">Registrar no percurso o que falta para comparar e recuperar a falha; não mostrar revisões.</text>
+<text x="78" y="833" font-size="17">Após a primeira rodada, examinar as alternativas documentadas na seção 5 da entrega.</text>
+<text x="60" y="892" font-size="18">Mapa da base P01–P06 · front b1b95cc · entrevista final concluída em duas rodadas.</text>
+<path d="M30 942 L1170 942" fill="none" stroke="#777"/>
+<text x="30" y="970" font-size="16">Base: Componentes do front atualizado e T03/HTA03/GOMS03/CTT03 da Entrega 5.</text>
+<text x="30" y="997" font-size="16">Mapa de operação em papel; fluxo simples usa chat sem Gráfico/Chat. Não representa execução real.</text>
+<text x="30" y="1025" font-size="15">Esboço de baixa fidelidade · materiais do protótipo · entrevista final concluída.</text>
+</g></svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" role="img" aria-labelledby="title desc">
+<title id="title">P07 — Comparação na sessão — extensão proposta [H]</title><desc id="desc">Protótipo em baixa fidelidade da Equipe 18. Base no front b1b95cc; conteúdos e dados são materiais do protótipo, sem execução de modelos. Extensão de comparação não implementada.</desc>
+<rect width="1200" height="1040" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#222">
+<text x="30" y="28" font-size="15">ENTREGA 6 · EQUIPE 18 · v5 · 25/11/2026 · FRONT b1b95cc</text>
+<text x="30" y="65" font-size="27" font-weight="bold">P07 — Comparação na sessão — extensão proposta [H]</text>
+<rect x="30" y="92" width="1140" height="825" fill="white" stroke="#333" stroke-width="1.3"/>
+<rect x="30" y="92" width="1140" height="52" fill="#f3f3f3" stroke="#333" stroke-width="1.3"/>
+<text x="49" y="125" font-size="22" font-weight="bold">TCC Harness</text>
+<text x="673" y="123" font-size="18">Histórico    BenchMark    Análise    Modelos    ◐</text>
+<rect x="170" y="163" width="860" height="43" fill="#eee" stroke="#333" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="185" y="191" font-size="18" font-weight="bold">REVISÃO APÓS A01 NA ENTREVISTA · proposta não implementada</text>
+<rect x="170" y="224" width="860" height="54" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="186" y="258" font-size="19">[pergunta inserida uma vez, mantida para o par]</text>
+<rect x="979" y="234" width="38" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="989" y="258" font-size="17">↑</text>
+<rect x="170.0" y="302" width="420.0" height="85" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="186.0" y="331" font-size="22" font-weight="bold">Inferência Simples</text>
+<text x="186.0" y="358" font-size="17">Uma chamada direta ao modelo</text>
+<rect x="610.0" y="302" width="420.0" height="85" fill="#eee" stroke="#333" stroke-width="1.3"/>
+<text x="626.0" y="331" font-size="22" font-weight="bold">Ralph Loop Adaptado</text>
+<text x="626.0" y="358" font-size="17">Planeja, resolve e verifica em ciclos</text>
+<text x="626.0" y="379" font-size="14">Consome mais tokens</text>
+<rect x="170" y="410" width="860" height="54" fill="#fafafa" stroke="#333" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="185" y="433" font-size="17">Modelo [nome] · Provedor [valor] · Limite [valor] · Temperatura [valor]</text>
+<text x="185" y="454" font-size="16">Configuração mantida nas duas execuções; não precisa ser refeita.</text>
+<rect x="170" y="489" width="860" height="123" fill="#f3f3f3" stroke="#333" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="187" y="520" font-size="20" font-weight="bold">Inferência Simples — resposta retida</text>
+<text x="187" y="559" font-size="24" font-weight="bold">D) Nenhuma das anteriores</text>
+<text x="187" y="591" font-size="17">Cartão do protótipo; sem execução de modelos nesta atividade.</text>
+<rect x="170" y="635" width="860" height="123" fill="#f3f3f3" stroke="#333" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="187" y="667" font-size="20" font-weight="bold">Ralph Loop Adaptado — resposta retida</text>
+<text x="187" y="706" font-size="24" font-weight="bold">D) Nenhuma das anteriores</text>
+<text x="187" y="738" font-size="17">Cartão do protótipo; inspecionar os passos Ralph em Gráfico / Chat.</text>
+<rect x="488" y="772" width="112" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="498" y="796" font-size="17">Gráfico</text>
+<rect x="600" y="772" width="110" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="610" y="796" font-size="17">Chat</text>
+<text x="170" y="850" font-size="18">Primeiro: cobrir Ralph e seus controles como “ainda não executado”.</text>
+<text x="170" y="882" font-size="17">Clicar Ralph Loop Adaptado já envia a pergunta mantida; depois revelar o cartão.</text>
+<path d="M30 942 L1170 942" fill="none" stroke="#777"/>
+<text x="30" y="970" font-size="16">Base: T03 da Entrega 5; HomePage / ModeCard / coluna de chat do front atualizado.</text>
+<text x="30" y="997" font-size="16">Retenção do par e retorno da inspeção são propostas. Na falha, manter Direto e usar Tentar de novo.</text>
+<text x="30" y="1025" font-size="15">Esboço de baixa fidelidade · materiais do protótipo · entrevista final concluída.</text>
+</g></svg>

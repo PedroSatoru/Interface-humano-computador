@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" role="img" aria-labelledby="title desc">
+<title id="title">P03-R1 — Falha no Gráfico — proposta após A02 [H]</title><desc id="desc">Protótipo em baixa fidelidade da Equipe 18. Base no front b1b95cc; conteúdos e dados são materiais do protótipo, sem execução de modelos. Extensão de comparação não implementada.</desc>
+<rect width="1200" height="1040" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#222">
+<text x="30" y="28" font-size="15">ENTREGA 6 · EQUIPE 18 · v5 · 25/11/2026 · FRONT b1b95cc</text>
+<text x="30" y="65" font-size="27" font-weight="bold">P03-R1 — Falha no Gráfico — proposta após A02 [H]</text>
+<rect x="30" y="92" width="1140" height="825" fill="white" stroke="#333" stroke-width="1.3"/>
+<rect x="30" y="92" width="1140" height="52" fill="#f3f3f3" stroke="#333" stroke-width="1.3"/>
+<text x="49" y="125" font-size="22" font-weight="bold">TCC Harness</text>
+<text x="673" y="123" font-size="18">Histórico    BenchMark    Análise    Modelos    ◐</text>
+<rect x="488" y="166" width="112" height="35" fill="#ddd" stroke="#333" stroke-width="1.3"/>
+<text x="498" y="190" font-size="17" font-weight="bold">Gráfico</text>
+<rect x="600" y="166" width="110" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="610" y="190" font-size="17">Chat</text>
+<rect x="65" y="225" width="1060" height="210" fill="#fafafa" stroke="#333" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="89" y="261" font-size="22" font-weight="bold">Falha na execução</text>
+<text x="89" y="303" font-size="22">Não foi possível falar com o servidor.</text>
+<text x="89" y="341" font-size="18">A nova tentativa reaproveita a última pergunta.</text>
+<rect x="89" y="368" width="200" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="99" y="392" font-size="17">Tentar de novo</text>
+<text x="411" y="506" font-size="24" font-weight="bold">Nenhum passo ainda</text>
+<text x="300" y="545" font-size="19">A linha do tempo aparece assim que a execução começar.</text>
+<rect x="170" y="599" width="860" height="171" fill="#fafafa" stroke="#333" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="188" y="631" font-size="19" font-weight="bold">Revisão proposta após A02 na entrevista:</text>
+<text x="188" y="666" font-size="18">aviso e recuperação visíveis também no Gráfico, sem procurar outro modo.</text>
+<text x="188" y="701" font-size="17">Falha encerra a indicação de espera; cancelar continua sendo estado separado.</text>
+<text x="188" y="738" font-size="18">U01 reconheceu o aviso e a nova tentativa na segunda rodada.</text>
+<rect x="65" y="851" width="1060" height="54" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="81" y="885" font-size="19">Faça uma pergunta…</text>
+<rect x="1074" y="861" width="38" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="1084" y="885" font-size="17">↑</text>
+<path d="M30 942 L1170 942" fill="none" stroke="#777"/>
+<text x="30" y="970" font-size="16">Base: ErrorState / RalphView / RalphGraphMode do front; alteração proposta após A02.</text>
+<text x="30" y="997" font-size="16">Painel comum aos modos é proposta de interação. Não houve modificação do TCC.</text>
+<text x="30" y="1025" font-size="15">Esboço de baixa fidelidade · materiais do protótipo · entrevista final concluída.</text>
+</g></svg>

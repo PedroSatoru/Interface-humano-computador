@@ -1,54 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
-<title id="title">P03 — Processando</title>
-<desc id="desc">Wireframe monocromático derivado de App.tsx e App.css do TCC. Dados demonstrativos; sem sessão humana.</desc>
-<rect width="1200" height="850" fill="white"/>
-<g font-family="Consolas, monospace" fill="#222">
-<text x="30" y="29" font-size="16">ENTREGA 6 · EQUIPE 18 · v2 · 09/11/2026</text>
-<text x="30" y="63" font-size="27" font-weight="bold">P03 — Processando</text>
-<rect x="30" y="88" width="1140" height="47" rx="0" fill="#f1f1f1" stroke="#333" stroke-width="1.3"/>
-<text x="48" y="117" font-size="20" font-weight="bold">Ralph Wiggum Loop</text>
-<text x="300" y="116" font-size="15">Harness de IA · Resolução de Perguntas em Linguagem Natural</text>
-<rect x="1006" y="99" width="145" height="26" rx="10" fill="white" stroke="#555" stroke-width="1.3"/>
-<text x="1078" y="117" font-size="14" text-anchor="middle">processando...</text>
-<rect x="30" y="135" width="1140" height="568" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
-<rect x="30" y="135" width="1140" height="37" rx="0" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
-<text x="48" y="159" font-size="17" font-weight="bold">OPEN THINKING</text>
-<text x="1150" y="159" font-size="16" text-anchor="end">3 etapas</text>
-<path d="M63 230 L63 665" fill="none" stroke="#777"/>
-<text x="92" y="201" font-size="16" font-weight="bold">A — Setup</text>
-<path d="M400 196 L1142 196" fill="none" stroke="#777"/>
-<rect x="91" y="217" width="1045" height="115" rx="6" fill="white" stroke="#333" stroke-width="1.3"/>
-<circle cx="63" cy="241" r="5" fill="#555"/>
-<text x="108" y="242" font-size="16" font-weight="bold">CONFIGURAÇÃO</text>
-<text x="108" y="270" font-size="17">Critérios: Português do Brasil; somente alternativa.</text>
-<path d="M108 295 L1122 295" fill="none" stroke="#777"/>
-<text x="108" y="319" font-size="15">b5a9c2e ↺ nova janela · 148 tk</text>
-<text x="1122" y="319" font-size="15" text-anchor="end">Σ 148 tk</text>
-<rect x="91" y="350" width="1045" height="140" rx="6" fill="white" stroke="#333" stroke-width="1.3"/>
-<circle cx="63" cy="374" r="5" fill="#555"/>
-<text x="108" y="375" font-size="16" font-weight="bold">TAREFAS</text>
-<text x="108" y="403" font-size="17">Tarefa 1 — Números primos; Tarefa 2 — Números pares.</text>
-<text x="108" y="428" font-size="17">Tarefa 3 — Maiores que 2. Cada tarefa trata sua condição.</text>
-<path d="M108 453 L1122 453" fill="none" stroke="#777"/>
-<text x="108" y="477" font-size="15">4f8d3c1 ↺ nova janela · 312 tk</text>
-<text x="1122" y="477" font-size="15" text-anchor="end">Σ 460 tk</text>
-<text x="92" y="520" font-size="16" font-weight="bold">B — Loop de Raciocínio</text>
-<path d="M400 515 L1142 515" fill="none" stroke="#777"/>
-<rect x="91" y="536" width="1045" height="132" rx="6" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
-<circle cx="63" cy="560" r="5" fill="#555"/>
-<text x="108" y="561" font-size="16" font-weight="bold">EXECUÇÃO</text>
-<text x="108" y="589" font-size="17">Tarefa 1: entre (2, 4, 6), identificar os números primos.</text>
-<path d="M108 631 L1122 631" fill="none" stroke="#777"/>
-<text x="108" y="655" font-size="15">3a7f2b1 ↺ nova janela · 182 tk</text>
-<text x="1122" y="655" font-size="15" text-anchor="end">Σ 642 tk</text>
-<rect x="30" y="703" width="1140" height="72" rx="0" fill="#f1f1f1" stroke="#333" stroke-width="1.3"/>
-<rect x="48" y="717" width="969" height="44" rx="6" fill="white" stroke="#aaa" stroke-width="1.3"/>
-<text x="64" y="746" font-size="18">Faça uma pergunta...</text>
-<text x="982" y="746" font-size="23">↗</text>
-<rect x="1034" y="721" width="116" height="36" rx="6" fill="#f4f4f4" stroke="#aaa" stroke-width="1.3"/>
-<text x="1092.0" y="745" font-size="16" text-anchor="middle">...</text>
-<path d="M30 790 L1170 790" fill="none" stroke="#777"/>
-<text x="30" y="813" font-size="15">Fonte: phase=streaming. Timeline em largura total; entrada bloqueada; Result oculto.</text>
-<text x="30" y="838" font-size="15">Esboço assistido por IA a partir do front do TCC; dados demonstrativos; simulação pendente.</text>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" role="img" aria-labelledby="title desc">
+<title id="title">P03 — Ralph em execução — Gráfico</title><desc id="desc">Protótipo em baixa fidelidade da Equipe 18. Base no front b1b95cc; conteúdos e dados são materiais do protótipo, sem execução de modelos. Estrutura derivada dos componentes consultados.</desc>
+<rect width="1200" height="1040" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#222">
+<text x="30" y="28" font-size="15">ENTREGA 6 · EQUIPE 18 · v5 · 25/11/2026 · FRONT b1b95cc</text>
+<text x="30" y="65" font-size="27" font-weight="bold">P03 — Ralph em execução — Gráfico</text>
+<rect x="30" y="92" width="1140" height="825" fill="white" stroke="#333" stroke-width="1.3"/>
+<rect x="30" y="92" width="1140" height="52" fill="#f3f3f3" stroke="#333" stroke-width="1.3"/>
+<text x="49" y="125" font-size="22" font-weight="bold">TCC Harness</text>
+<text x="673" y="123" font-size="18">Histórico    BenchMark    Análise    Modelos    ◐</text>
+<rect x="488" y="166" width="112" height="35" fill="#ddd" stroke="#333" stroke-width="1.3"/>
+<text x="498" y="190" font-size="17" font-weight="bold">Gráfico</text>
+<rect x="600" y="166" width="110" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="610" y="190" font-size="17">Chat</text>
+<rect x="65" y="220" width="105" height="72" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="98" y="245" font-size="18" font-weight="bold">A.1</text>
+<text x="71" y="266" font-size="13">Critérios de</text>
+<text x="71" y="283" font-size="13">aceite gerais</text>
+<path d="M170 247 L199 247" fill="none" stroke="#777"/><polygon points="199,247 189,242 189,252" fill="#333"/>
+<rect x="199" y="220" width="105" height="72" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="232" y="245" font-size="18" font-weight="bold">A.2</text>
+<text x="205" y="266" font-size="13">Quebra em</text>
+<text x="205" y="283" font-size="13">tarefas</text>
+<path d="M304 247 L333 247" fill="none" stroke="#777"/><polygon points="333,247 323,242 323,252" fill="#333"/>
+<rect x="333" y="220" width="105" height="72" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="366" y="245" font-size="18" font-weight="bold">A.3</text>
+<text x="339" y="266" font-size="13">Validação da</text>
+<text x="339" y="283" font-size="13">decomposição</text>
+<path d="M438 247 L467 247" fill="none" stroke="#777"/><polygon points="467,247 457,242 457,252" fill="#333"/>
+<rect x="467" y="220" width="105" height="72" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="500" y="245" font-size="18" font-weight="bold">A.4</text>
+<text x="473" y="266" font-size="13">Aprendizados</text>
+<text x="473" y="283" font-size="13">do enunciado</text>
+<path d="M572 247 L601 247" fill="none" stroke="#777"/><polygon points="601,247 591,242 591,252" fill="#333"/>
+<rect x="601" y="220" width="105" height="72" fill="#eee" stroke="#333" stroke-width="1.3"/>
+<text x="634" y="245" font-size="18" font-weight="bold">B</text>
+<text x="607" y="266" font-size="13">Execução</text>
+<text x="607" y="283" font-size="13">em Loop</text>
+<path d="M706 247 L735 247" fill="none" stroke="#777"/><polygon points="735,247 725,242 725,252" fill="#333"/>
+<rect x="735" y="220" width="105" height="72" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="768" y="245" font-size="18" font-weight="bold">C.1</text>
+<text x="741" y="266" font-size="13">Verificação</text>
+<text x="741" y="283" font-size="13">global</text>
+<path d="M840 247 L869 247" fill="none" stroke="#777"/><polygon points="869,247 859,242 859,252" fill="#333"/>
+<rect x="869" y="220" width="105" height="72" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="902" y="245" font-size="18" font-weight="bold">C.2</text>
+<text x="875" y="266" font-size="13">Planejamento</text>
+<text x="875" y="283" font-size="13">adicional</text>
+<path d="M974 247 L1003 247" fill="none" stroke="#777"/><polygon points="1003,247 993,242 993,252" fill="#333"/>
+<rect x="1003" y="220" width="105" height="72" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="1036" y="245" font-size="18" font-weight="bold">C.3</text>
+<text x="1009" y="266" font-size="13">Resposta</text>
+<text x="1009" y="283" font-size="13">final</text>
+<text x="65" y="323" font-size="22" font-weight="bold">Tarefas</text>
+<rect x="65" y="340" width="1060" height="110" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="82" y="369" font-size="20" font-weight="bold">T2 · Conferir a condição maior que 2</text>
+<circle cx="104" cy="405" r="13" fill="white" stroke="#333"/><circle cx="184" cy="405" r="13" fill="white" stroke="#333"/><circle cx="344" cy="405" r="13" fill="white" stroke="#333"/><circle cx="424" cy="405" r="13" fill="white" stroke="#333"/>
+<text x="97" y="411" font-size="17">◆</text>
+<text x="178" y="411" font-size="17">✗</text>
+<text x="337" y="411" font-size="17">◆</text>
+<text x="417" y="411" font-size="17">✓</text>
+<path d="M117 405 L171 405" fill="none" stroke="#777"/>
+<path d="M197 405 L331 405" fill="none" stroke="#777"/><polygon points="331,405 321,400 321,410" fill="#333"/>
+<text x="213" y="393" font-size="13">nova tentativa</text>
+<path d="M357 405 L411 405" fill="none" stroke="#777"/>
+<text x="82" y="432" font-size="17">[tokens recebidos] tk · [tempo recebido]    (passos selecionáveis)</text>
+<text x="65" y="477" font-size="16">● Reinício de contexto     ◆ Resolução     ✓ Verificação aprovada     ✗ Verificação reprovada</text>
+<text x="65" y="501" font-size="16">▣ Resultado armazenado → resposta final     ·     Aprendizado extraído → próxima tarefa</text>
+<rect x="65" y="526" width="1060" height="129" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="80" y="554" font-size="19" font-weight="bold">▾ Janela de contexto</text>
+<path d="M90 623 L250 578 L270 623 L440 586 L460 623 L610 590" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M90 627 L610 569" fill="none" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="660" y="589" font-size="18">Contexto / Total acumulado</text>
+<text x="660" y="621" font-size="17">Traços ilustrativos, sem medições.</text>
+<rect x="65" y="680" width="1060" height="101" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="81" y="709" font-size="20" font-weight="bold">Resumo da execução</text>
+<text x="920" y="709" font-size="19" font-weight="bold">Em execução</text>
+<text x="81" y="744" font-size="18">Modelo [selecionado]  ·  Total [recebido]  ·  Tempo [recebido]</text>
+<text x="81" y="768" font-size="17">Chamadas [n]   Tarefas [n]   Tentativas [n]   Janelas [n]</text>
+<rect x="480" y="799" width="240" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="490" y="823" font-size="17">Cancelar execução</text>
+<rect x="65" y="851" width="1060" height="54" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="81" y="885" font-size="19">Faça uma pergunta…</text>
+<rect x="1074" y="861" width="38" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="1084" y="885" font-size="17">…</text>
+<path d="M30 942 L1170 942" fill="none" stroke="#777"/>
+<text x="30" y="970" font-size="16">Base: RalphView / RalphGraphMode / PhaseTrack / TaskLane / Composer.</text>
+<text x="30" y="997" font-size="16">Enviar fica ocupado; o textarea continua editável. Gráfico/Chat não inicia nova execução.</text>
+<text x="30" y="1025" font-size="15">Esboço de baixa fidelidade · materiais do protótipo · entrevista final concluída.</text>
+</g></svg>

@@ -1,34 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
-<title id="title">P06 — Erro na timeline</title>
-<desc id="desc">Wireframe monocromático derivado de App.tsx e App.css do TCC. Dados demonstrativos; sem sessão humana.</desc>
-<rect width="1200" height="850" fill="white"/>
-<g font-family="Consolas, monospace" fill="#222">
-<text x="30" y="29" font-size="16">ENTREGA 6 · EQUIPE 18 · v2 · 09/11/2026</text>
-<text x="30" y="63" font-size="27" font-weight="bold">P06 — Erro na timeline</text>
-<rect x="30" y="88" width="1140" height="47" rx="0" fill="#f1f1f1" stroke="#333" stroke-width="1.3"/>
-<text x="48" y="117" font-size="20" font-weight="bold">Ralph Wiggum Loop</text>
-<text x="300" y="116" font-size="15">Harness de IA · Resolução de Perguntas em Linguagem Natural</text>
-<rect x="30" y="135" width="741" height="568" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
-<rect x="30" y="135" width="741" height="37" rx="0" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
-<text x="48" y="159" font-size="17" font-weight="bold">OPEN THINKING</text>
-<text x="751" y="159" font-size="16" text-anchor="end">1 etapas</text>
-<rect x="771" y="135" width="399" height="568" rx="0" fill="white" stroke="#333" stroke-width="1.3"/>
-<rect x="771" y="135" width="399" height="37" rx="0" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
-<text x="789" y="159" font-size="17" font-weight="bold">RESULT</text>
-<text x="92" y="201" font-size="16" font-weight="bold">A — Setup</text>
-<path d="M400 196 L732 196" fill="none" stroke="#777"/>
-<rect x="91" y="217" width="655" height="130" rx="6" fill="white" stroke="#333" stroke-width="1.3"/>
-<circle cx="63" cy="241" r="5" fill="#555"/>
-<text x="108" y="242" font-size="16" font-weight="bold">EXECUÇÃO</text>
-<text x="108" y="270" font-size="17">Erro: Failed to fetch</text>
-<rect x="30" y="703" width="1140" height="72" rx="0" fill="#f1f1f1" stroke="#333" stroke-width="1.3"/>
-<rect x="48" y="717" width="969" height="44" rx="6" fill="white" stroke="#555" stroke-width="1.3"/>
-<text x="64" y="746" font-size="18">Faça uma pergunta...</text>
-<text x="982" y="746" font-size="23">↗</text>
-<rect x="1034" y="721" width="116" height="36" rx="6" fill="#f4f4f4" stroke="#aaa" stroke-width="1.3"/>
-<text x="1092.0" y="745" font-size="16" text-anchor="middle">Enviar</text>
-<path d="M30 790 L1170 790" fill="none" stroke="#777"/>
-<text x="30" y="813" font-size="15">Cenário ilustrado do catch/finally: Result vazio. Digitar nova pergunta; sem recuperação automática.</text>
-<text x="30" y="838" font-size="15">Esboço assistido por IA a partir do front do TCC; dados demonstrativos; simulação pendente.</text>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" role="img" aria-labelledby="title desc">
+<title id="title">P06 — Falha — mensagem e nova tentativa</title><desc id="desc">Protótipo em baixa fidelidade da Equipe 18. Base no front b1b95cc; conteúdos e dados são materiais do protótipo, sem execução de modelos. Estrutura derivada dos componentes consultados.</desc>
+<rect width="1200" height="1040" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#222">
+<text x="30" y="28" font-size="15">ENTREGA 6 · EQUIPE 18 · v5 · 25/11/2026 · FRONT b1b95cc</text>
+<text x="30" y="65" font-size="27" font-weight="bold">P06 — Falha — mensagem e nova tentativa</text>
+<rect x="30" y="92" width="1140" height="825" fill="white" stroke="#333" stroke-width="1.3"/>
+<rect x="30" y="92" width="1140" height="52" fill="#f3f3f3" stroke="#333" stroke-width="1.3"/>
+<text x="49" y="125" font-size="22" font-weight="bold">TCC Harness</text>
+<text x="673" y="123" font-size="18">Histórico    BenchMark    Análise    Modelos    ◐</text>
+<rect x="488" y="166" width="112" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="498" y="190" font-size="17">Gráfico</text>
+<rect x="600" y="166" width="110" height="35" fill="#ddd" stroke="#333" stroke-width="1.3"/>
+<text x="610" y="190" font-size="17" font-weight="bold">Chat</text>
+<rect x="510" y="235" width="520" height="72" fill="#eee" stroke="#333" stroke-width="1.3"/>
+<text x="528" y="265" font-size="19">[mesma pergunta submetida]</text>
+<text x="528" y="291" font-size="17">Sem resposta concluída no cenário ilustrado.</text>
+<rect x="170" y="350" width="860" height="267" fill="white" stroke="#333" stroke-width="1.3"/>
+<text x="420" y="398" font-size="22" font-weight="bold">Não foi possível falar com o servidor.</text>
+<text x="480" y="455" font-size="18">▸ Detalhe técnico</text>
+<rect x="505" y="507" width="190" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="515" y="531" font-size="17">Tentar de novo</text>
+<text x="185" y="586" font-size="17">A pergunta anterior é reutilizada; o campo abaixo é para nova pergunta.</text>
+<rect x="170" y="659" width="860" height="139" fill="#fafafa" stroke="#333" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="188" y="689" font-size="18">Variação em papel ao cancelar em P03:</text>
+<text x="188" y="724" font-size="20" font-weight="bold">Execução cancelada.</text>
+<rect x="450" y="748" width="205" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="460" y="772" font-size="17">Executar de novo</text>
+<rect x="170" y="851" width="860" height="54" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="186" y="885" font-size="19">Faça uma pergunta…</text>
+<rect x="979" y="861" width="38" height="35" fill="#fafafa" stroke="#333" stroke-width="1.3"/>
+<text x="989" y="885" font-size="17">↑</text>
+<path d="M30 942 L1170 942" fill="none" stroke="#777"/>
+<text x="30" y="970" font-size="16">Base: ErrorState / RalphPage.handleRetry / RalphView / mensagens de erro.</text>
+<text x="30" y="997" font-size="16">Falha e cancelamento são ocorrências distintas; faixa tracejada é variação, não erro simultâneo.</text>
+<text x="30" y="1025" font-size="15">Esboço de baixa fidelidade · materiais do protótipo · entrevista final concluída.</text>
+</g></svg>

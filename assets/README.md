@@ -5,7 +5,7 @@ Use as pastas abaixo para manter o repositório navegável:
 - `02_concorrencia/` — prints e comparações visuais.
 - `03_personas/` — personas, mapa de empatia e jornada.
 - `05_tarefas/` — exemplo de imagem do guia; os modelos atuais de tarefas estão no relatório em Markdown.
-- `06_prototipos/` — seis estados de baixa fidelidade e mapa da Entrega 6, baseados no front do TCC; simulação pendente.
+- `06_prototipos/` — base P01–P06 e mapa para a primeira rodada; P07 e variante P03-R1 propostas após a primeira rodada e percorridas na segunda. Nove pares SVG/PNG, com fontes editáveis; entrevista final com U01 concluída.
 - `09_modelo_conceitual/` — mapa de objetivos e esquemas.
 - `10_molic/` — diagramas MoLIC e fontes editáveis.
 - `11_figma/` — prints de telas/estados do protótipo, incluindo quando pertinentes dashboard, relatórios, histórico/filtros, administração, CRUDs e estados de erro/processamento.

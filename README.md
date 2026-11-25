@@ -25,15 +25,15 @@
 | Tema central do TCC | Aprimoramento de outputs de IA por meio de sistemas compostos (harnesses) utilizando ciclos iterativos de raciocínio, decomposição de tarefas e refinamento de respostas, baseado no Ralph Wiggum Loop, visando mitigar o decaimento de contexto (*context rot*). |
 | Resultado técnico esperado do TCC | Um harness de orquestração de IA (serviço backend local para integração interna de fluxos) e benchmarks de acurácia com modelos Llama 3.1 no MMLU e GPQA. |
 | O TCC já previa interface? | sim |
-| Capacidade técnica que pode gerar valor para pessoas | Permite visualizar detalhadamente e interativamente o processo interno de pensamento (thinking), decomposição em tarefas, validação de critérios de aceite e síntese de respostas dos LLMs, tornando os processos de raciocínio da IA transparentes e controláveis. |
+| Capacidade técnica que pode gerar valor para pessoas | O front oferece a apresentação das etapas e verificações disponibilizadas pelo serviço, a inspeção de contexto e a conferência da resposta final em Gráfico/Chat. Esses registros apoiam a análise humana, sem constituir acesso integral ao raciocínio do modelo ou comprovação de correção. |
 | Usuário principal adotado em IHC | `[H]` Públicos primários: pesquisadores/pós-graduandos (P01), engenheiros/experimentadores de IA (P03) e estudantes de graduação (P04). Secundário: consultores em avaliação técnica de variantes/fluxos (P02). [Priorização da Entrega 3](docs/03_personas_contexto_jornada.md#síntese-das-personas). |
 | Objetivo principal desse usuário | `[H]` Produzir análise científica defensável (P01), investigar divergências entre execuções (P03) e compreender uma resolução (P04), conferindo a resposta antes de aproveitá-la. P02 justifica avaliação técnica adicional. |
-| Interface/recorte explorado na disciplina | Um dashboard web interativo contendo seleção de modelo/fluxo, painel de entrada de perguntas, visualização do "Open Thinking" em tempo real com a linha do tempo das tarefas e painel de resultado final sintetizado. |
+| Interface/recorte explorado na disciplina | Home com pergunta, cartões Inferência Simples/Ralph Loop Adaptado e configuração de execução; acompanhamento Ralph em Gráfico/Chat, detalhe de etapa e resposta final. Na Entrega 6, a entrevista final com U01 foi concluída em duas rodadas: percurso da base e análise das propostas P07 (coordenação do par) e P03-R1 (recuperação no Gráfico). |
 | Relação com o escopo formal do TCC | parte prevista |
 
 ## Resumo do projeto pela perspectiva do usuário
 
-`[H]` **Pesquisadores, experimentadores de IA e estudantes** precisam **conferir fundamentos, investigar divergências e aprender resoluções** de **perguntas complexas de linguagem natural**. Consultores constituem público secundário para avaliação técnica; a priorização é hipotética, conforme a Entrega 3. O TCC investiga se a orquestração stateless do Ralph Wiggum Loop adaptado melhora as respostas em relação à inferência direta. Em IHC, propõe-se apoiar pergunta, configuração, acompanhamento de etapas e conferência da síntese com fontes externas. Indicadores de checagem não comprovam correção; configuração efetiva e comparação de fluxos têm limitações na versão demonstrativa consultada, registradas na Entrega 3.
+`[H]` **Pesquisadores, experimentadores de IA e estudantes** precisam **conferir fundamentos, investigar divergências e aprender resoluções** de **perguntas complexas de linguagem natural**. Consultores constituem público secundário para avaliação técnica; a priorização é hipotética, conforme a Entrega 3. O TCC investiga se a orquestração stateless do Ralph Wiggum Loop adaptado melhora as respostas em relação à inferência direta. Em IHC, propõe-se apoiar pergunta, configuração, acompanhamento de etapas e conferência da síntese com fontes externas. Indicadores de checagem não comprovam correção; a configuração já é encaminhada aos dois fluxos no front atualizado, mas a coordenação de uma comparação com entrada única e duas respostas na sessão continua proposta, conforme a Entrega 6. Não houve execução dos serviços nesta revisão.
 
 Se alguma afirmação ainda não estiver sustentada por evidência, registre-a como hipótese na [Entrega 1](docs/01_conhecendo_o_problema.md).
 
@@ -86,7 +86,7 @@ O protótipo de IHC pode, portanto, funcionar como uma demonstração do potenci
 | 3 | [Personas, empatia, contexto e jornada](docs/03_personas_contexto_jornada.md) | 1 persona por integrante; demais artefatos consolidados | 🟦 |
 | 4 | [Cenários de análise/problema](docs/04_cenarios_problema.md) | 1 solução completa por integrante | 🟦 |
 | 5 | [Análise de tarefas: HTA, GOMS e CTT](docs/05_analise_tarefas.md) | 4 HTAs + 4 GOMS + 4 CTTs; um de cada por integrante | 🟩 |
-| 6 | [Prototipação em papel](docs/06_prototipacao_papel.md) | 1 protótipo integrado por equipe | 🟨 |
+| 6 | [Prototipação em papel](docs/06_prototipacao_papel.md) | 1 protótipo integrado por equipe | 🟩 |
 | 7 | [Coleta de dados e aspectos éticos](docs/07_coleta_dados.md) | soluções individuais + técnicas distintas; questionário entre as técnicas | ⬜ |
 | 8 | [Ciclo de vida e engenharia de usabilidade](docs/08_engenharia_usabilidade.md) | 1 solução consolidada por equipe | ⬜ |
 | 9 | [Modelo conceitual e design centrado na comunicação](docs/09_modelo_conceitual.md) | soluções individuais + consolidação de objetivos/signos | ⬜ |
