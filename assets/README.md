@@ -4,7 +4,6 @@ Use as pastas abaixo para manter o repositório navegável:
 
 - `02_concorrencia/` — prints e comparações visuais.
 - `03_personas/` — personas, mapa de empatia e jornada.
-- `05_tarefas/` — exemplo de imagem do guia; os modelos atuais de tarefas estão no relatório em Markdown.
 - `06_prototipos/` — base P01–P06 e mapa para a primeira rodada; P07 e variante P03-R1 propostas após a primeira rodada e percorridas na segunda. Nove pares SVG/PNG, com fontes editáveis; entrevista final com U01 concluída.
 - `09_modelo_conceitual/` — mapa de objetivos e esquemas.
 - `10_molic/` — diagramas MoLIC e fontes editáveis.
@@ -23,7 +22,7 @@ Use as pastas abaixo para manter o repositório navegável:
 | T03 | [HTA03](../docs/05_analise_tarefas.md#hta03) | [CTT03](../docs/05_analise_tarefas.md#ctt03) |
 | T04 | [HTA04](../docs/05_analise_tarefas.md#hta04) | [CTT04](../docs/05_analise_tarefas.md#ctt04) |
 
-A fonte editável é o [relatório de análise de tarefas](../docs/05_analise_tarefas.md): oito diagramas Mermaid e quatro GOMS textuais. `hta_transferencia.svg` é um placeholder usado no exemplo do guia, não um modelo do projeto.
+Os doze modelos e suas fontes editáveis estão no [relatório de análise de tarefas](../docs/05_analise_tarefas.md): oito diagramas Mermaid (quatro HTAs e quatro CTTs) e quatro GOMS textuais. O guia aponta para o HTA01 real; não há diagramas da equipe em uma pasta de imagens de tarefas.
 
 
 Para TCCs sem interface prevista originalmente, não use imagens de telas para “provar” que o escopo faz sentido. A justificativa deve estar nas entregas e na rastreabilidade; os assets apenas documentam as soluções produzidas depois dessa derivação.

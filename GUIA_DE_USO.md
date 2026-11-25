@@ -77,10 +77,10 @@ Quando houver consolidação, não apague as contribuições individuais. Mostre
 Exemplo:
 
 ```md
-![HTA — realizar transferência](assets/05_tarefas/hta_transferencia.svg)
-
-*Figura 1 — HTA da tarefa “realizar transferência”. Fonte: elaboração da equipe.*
+[HTA01 — Conferir uma resposta científica](docs/05_analise_tarefas.md#hta01)
 ```
+
+O HTA01 real está no relatório, com diagrama Mermaid, legenda, interpretação e fonte editável no próprio Markdown.
 
 ## 4. Tabelas
 
