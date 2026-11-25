@@ -8,7 +8,7 @@ Use as pastas abaixo para manter o repositório navegável:
 - `06_prototipos/` — base P01–P06 e mapa para a primeira rodada; P07 e variante P03-R1 propostas após a primeira rodada e percorridas na segunda. Nove pares SVG/PNG, com fontes editáveis; entrevista final com U01 concluída.
 - `09_modelo_conceitual/` — mapa de objetivos e esquemas.
 - `10_molic/` — diagramas MoLIC e fontes editáveis.
-- `11_figma/` — prints de telas/estados do protótipo, incluindo quando pertinentes dashboard, relatórios, histórico/filtros, administração, CRUDs e estados de erro/processamento.
+- `11_figma/` — nove capturas de página completa exportadas do Figma (F01–F09): entrada, configuração, processamento, resposta, detalhe, falha, comparação, cancelamento e Direto. O arquivo com componentes editáveis está vinculado na [Entrega 11](../docs/11_figma.md).
 - `13_heuristica/` — prints anotados das violações.
 - `14_testes/` — fluxograma, imagens autorizadas e materiais não sensíveis.
 
