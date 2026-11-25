@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="810" viewBox="0 0 1040 810">
+<rect width="1040" height="810" fill="white"/>
+<text x="520" y="42" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#1d1d1f">Processo/Fluxograma Avaliação Heurística</text>
+<rect x="140" y="80" width="760" height="84" rx="12" fill="#eef5ff" stroke="#476b91" stroke-width="2"/>
+<text x="520" y="110" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" fill="#1d1d1f">Preparação</text>
+<text x="520" y="140" text-anchor="middle" font-family="Arial" font-size="20" fill="#283747">Definir versão, perfis, tarefas e estados do Figma.</text>
+<line x1="520" y1="164" x2="520" y2="180" stroke="#476b91" stroke-width="3"/>
+<polygon points="513,180 527,180 520,190" fill="#476b91"/>
+<rect x="140" y="195" width="760" height="84" rx="12" fill="#eef5ff" stroke="#476b91" stroke-width="2"/>
+<text x="520" y="225" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" fill="#1d1d1f">Coleta de dados — individual</text>
+<text x="520" y="255" text-anchor="middle" font-family="Arial" font-size="20" fill="#283747">Percorrer todos os estados e aplicar H1–H10.</text>
+<line x1="520" y1="279" x2="520" y2="295" stroke="#476b91" stroke-width="3"/>
+<polygon points="513,295 527,295 520,305" fill="#476b91"/>
+<rect x="140" y="310" width="760" height="84" rx="12" fill="#eef5ff" stroke="#476b91" stroke-width="2"/>
+<text x="520" y="340" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" fill="#1d1d1f">Interpretação — individual</text>
+<text x="520" y="370" text-anchor="middle" font-family="Arial" font-size="20" fill="#283747">Registrar print, causa, severidade e recomendação.</text>
+<line x1="520" y1="394" x2="520" y2="410" stroke="#476b91" stroke-width="3"/>
+<polygon points="513,410 527,410 520,420" fill="#476b91"/>
+<rect x="140" y="425" width="760" height="84" rx="12" fill="#eaf7ef" stroke="#476b91" stroke-width="2"/>
+<text x="520" y="455" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" fill="#1d1d1f">Consolidação</text>
+<text x="520" y="485" text-anchor="middle" font-family="Arial" font-size="20" fill="#283747">Agrupar duplicatas, preservar autoria e priorizar.</text>
+<line x1="520" y1="509" x2="520" y2="525" stroke="#476b91" stroke-width="3"/>
+<polygon points="513,525 527,525 520,535" fill="#476b91"/>
+<rect x="140" y="540" width="760" height="84" rx="12" fill="#eaf7ef" stroke="#476b91" stroke-width="2"/>
+<text x="520" y="570" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" fill="#1d1d1f">Relato dos resultados</text>
+<text x="520" y="600" text-anchor="middle" font-family="Arial" font-size="20" fill="#283747">Apresentar violações, boas práticas e plano de melhoria.</text>
+<line x1="520" y1="624" x2="520" y2="650" stroke="#476b91" stroke-width="3"/>
+<polygon points="513,650 527,650 520,660" fill="#476b91"/>
+<rect x="140" y="665" width="760" height="84" rx="12" fill="#eaf7ef" stroke="#476b91" stroke-width="2"/>
+<text x="520" y="695" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" fill="#1d1d1f">Iteração</text>
+<text x="520" y="725" text-anchor="middle" font-family="Arial" font-size="20" fill="#283747">Corrigir, registrar nova versão e reinspecionar.</text>
+<path d="M900 707 H970 V237 H910" fill="none" stroke="#476b91" stroke-width="3"/>
+<polygon points="910,230 910,244 900,237" fill="#476b91"/>
+<text x="1002" y="530" transform="rotate(-90 1002 530)" text-anchor="middle" font-family="Arial" font-size="18" fill="#476b91">nova rodada sobre a versão corrigida</text>
+<text x="520" y="790" text-anchor="middle" font-family="Arial" font-size="18" fill="#57606a">Base: Avaliação de Usabilidade por Inspeções, pp. 8 e 15–16. Não representa etapas já executadas.</text>
+</svg>
