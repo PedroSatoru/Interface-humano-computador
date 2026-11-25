@@ -3,7 +3,7 @@
 **Avaliador:** {{...}}  
 **Versão:** {{...}}  
 **Data:** {{...}}
-**Estados especiais examinados:** {{vazio / carregamento / erro / filtro sem resultado / permissão / confirmação / outros}}
+**Estados especiais examinados:** F01–F09 e variantes da [Entrega 11](../docs/11_figma.md), nas duas resoluções; justificar estados não aplicáveis.
 
 ## Cobertura
 
@@ -25,3 +25,6 @@
 | ID | H | Tela/estado | Ação/condição | Problema | Consequência | Evidência | Severidade 0–4 | Justificativa | Recomendação |
 |---|---|---|---|---|---|---|---:|---|---|
 | V01 | | | | | | | | | |
+
+
+Aplicação da Equipe 18: registrar nome/matrícula, versão e resolução/escala. Cada integrante percorre todos os estados e H1–H10 individualmente antes de consolidar os achados; usar IDs por avaliador e evidência real. Para H sem violação, registrar exemplo didático de boa prática e evidência. Escala 0–4, justificativa e consolidação seguem a [Entrega 13](../docs/13_avaliacao_heuristica.md). “Não examinado” continua pendente.

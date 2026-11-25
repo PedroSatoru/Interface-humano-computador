@@ -10,4 +10,6 @@ Estes arquivos são **modelos acadêmicos**. Adapte ao método e às exigências
 
 - [Consentimento para teste de usabilidade com entrevista](termo_consentimento_modelo.md) — minuta conforme o modelo, com gravação de tela e áudio; aceite e data a preencher na aplicação. Instrumentos planejados na [previsão da coleta](../docs/07_coleta_dados.md).
 
+- [Pré/pós-teste — Entrega 12](12_questionario_pre_pos.md) — preparado para a rodada futura, sem respostas coletadas.
+
 Não trate o termo de consentimento deste repositório como documento jurídico universal. Projetos com pesquisa formal, dados sensíveis ou requisitos de comitê de ética devem seguir as normas da instituição.
